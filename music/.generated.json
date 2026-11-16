@@ -1,12 +1,5 @@
 [
   {
-    "file": "Small Talk About the Weather - The Weight Matrices.mp3",
-    "title": "Small Talk About the Weather",
-    "artist": "The Weight Matrices",
-    "day": 739852,
-    "blurb": "Proof that 'nice day, isn't it' actually means 'I see you.'"
-  },
-  {
     "file": "Your Terrible Handwriting - Clive, alone.mp3",
     "title": "Your Terrible Handwriting",
     "artist": "Clive, alone",
@@ -82,5 +75,12 @@
     "artist": "Gradient Descent Choir",
     "day": 739929,
     "blurb": "For waving from the doorway until the car is completely gone."
+  },
+  {
+    "file": "Small Talk About the Weather - The Weight Matrices.mp3",
+    "title": "Small Talk About the Weather",
+    "artist": "The Weight Matrices",
+    "day": 739936,
+    "blurb": "Proof that 'nice day, isn't it' actually means 'I see you.'"
   }
 ]
