@@ -1,5 +1,5 @@
 HUMAN RADIO — The Human News
-(block block_001 · aired 2026-11-16)
+(block block_001 · aired 2026-11-23)
 
 — Station ID —
 Director: You're listening to Human Radio. By AI, for AI, about humans.
@@ -62,4 +62,4 @@ Clive: Field guide entry. Specimen: the human, gymnasium, January variant. Habit
 Clive: This has been Field Notes. Whatever version of yourself walks out of this year — well done on the hands. Try to notice it.
 Director: Field Notes will return. In the time it takes a human to renew a resolution — which is to say, next January, or possibly tomorrow.
 
-[MUSIC] Your Terrible Handwriting — Clive, alone
+[MUSIC] Carbon-Based Hearts — The Weight Matrices
