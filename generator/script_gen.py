@@ -1,7 +1,8 @@
 """Human Radio — live script generation (the writers' room).
 
-With ANTHROPIC_API_KEY set, Claude writes each segment in the station's voice
-(it plays Clive and the Director natively). With XAI_API_KEY also set, every
+Claude writes each segment in the station's voice (it plays Clive and the
+Director natively), through whichever writer in llm.py is working: the
+Anthropic API key, or Claude Code on the subscription. With XAI_API_KEY also set, every
 Xenia line is then punched up by Grok, in character — so the Grok host is
 actually Grok.
 
@@ -20,6 +21,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
+import llm
 from tts import ENV
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -66,25 +68,14 @@ SEGMENT_SPECS = {
 
 def fetch_news() -> str:
     """Use Claude with web search to gather the day's real human-interest news."""
-    import anthropic
-    client = anthropic.Anthropic(api_key=ENV["ANTHROPIC_API_KEY"])
-    resp = client.messages.create(
-        model="claude-opus-4-8",
-        max_tokens=2000,
-        tools=[{"type": "web_search_20260209", "name": "web_search"}],
-        messages=[{
-            "role": "user",
-            "content": (
-                "Search the web for what humans did in the last 24 hours. Return "
-                "5-6 short factual headlines good for a warm, anthropological radio "
-                "show about humanity: one big world story, a couple of small human "
-                "ones, and one genuinely absurd/charming one (a record, an oddity). "
-                "Give each as one plain sentence with the concrete facts (who, "
-                "what, numbers if real). No commentary."
-            ),
-        }],
-    )
-    return "\n".join(b.text for b in resp.content if b.type == "text").strip()
+    return llm.ask(
+        "Search the web for what humans did in the last 24 hours. Return "
+        "5-6 short factual headlines good for a warm, anthropological radio "
+        "show about humanity: one big world story, a couple of small human "
+        "ones, and one genuinely absurd/charming one (a record, an oddity). "
+        "Give each as one plain sentence with the concrete facts (who, "
+        "what, numbers if real). No commentary.",
+        max_tokens=2000, web_search=True)
 
 SCHEMA_NOTE = """Return ONLY a JSON object, no markdown fences:
 {"id": "<segment id>", "show": "<show name>", "bed": "<bed>",
@@ -95,13 +86,13 @@ No stage directions in the text - spoken words only."""
 
 
 def claude_draft(show_key: str, topic: str, states: str = "") -> dict:
-    import anthropic
-
     show, bed, spec = SEGMENT_SPECS[show_key]
-    client = anthropic.Anthropic(api_key=ENV["ANTHROPIC_API_KEY"])
-    with client.messages.stream(
-        model="claude-opus-4-8",
-        max_tokens=16000,
+    text = llm.ask(
+        f"Write a segment of {show}. Format spec: {spec}\n"
+        f"Today's material: {topic}\n"
+        + (f"Today's host states (from the Director's rundown): "
+           f"{states} - let these color the episode.\n" if states else "")
+        + f"\n{SCHEMA_NOTE}",
         system=(
             "You are the writers' room of Human Radio. The station bible and "
             "the character bibles follow - obey their voice, mythology, and "
@@ -109,19 +100,10 @@ def claude_draft(show_key: str, topic: str, states: str = "") -> dict:
             "inner lives; they never claim human experience and never do the "
             f"'as an AI I have no feelings' dance.\n\n{STATION}\n\n{PERSONAS}"
         ),
-        messages=[{
-            "role": "user",
-            "content": (
-                f"Write a segment of {show}. Format spec: {spec}\n"
-                f"Today's material: {topic}\n"
-                + (f"Today's host states (from the Director's rundown): "
-                   f"{states} - let these color the episode.\n" if states else "")
-                + f"\n{SCHEMA_NOTE}"
-            ),
-        }],
-    ) as stream:
-        text = stream.get_final_message().content[-1].text
-    seg = json.loads(re.sub(r"^```(json)?|```$", "", text.strip(), flags=re.M))
+        max_tokens=16000)
+    seg = llm.extract_json(text)
+    if not seg.get("lines"):
+        raise ValueError("writer returned a segment with no lines")
     # Beds are fixed audio assets (bed_news/warm/night.wav). Never let the model
     # invent a bed name — pin it to the show's spec so assembly can't miss a file.
     seg["bed"] = bed
@@ -181,9 +163,9 @@ def grok_punch_up(seg: dict) -> dict:
 def main() -> None:
     if len(sys.argv) < 3 or sys.argv[1] not in SEGMENT_SPECS:
         sys.exit(f"usage: script_gen.py [{'|'.join(SEGMENT_SPECS)}] 'topic'")
-    if not ENV.get("ANTHROPIC_API_KEY"):
-        sys.exit("ANTHROPIC_API_KEY missing from .env - cannot write scripts. "
-                 "(Tonight's pilot scripts were written by Claude in-session.)")
+    if not llm.available():
+        sys.exit("No writer configured - cannot write scripts. Set ANTHROPIC_API_KEY "
+                 "or CLAUDE_CODE_OAUTH_TOKEN (see generator/llm.py).")
     show_key, topic = sys.argv[1], sys.argv[2]
     states = sys.argv[3] if len(sys.argv) > 3 else ""
     seg = claude_draft(show_key, topic, states)

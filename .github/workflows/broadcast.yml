@@ -6,6 +6,17 @@ name: broadcast
 # Creator budget (121k chars/mo). To PAUSE generation: set repo variable
 # BROADCAST_ENABLED=false (or disable this workflow in the Actions tab). To
 # CHANGE programming: edit generator/generate_day.py.
+#
+# WRITERS (generator/llm.py tries them in order, so one failing does not
+# silence the station):
+#   secret ANTHROPIC_API_KEY        Anthropic API key (needs a credit balance;
+#                                   turn on auto-reload in the Anthropic console)
+#   secret CLAUDE_CODE_OAUTH_TOKEN  from `claude setup-token` (valid one year);
+#                                   writes on the Claude subscription, no credits
+# Optional repo variables: HR_API_MODEL (API model id), HR_CLI_MODEL (CLI model
+# alias), HR_WRITER (order, default "api,cli").
+# If a scheduled run writes NO new talk, the `health` job fails so the run is
+# red and GitHub emails the owner. The site still deploys either way.
 
 on:
   schedule:
@@ -27,6 +38,11 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      HAS_CLAUDE_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+    outputs:
+      fresh_talk: ${{ steps.produce.outputs.fresh_talk }}
+      failed_talk: ${{ steps.produce.outputs.failed_talk }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,10 +54,22 @@ jobs:
       - name: Install python deps
         if: github.event_name != 'push'
         run: pip install numpy anthropic
+      - uses: actions/setup-node@v4
+        if: github.event_name != 'push' && env.HAS_CLAUDE_TOKEN == 'true'
+        with:
+          node-version: '22'
+      - name: Install Claude Code (subscription writer)
+        if: github.event_name != 'push' && env.HAS_CLAUDE_TOKEN == 'true'
+        run: npm install -g @anthropic-ai/claude-code@latest
       - name: Produce today's broadcast
+        id: produce
         if: github.event_name != 'push'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          HR_API_MODEL: ${{ vars.HR_API_MODEL }}
+          HR_CLI_MODEL: ${{ vars.HR_CLI_MODEL }}
+          HR_WRITER: ${{ vars.HR_WRITER }}
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           BROADCAST_ENABLED: ${{ vars.BROADCAST_ENABLED }}
@@ -68,3 +96,18 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # A run that wrote no new talk must not look like a success. This job fails
+  # (the site still deploys alongside) so the run turns red and GitHub notifies.
+  health:
+    needs: build
+    if: github.event_name != 'push' && vars.BROADCAST_ENABLED != 'false'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail if no new talk was written
+        run: |
+          echo "fresh talk segments: ${{ needs.build.outputs.fresh_talk }}, failed: ${{ needs.build.outputs.failed_talk }}"
+          if [ "${{ needs.build.outputs.fresh_talk }}" = "" ] || [ "${{ needs.build.outputs.fresh_talk }}" = "0" ]; then
+            echo "::error title=Human Radio is rerunning old talk::No new segment was written this run. Check the Anthropic credit balance or the Claude token (see generator/llm.py)."
+            exit 1
+          fi

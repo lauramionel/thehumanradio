@@ -8,9 +8,14 @@ no human in the loop:
   3. render voices (ElevenLabs), assemble the blocks
   4. rebuild the schedule, the song catalogue, and the transcript corpus
 
-Graceful degradation: with no ANTHROPIC_API_KEY it does NOT fake content — it
-simply rebuilds the schedule from whatever blocks exist and prints how to turn
-generation on. So the cron is always green; real content switches on with the key.
+The writing goes through generator/llm.py, which tries each configured writer
+in turn (Anthropic API key, then Claude Code on the subscription), so one empty
+credit balance no longer silences the station.
+
+Degradation is graceful but never silent: with no working writer it does NOT
+fake content — it rebuilds the schedule from whatever blocks exist, keeps the
+site healthy, and reports `fresh_talk=0` so the workflow's health check turns
+the run red and GitHub emails the owner.
 
 Controllable: set repo variable BROADCAST_ENABLED=false to pause generation
 (the loop keeps serving the last day). Edit DAY_PLAN / topic banks to change
@@ -97,6 +102,27 @@ def rebuild(aired: str):
     content_log.build(aired)
 
 
+def report(fresh: int, failed: int, writers: str) -> None:
+    """Say plainly how much NEW talk was written, and hand the number to the
+    workflow so a run that wrote nothing shows up red instead of green."""
+    print(f"\nTALK WRITTEN THIS RUN: {fresh} fresh segment(s), {failed} failed. Writers: {writers}")
+    if fresh == 0:
+        print("=" * 64)
+        print("⚠ NO NEW TALK WAS WRITTEN. The station is rerunning old segments.")
+        print("  Most likely the Anthropic credit balance is empty or the Claude")
+        print("  token expired. Fix the writer (see generator/llm.py) and re-run.")
+        print("=" * 64)
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a") as f:
+            f.write(f"fresh_talk={fresh}\nfailed_talk={failed}\n")
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a") as f:
+            f.write(f"### Human Radio broadcast\n\n- Fresh talk segments written: **{fresh}**\n"
+                    f"- Failed: **{failed}**\n- Writers: {writers}\n")
+
+
 def main() -> None:
     today = date.today()
     if "--force-date" in sys.argv:
@@ -114,14 +140,18 @@ def main() -> None:
         rebuild(aired)
         return
 
-    if not os.environ.get("ANTHROPIC_API_KEY"):
+    import llm
+    if not llm.available():
         print("=" * 64)
         print("GENERATION IS OFF. The station is looping existing content.")
-        print("To make it autonomous, add repo secret ANTHROPIC_API_KEY (Claude,")
-        print("required) and optionally XAI_API_KEY (Grok, for Xenia). Then this")
-        print("job writes a fresh day every morning. ElevenLabs key is already set.")
+        print("No writer is configured. Add ONE of these repo secrets:")
+        print("  ANTHROPIC_API_KEY        (API key; needs a credit balance)")
+        print("  CLAUDE_CODE_OAUTH_TOKEN  (from `claude setup-token`; runs on the")
+        print("                            Claude subscription, no credits)")
+        print("Optional: XAI_API_KEY (Grok, for Xenia). ElevenLabs key is already set.")
         print("=" * 64)
         rebuild(aired)
+        report(0, 0, "no writer configured")
         return
 
     # ---- full autonomous generation ----
@@ -162,6 +192,7 @@ def main() -> None:
     (SEG / "station_id.json").write_text(json.dumps(station_id, indent=2))
 
     rendered_any = False
+    fresh = failed = 0
     for spec in DAY_PLAN:
         seq_out = []
         for slot, key in spec["sequence"]:
@@ -186,7 +217,9 @@ def main() -> None:
                     f"{show}: {topic[:40]}" if topic else show
                 seq_out.append({"type": "segment", "script": sid, "label": label})
                 print(f"  wrote {sid} ({show})")
+                fresh += 1
             except Exception:
+                failed += 1
                 print(f"  FAILED {sid} — keeping yesterday's if present")
                 traceback.print_exc()
                 if (SEG / f"{sid}.json").exists():
@@ -208,8 +241,10 @@ def main() -> None:
     # Always rebuild schedule/corpus from whatever blocks exist, so the site stays
     # healthy and the job stays green even if audio couldn't refresh.
     rebuild(aired)
-    if rendered_any:
+    if rendered_any and fresh:
         print(f"\nHUMAN RADIO — fresh broadcast produced for {aired}.")
+    elif rendered_any:
+        print(f"\nHUMAN RADIO — audio rebuilt for {aired}, but from OLD scripts (see below).")
     else:
         print("=" * 64)
         print("⚠ AUDIO NOT REFRESHED — every TTS provider failed (most likely")
@@ -217,6 +252,7 @@ def main() -> None:
         print("  serving the last good broadcast. Fix: add OPENAI_API_KEY for a")
         print("  cheap pay-as-you-go fallback, or top up / upgrade ElevenLabs.")
         print("=" * 64)
+    report(fresh, failed, llm.status())
 
 
 if __name__ == "__main__":

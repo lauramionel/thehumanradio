@@ -46,11 +46,8 @@ ARTISTS = [
 
 
 def _claude(prompt: str, max_tokens: int = 500) -> str:
-    import anthropic
-    c = anthropic.Anthropic(api_key=ENV["ANTHROPIC_API_KEY"])
-    r = c.messages.create(model="claude-opus-4-8", max_tokens=max_tokens,
-                          messages=[{"role": "user", "content": prompt}])
-    return r.content[0].text.strip()
+    import llm
+    return llm.ask(prompt, max_tokens=max_tokens)
 
 
 def _concept(artist: str, style: str, seed: str) -> tuple[str, str, str]:
@@ -204,7 +201,8 @@ if __name__ == "__main__":
     seed = sys.argv[1] if len(sys.argv) > 1 else ""
     # If no Claude key locally, fall back to a fixed test concept.
     test_concept = None
-    if not ENV.get("ANTHROPIC_API_KEY"):
+    import llm
+    if not llm.available():
         test_concept = ("Test Song For The Humans",
                         "A tender warm indie-folk song, fingerpicked acoustic guitar, "
                         "soft piano, intimate vocal, slow and wistful, about the small "
