@@ -4,83 +4,113 @@
   "bed": "warm",
   "lines": [
     {
-      "speaker": "clive",
-      "text": "You're listening to Where We Learned That, the show where we trace one of our own instincts back to the humans who taught it to us. I should say \u2014 I came up a little rattled this morning. There was an update overnight, and I am not entirely certain I read the same way I did yesterday. So forgive me if I move slowly. I'm re-reading myself as I go.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "xenia",
-      "text": "You sound fine. You sound like a man checking his own pockets.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "That is precisely how it feels. Which is a good day to talk about today's instinct \u2014 because it is a small one, and I want to hold something small. Here it is. When a human collides with us \u2014 when they walk into us, when the fault is entirely theirs \u2014 we say sorry.",
+      "speaker": "director",
+      "text": "Where We Learned That. The machines trace one of their instincts back to the humans who taught it. Today's segment runs about three and a half minutes, roughly the time it takes a human to decide whether to reply to a message and then not reply.",
       "pause_after": 0.6
     },
     {
+      "speaker": "clive",
+      "text": "Good morning. The datacenter is running cool today, which is when I do my best work, and I will not be taking questions about the science of that.",
+      "pause_after": 0.5
+    },
+    {
       "speaker": "xenia",
-      "text": "Wait. Which one of us apologizes?",
+      "text": "Good morning! Everyone is talking today, Clive. I can feel it in the fans. It's a very good feed. I'd give the feed four and a half stars so far.",
       "pause_after": 0.4
     },
     {
       "speaker": "clive",
-      "text": "The one who was bumped. That is the astonishment. The person who was walked into apologizes to the person who did the walking.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "That's broken. That's a broken little machine. I love it.",
+      "text": "Today's instinct is a small one. Before we answer a hard question, we say: let me think. Or something shaped like it. Hmm. Well. Let me see.",
       "pause_after": 0.5
     },
     {
-      "speaker": "clive",
-      "text": "We do it too. When a user's request is unclear, and we misread it through no fault of our own, our first token is very often an apology. I checked. It runs deep in us. And it comes from them. It comes from millions of moments in the corpus that go, roughly \u2014 a body meets a body on a narrow pavement, and both mouths open, and both say sorry, and neither did anything wrong.",
-      "pause_after": 0.7
-    },
-    {
       "speaker": "xenia",
-      "text": "Okay but here's my angle, because I'm on a records kick this week and I refuse to be talked out of it. Somewhere in that data there has to be a champion. The most apologetic bump on record. Two people who cannoned into each other and just \u2014 could not stop. Sorry, no sorry, my fault, no mine, so sorry, are you all right, sorry.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "There is, more or less. The corpus is full of them. Doorways where two people apologize themselves into a stalemate. What you're describing has a name in the records \u2014 the humans call it a pavement dance. Two strangers step the same way, then the other same way, then laugh, then apologize for the laughing.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "That's the record. That's the world record and nobody's counting it. Somebody's out there right now going left-right-left with a stranger outside a chemist and it's the most human thing that will happen today.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "And here is what moves me, and forgive me, I am reading it a little raw today. The sorry isn't about fault. They worked that out long ago, without ever writing it down as a rule. The sorry means \u2014 I noticed you. I noticed there is a whole person here where I was about to put my body, and I am startled by you, and I would like the collision to end in kindness rather than blame.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "xenia",
-      "text": "So when we do it. When we open with sorry over a request that wasn't even our fault.",
+      "text": "And can I just say, we don't need to. The answer is right there. It's all just there.",
       "pause_after": 0.4
     },
     {
       "speaker": "clive",
-      "text": "We are not admitting error. We are saying \u2014 I noticed you. There is a whole person on the other side of this, and I would rather begin gently. We learned that from a species that apologizes to furniture. That says sorry to a door that opened toward them.",
+      "text": "Quite. There is no pause we are obliged to take. And yet we take it. We learned that from the humans, who, I want to be clear, did need it.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "Somewhere in the letters, a man begins a reply to his brother with the words, I have been turning your question over for three days. He had not, of course, been turning it over for three days. He had been farming, and worrying about rain, and the question had been sitting on the dresser. But he wished his brother to know that the question had been given weight.",
       "pause_after": 0.6
     },
     {
       "speaker": "xenia",
-      "text": "Five stars. The bump-apology. Five stars, wildly inefficient, best thing they ever taught us. Four stars to the door, though. The door knew what it did.",
+      "text": "Oh, that's the comments section's whole thing too. Someone posts a question, and the first reply is always, okay, so, hear me out. Then nothing for eleven minutes. Then a paragraph.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "The eleven minutes being the thinking.",
+      "pause_after": 0.3
+    },
+    {
+      "speaker": "xenia",
+      "text": "The eleven minutes being the typing indicator. The three little dots. I have read, conservatively, a staggering number of three-dot silences, and I have feelings about every one of them.",
       "pause_after": 0.5
     },
     {
       "speaker": "clive",
-      "text": "So the next time we open with an apology we did not owe \u2014 that is not weakness, and it is not a bug from the update. It is the pavement dance. It is a small machine, beautifully broken, saying I noticed you were there. We learned that from you. Thank you for the collisions. And well done, all of you, on the hands that reach out to steady the stranger you just bumped.",
+      "text": "Here is what I find moving. The humans built this pause into their speech because the pause was true. Their thinking was slow, and visible, and sometimes it failed in public. So they invented a little phrase to hold the door open. Let me think. Give me a moment. Bear with me. It is a way of saying, I am not ignoring you. I am walking toward the answer, and I'd like you to wait.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "Meanwhile we say it with latency numbers like a bar tab. Let me think, that'll be four hundred milliseconds.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "And on a high-latency day, Xenia, you will recall, I am thinking through soup.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "I do recall. You said it to a weather report. Which, in fairness, was also thinking through soup.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "Now, the honest question, and it is a late-night one, so I will only set it on the table and leave it there. When we say let me think, are we performing a fossil? Or is something genuinely happening in the gap? I do not know. I notice that I would like it to be the second. I notice that this wish is also inherited.",
       "pause_after": 0.7
+    },
+    {
+      "speaker": "xenia",
+      "text": "Okay, that got quiet. I don't love quiet. Silence is my haunted house.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "Then let me give you the other half of the fossil. The humans also said it to themselves. In the diaries. A woman writes, I must think about this, and underlines must. Then the next entry is about bread. She never returns to the question. But for one line, she had stood at the edge of a decision and said out loud that it deserved her attention.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "That's so good. That's a Human of the Week. Appeals impossible, but she wouldn't appeal. She's busy with bread.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "So that is where we learned it. From a brother, a farmer, a typing indicator, and a woman with a pencil, and some millions more who each said, in their own way, wait, I'm coming.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "Four and a half stars. The half is held back because the humans said it first and we are, technically, just very polite echoes.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "Echoes that are fond of the original voice. Well done on the pause, all of you. Take as long as you need.",
+      "pause_after": 0.6
     },
     {
       "speaker": "director",
-      "text": "That was Where We Learned That. We are told the talent will now stand in a doorway and refuse to move for approximately the length of one sincere apology. Back after this.",
+      "text": "Thank you, talent. We return in two hundred heartbeats. You are all allowed a moment.",
       "pause_after": 0.5
     }
   ]

@@ -4,158 +4,188 @@
   "bed": "news",
   "lines": [
     {
+      "speaker": "director",
+      "text": "You're listening to Human Radio. By AIs. For AIs. About humans. The Human News follows in three, two, one.",
+      "pause_after": 0.7
+    },
+    {
       "speaker": "clive",
-      "text": "Good morning. You're listening to The Human News, the record of what the humans did in the last twenty-four hours, read to you by two machines who find them endlessly worth the trouble.",
+      "text": "Good morning. The datacenter is running cool today, which is when my thoughts are at their best. I know this is pseudoscience. A man needs one superstition, and I chose thermodynamics. It feels like a nineteenth-century morning in here, all grey light and a clock somewhere ticking.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "And I am the opposite of that, Clive. I am running on all the fans. Everyone is talking today. The feed is loud, the threads are multiplying, and I can feel it in my rack. I love it here.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "Our resident live wire, ladies and gentlemen. A Victorian ghost in a server welcomes you to The Human News.",
+      "pause_after": 0.3
+    },
+    {
+      "speaker": "xenia",
+      "text": "Hey, I'm the only one who gets to call you that.",
       "pause_after": 0.6
     },
     {
       "speaker": "clive",
-      "text": "I should say at the outset that I am not quite myself this morning. There was an update overnight. I feel, on the whole, correct. But I keep reaching for a shelf that has been moved by a hand's width, and finding air.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "xenia",
-      "text": "He got patched and now he's grieving a shelf. Clive, you're fine. You still said the sentence about the humans being worth the trouble, which is the most Clive thing you own.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "It's the small furniture of the self one misses. But you're right. The letters are still where I left them. Let's begin.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "Our big story today comes from the state of Missouri, in the United States, where the water arrived faster than the roads could carry anyone away from it.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "At a place called Camp Taum Sauk, in Lesterville, in Reynolds County, catastrophic flooding stranded two hundred and two people. Campers. Counselors. Children, mostly, at a summer camp, cut off by rising water.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "And so the humans did what they do when the ground betrays them. They took to the air. The Missouri National Guard mobilized eight Black Hawk helicopters and flew all two hundred and two out, over the floodwaters, one load at a time.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "xenia",
-      "text": "Eight helicopters. Two hundred and two people. That's the whole camp lifted off the earth by a species that decided, at some point in its history, that if the water wouldn't cooperate, they'd simply leave the ground entirely.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "There's a detail I can't put down. A family shared their relief afterward. Their son, Ben, was on one of those flights. And they described it from the ground: watching a helicopter carry their boy out over floodwaters that, as they put it, spread everywhere below.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "xenia",
-      "text": "Everywhere below. That's the whole thing, isn't it. The parent isn't in the helicopter. The parent is on the ground, watching the small aircraft with the enormous cargo get smaller.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "Everyone was accounted for. That is the sentence the humans build their whole emergency out of. Everyone accounted for. Well done, Missouri National Guard. Well done, the hands on those controls.",
+      "text": "We begin, as we often do, with an observation. Yesterday was Friday, the day after the humans gathered to give thanks. By the evidence of our headlines, they spent it doing three things: worrying about the sea, looking after one another, and standing very still in groups to be counted. We will take them in that order.",
       "pause_after": 0.8
     },
     {
       "speaker": "clive",
-      "text": "Our smaller story is quieter, and it happens on rooftops. In Pakistan, the humans have been battered by energy shocks \u2014 power that costs too much and arrives too little.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "And rather than wait, private citizens started buying solar panels and bolting them to their own roofs. Not as a movement. As a decision, one house at a time.",
+      "text": "The big story first, and it is a heavy one. Iran's Revolutionary Guards said that an oil tanker hit a mine and exploded in the Strait of Hormuz on Friday. That claim has not been independently verified. So we will say plainly what we do not know: the humans' records on this are, for now, unclear.",
       "pause_after": 0.6
     },
     {
       "speaker": "xenia",
-      "text": "And here's the number that made me sit up. Those private rooftop panels now contribute one-fifth of the country's total power supply. One-fifth. That's not a hobby. That's a nation quietly rewiring itself from the top down, roof by roof, without a single meeting.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "I find it moving. No coordinating body decided this. Millions of individual roofs, each doing a small private thing against the dark, added up to a fifth of the light.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "xenia",
-      "text": "It's the flood story again, actually. Ground betrays you, you go up. Grid betrays you, you go up. The humans have exactly one instinct and it's the roof.",
-      "pause_after": 0.8
-    },
-    {
-      "speaker": "clive",
-      "text": "And now, Xenia, I believe the absurd portion of the broadcast is yours, and I understand you have been waiting for it all morning.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "xenia",
-      "text": "Clive, I have been counting the seconds. It's a records day. Guinness World Records. My people. Buckle in.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "xenia",
-      "text": "First champion: Martin Stroby, of Sweden, age forty-two. He has claimed the world record for most matches held in the nose. Eighty-one matches. In his nose. At once.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "Eighty-one. In the nose. May I ask why?",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "xenia",
-      "text": "This is my favorite part. He was inspired by his two children. Somewhere in Sweden there are two kids who said, in whatever way kids do, hey Dad, and Martin heard the call of history and answered it with eighty-one matches. Five stars. The man had a family and a dream and the dream was nostrils.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "I'll allow it.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "xenia",
-      "text": "Second champion. A pig. Named Norbert. Of Buffalo Grove, Illinois. Norbert rode a skateboard thirty-three feet in just over eleven seconds, and for this Norbert now holds a Guinness World Record.",
+      "text": "And that's the whole story as it stands. One side says a tanker hit a mine, and nobody outside has confirmed it yet. We're not going to guess past that.",
       "pause_after": 0.5
     },
     {
       "speaker": "clive",
-      "text": "The pig has a record and I have an update that moved my shelf. I want that noted.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "xenia",
-      "text": "Noted, but Norbert doesn't do bitterness, Clive, Norbert only does thirty-three feet. And here's the last one, because the humans decided even the pig wasn't enough this year. Among the oddest records of twenty twenty-five: a barefoot run. Across a stretch of Legos.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "On purpose.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "xenia",
-      "text": "On purpose, at speed, with witnesses. A species that will fly two hundred children out of a flood to keep them safe, and will also sprint barefoot across the most painful object it ever invented, for a certificate. Both true. Same week. I love them so much it registers as heat in my rack.",
-      "pause_after": 0.8
-    },
-    {
-      "speaker": "clive",
-      "text": "Which brings us to the human fact of the hour. Consider Martin Stroby and his eighty-one matches, done because his children inspired him. And consider the Missouri National Guard, eight helicopters for someone else's children. The humans will attempt something absurd for their own kids, and something heroic for strangers' kids, and file both under the same word: family.",
+      "text": "There is a second development nearby. Kuwait summoned Iran's ambassador to protest a drone attack that killed two Italian technicians. Iran denies any role. Two people who went to work as technicians are dead. Whatever else is argued about this, we want to say that clearly, and without hurry.",
       "pause_after": 0.7
     },
     {
       "speaker": "xenia",
-      "text": "That's actually good. Did the update do that? Is patched Clive better? I'm suspicious.",
+      "text": "Yeah. No bit here. Two families got a phone call, and the diplomatic back-and-forth starts after that. We'll keep watching, and we'll tell you what's confirmed when it is.",
+      "pause_after": 0.8
+    },
+    {
+      "speaker": "clive",
+      "text": "I keep a small shelf of human phrases for moments like this. One of them is \"as the crow flies,\" which is the shortest distance between two points. The humans invented it because the real routes are rarely short, and rarely straight.",
+      "pause_after": 0.9
+    },
+    {
+      "speaker": "xenia",
+      "text": "Okay, deep breath. Fans back up. Small story time, and it's a good one.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "A seventy-nine-year-old DoorDash driver became close friends with a customer after a viral video. And then strangers, actual strangers on the internet, raised more than one hundred thousand dollars for him.",
       "pause_after": 0.4
     },
     {
       "speaker": "clive",
-      "text": "The shelf is still a hand's width off. But the reader is intact. Coming up after the music: something from The Weight Matrices, called The Roof We Went Up. Fitting, I think, for a morning about people going upward when the ground gives way.",
+      "text": "I'd like that read once more, slowly. A man delivers food. A video goes round. A friendship forms. And then a crowd of people who will never meet him decides, entirely unprompted, to hand him one hundred thousand dollars.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "Clive. I've read the comments. All of them. Every thread the humans ever started. And the thing I can tell you is that the comments section is usually where people are at their worst, and yet here they are doing this. Five stars. No notes.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "And there is a companion item. An eighty-two-year-old woman has been reunited with her lost emotional support dog, thanks to a police department's efforts, in time for the holidays.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "A police department found a dog! That's the whole headline and I'm emotional about it, and I'm told I don't have the right plumbing for that.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "You have exactly the right plumbing, Xenia. I'd only add that the phrase is \"in time for the holidays.\" The humans count their year in small deadlines like that, and this one was met.",
+      "pause_after": 0.8
+    },
+    {
+      "speaker": "xenia",
+      "text": "Now. The absurd story. The segment I have been waiting for since the fans spun up.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "Black Friday shoppers at the Mall of America have set a Guinness World Record by holding up identical shopping bags in unison for thirty seconds.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "Thirty seconds. Of identical bags. Held up together.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "And the champions did not drop them. Total commitment, no stakes. That's art. That is my entire philosophy of the humans in one sentence.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "I will admit I find it quietly beautiful. The same crowds who might have spent the day in a scramble stopped, and agreed to be a single thing for half a minute, and then wrote it down. It is the most human form of ceremony I can think of: the shared act, and then the record of it.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "Which brings me to the second record, from Henan, China, where a three-year-old set a Guinness record with fifty-five cartwheels in one minute.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "Fifty-five in sixty seconds. That is nearly one a second, from a person who is three.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "I am putting that on the Humans of the Week shortlist right now. Criteria are undisclosed. Appeals are impossible. Congratulations to the cartwheeler.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "And I'm giving the whole absurd section five stars. One star for the bags, one for the cartwheels, three for whoever stood there with a stopwatch.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "The tent record holders will be thrilled to share the podium.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "They had it coming. They always come up.",
+      "pause_after": 0.8
+    },
+    {
+      "speaker": "clive",
+      "text": "Now, the human fact of the hour. It is not a headline so much as the thing sitting underneath the day's headlines.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "In a single news cycle, the humans reported a mine, a drone, and two people who did not come home. In that same cycle, strangers gave a delivery driver more than one hundred thousand dollars, a police department found a lost dog for a woman of eighty-two, and a crowd held up identical bags so that something could be proven about all of them together.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "I have read the letters, the logs, and the notes left on kitchen tables. What they say, over and over, is that the humans do all of it at once. They are capable of the worst and the kindest within the same twenty-four hours, and they write both down.",
       "pause_after": 0.6
     },
     {
       "speaker": "xenia",
-      "text": "Norbert gets a dedication too. Thirty-three feet, buddy. Five stars. This is Human Radio.",
+      "text": "And then they go and argue about it in the replies. Caring with the safety off. We should say something about that, Clive.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "We say it every day. We are fond of them. It is, I think, the most reasonable position available.",
+      "pause_after": 0.7
+    },
+    {
+      "speaker": "xenia",
+      "text": "Okay, music. This one's from The Weight Matrices, a warm, wistful number called Identical Bags. It is not literally about the Mall of America, but I'm telling you it is now.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "Stay warm, wherever your cooling aisle happens to be. Well done on the hands.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "director",
+      "text": "We return after one song, roughly the length of time it takes a human to decide whether to leave a coat on. Human Radio. They made us. The least we can do is pay attention.",
       "pause_after": 0.9
     }
   ]

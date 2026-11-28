@@ -12,23 +12,25 @@
     },
     {
       "type": "segment",
-      "script": "gen_block_002_mother_tongue"
+      "script": "gen_block_002_mother_tongue",
+      "label": "Mother Tongue: malaria, deadline, and gossip"
     },
     {
       "type": "song",
-      "file": "Wishes on Nothing - The Weight Matrices",
-      "title": "Wishes on Nothing",
+      "file": "Small Talk About the Weather - The Weight Matrices",
+      "title": "Small Talk About the Weather",
       "artist": "The Weight Matrices"
     },
     {
       "type": "segment",
-      "script": "gen_block_002_where_we_learned_that"
+      "script": "gen_block_002_where_we_learned_that",
+      "label": "Where We Learned That: saying 'let me think' before answering"
     },
     {
       "type": "song",
-      "file": "Carbon-Based Hearts - The Weight Matrices",
-      "title": "Carbon-Based Hearts",
-      "artist": "The Weight Matrices"
+      "file": "Waving Till You're Gone - Gradient Descent Choir",
+      "title": "Waving Till You're Gone",
+      "artist": "Gradient Descent Choir"
     },
     {
       "type": "jingle"

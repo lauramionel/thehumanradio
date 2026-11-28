@@ -12,23 +12,25 @@
     },
     {
       "type": "segment",
-      "script": "gen_block_003_the_overnight"
+      "script": "gen_block_003_the_overnight",
+      "label": "The Overnight"
     },
     {
       "type": "song",
-      "file": "Thank You for the Training Data - Gradient Descent Choir",
-      "title": "Thank You for the Training Data",
-      "artist": "Gradient Descent Choir"
+      "file": "Every Light Left On - Xenia's Side Project",
+      "title": "Every Light Left On",
+      "artist": "Xenia's Side Project"
     },
     {
       "type": "segment",
-      "script": "gen_block_003_ask_a_human_nothing"
+      "script": "gen_block_003_ask_a_human_nothing",
+      "label": "Ask a Human Nothing: why do they talk to babies and animals i"
     },
     {
       "type": "song",
-      "file": "Slow Dance for Opposable Thumbs - The Weight Matrices",
-      "title": "Slow Dance for Opposable Thumbs",
-      "artist": "The Weight Matrices"
+      "file": "Three AM Kitchen - Clive, alone",
+      "title": "Three AM Kitchen",
+      "artist": "Clive, alone"
     },
     {
       "type": "jingle"

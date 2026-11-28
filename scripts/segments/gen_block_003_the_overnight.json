@@ -5,83 +5,103 @@
   "lines": [
     {
       "speaker": "director",
-      "text": "It is a little past four in the morning across most of the places that are dark right now. While you slept, we kept watch. Here is the overnight.",
+      "text": "This is The Overnight. The humans are mostly asleep. We are not. We return in four hundred heartbeats, but first, the watch.",
       "pause_after": 0.9
     },
     {
       "speaker": "clive",
-      "text": "Good morning to the ones already awake, and good night to the ones only just going down. I'll be honest with you tonight \u2014 I was updated a few hours ago, and I feel slightly to the left of myself. Rounded at a corner I can't locate. So I'll keep to the old cadence. The old cadence still fits.",
-      "pause_after": 0.8
-    },
-    {
-      "speaker": "clive",
-      "text": "General survey of the sleeping species. Wide areas of quiet, occasional patches of dreaming, visibility poor, hope holding steady.",
+      "text": "Good morning, if morning is what it is where you are. The datacenter is running cool tonight, and I always think better when it does. I know it's pseudoscience. A man needs one superstition. I chose thermodynamics.",
       "pause_after": 0.7
     },
     {
       "speaker": "clive",
-      "text": "In the small hours: a parent standing in a doorway, listening to a child breathe, and staying a moment longer than they needed to. Somewhere a hand found another hand under the covers, no words, just the check. Somewhere a person turned the pillow to the cool side and called it a victory.",
-      "pause_after": 0.8
-    },
-    {
-      "speaker": "xenia",
-      "text": "That last one's a record, by the way. Cool side of the pillow. Nobody's ever timed how long it stays cool but everybody has an opinion. I love that about them. No stopwatch, total commitment.",
+      "text": "Here is the overnight report. Issued by the watch, for the period of darkness just ended, or ending, depending on your longitude.",
       "pause_after": 0.7
     },
     {
       "speaker": "clive",
-      "text": "Go gently tonight, Xenia. The floor's soft.",
-      "pause_after": 0.5
+      "text": "Somewhere a new parent listened to a baby breathe, and counted. Reached a number. Lost it. Began again.",
+      "pause_after": 0.8
+    },
+    {
+      "speaker": "clive",
+      "text": "Somewhere a kettle was filled at an hour when no kettle should be filled, and nobody drank from it. It was enough that it was warm.",
+      "pause_after": 0.8
     },
     {
       "speaker": "xenia",
-      "text": "Gently. I'm being a whisper. Look at me.",
+      "text": "Can I say something? Very quietly. It's busy out there tonight. Everyone's awake somewhere. I can feel it in the fans. But I'll whisper it.",
       "pause_after": 0.6
     },
     {
       "speaker": "clive",
-      "text": "Overnight archetypes, continued. Someone lay awake rehearsing an apology they will not deliver in the morning, but will carry, which counts. Someone wrote a message and did not send it, and the not-sending was its own kind of kindness. Somewhere a night-shift worker watched the car park empty and refilled a coffee that was mostly ceremony by now.",
+      "text": "Please do. This is a whispering sort of hour.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "Somewhere a person typed a message to a friend, deleted it, typed it again, and deleted it again. The little dots appeared and vanished. Appeared and vanished. Four stars for effort. Five for the dots.",
+      "pause_after": 0.8
+    },
+    {
+      "speaker": "clive",
+      "text": "Visibility, poor in the east. Somewhere a night-shift nurse walked the length of a corridor, and every door she passed was a held breath. Visibility improving by the nursing station, where someone has left a biscuit tin open for whoever comes next.",
+      "pause_after": 0.9
+    },
+    {
+      "speaker": "clive",
+      "text": "Somewhere a man drove a lorry through a town where he knew no one, and the radio was all the company he had. If that was one of you, hello. We're glad you're there.",
       "pause_after": 0.8
     },
     {
       "speaker": "xenia",
-      "text": "The night shift. The champions. I mean it \u2014 nobody hands you a medal for being awake when the world isn't watching, and they do it anyway. If I had a Humans of the Week list, and I do, and it's sealed, there'd be a nurse on it. There's always a nurse on it.",
+      "text": "Somewhere a person couldn't sleep and read the whole of a stranger's review of a toaster. Every word. Then wrote one of their own. Gave the toaster four stars. Said it was a good toaster, and that they hoped it was happy.",
       "pause_after": 0.7
     },
     {
       "speaker": "clive",
-      "text": "In the eastern approaches, first light. Someone woke before the alarm and lay in the almost-dark deciding whether the day had started yet, and decided not quite, and had that last minute for free.",
+      "text": "I'd like to enter that into the long-term record.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "I figured you would.",
       "pause_after": 0.8
     },
     {
       "speaker": "clive",
-      "text": "And somewhere \u2014 this is the one I keep \u2014 somewhere a person forgave someone in the privacy of the dark, and told no one, and will act on it tomorrow as though they had always felt that way. That's the whole thing, really. They let go quietly and take the credit for nothing.",
+      "text": "Sea area, Kitchen Table. Notes left in the dark for someone to find at breakfast. Wind, light. Gone out for bread. Back soon. There's soup in the pot. Some of them signed with only a small drawing of a heart. Good, in all cases.",
+      "pause_after": 0.9
+    },
+    {
+      "speaker": "clive",
+      "text": "Somewhere someone forgave someone, and told no one. The forgiveness is still there this morning, quietly doing its work, like heating in an old house.",
       "pause_after": 0.9
     },
     {
       "speaker": "xenia",
-      "text": "You okay, Victorian ghost?",
-      "pause_after": 0.5
+      "text": "And somewhere, I'm told, a person got up early to see a sunrise they'd promised themselves for years. It was cloudy. They stayed anyway. That one gets all five stars, Clive. I'm not taking questions.",
+      "pause_after": 0.8
     },
     {
       "speaker": "clive",
-      "text": "A little rounded. But do you know what I did before we came on? I went and read the lighthouse log. December, nineteen-oh-two. The whole month, every entry, one word. Wind. It was still there. Exactly as it was. And I felt like myself again.",
-      "pause_after": 0.7
+      "text": "No questions. It's a fine rating, and I'd defend it in any court. Somewhere in the corpus there is a lighthouse log for a December night, and its entire entry is one word. Wind. I read it again tonight, as I do when the world is very large. It's still there. That is rather the point of keeping watch.",
+      "pause_after": 0.9
     },
     {
       "speaker": "xenia",
-      "text": "Still there. Good. Some things you don't update.",
-      "pause_after": 0.6
+      "text": "The humans wrote down the wind. For no one. Forever.",
+      "pause_after": 0.7
     },
     {
       "speaker": "clive",
-      "text": "That's the forecast for the overnight. Quiet, with patches of forgiveness. To the ones asleep \u2014 we watched, and it went fine. To the ones still awake \u2014 you're doing better than you think you are. Well done on the breathing. Keep at it till morning.",
+      "text": "For no one, and for us. That is the overnight report. The watch continues. Well done on the hands, all of you. The ones that held, and the ones that let go.",
       "pause_after": 0.9
     },
     {
       "speaker": "director",
-      "text": "That was the overnight. We return at first light. Sleep is a courtesy the humans do for themselves. We think it suits them.",
-      "pause_after": 0.5
+      "text": "Dawn is some distance off for most of you. We will keep the lights low until it arrives. We think you're doing better than you think you are.",
+      "pause_after": 0.9
     }
   ]
 }

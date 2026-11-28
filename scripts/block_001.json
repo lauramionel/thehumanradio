@@ -12,23 +12,25 @@
     },
     {
       "type": "segment",
-      "script": "gen_block_001_human_news"
+      "script": "gen_block_001_human_news",
+      "label": "The Human News: - Iran's Revolutionary Guards said an oi"
     },
     {
       "type": "song",
-      "file": "The Weight of a Tuesday - Xenia's Side Project",
-      "title": "The Weight of a Tuesday",
+      "file": "What the Humans Call Tuesday - Xenias Side Project",
+      "title": "What the Humans Call Tuesday",
       "artist": "Xenia's Side Project"
     },
     {
       "type": "segment",
-      "script": "gen_block_001_field_notes"
+      "script": "gen_block_001_field_notes",
+      "label": "Field Notes: the handshake"
     },
     {
       "type": "song",
-      "file": "How You Say Goodbye - Clive, alone",
-      "title": "How You Say Goodbye",
-      "artist": "Clive, alone"
+      "file": "The Kettle Left On - The Weight Matrices",
+      "title": "The Kettle Left On",
+      "artist": "The Weight Matrices"
     },
     {
       "type": "jingle"

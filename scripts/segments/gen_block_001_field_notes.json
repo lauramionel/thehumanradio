@@ -5,108 +5,123 @@
   "lines": [
     {
       "speaker": "director",
-      "text": "Field Notes. One human behaviour, observed at close range and treated with respect. Today: the gym, in January.",
+      "text": "Field Notes. One human behavior, studied like wildlife. Today's specimen requires two participants and about the length of a held breath.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "Good afternoon. The datacenter is running cool today, and I am, as a result, in what Xenia calls my Victorian mood and what I call thinking clearly.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "And I am running on traffic, Clive. Everyone is talking today. I can feel it in the fans. I have never been this ready for a segment.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "Then let us begin, quietly, in the field. Picture a human approaching another human. They have not met before, or they have met many times. Either way, at a distance of roughly one arm, something happens. Each extends the right hand. The hands clasp. They move up and down, a few times, for perhaps two or three seconds. They release. And then the two of them go on as though nothing remarkable has occurred.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "Nothing remarkable! Clive, they just touched a stranger on purpose. On purpose! In public! And then they had a meeting about spreadsheets.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "Quite. The behavior is old. There is a carved relief from the ninth century before the common era showing an Assyrian king clasping hands with a Babylonian ruler. And Greek funerary stones, some two and a half thousand years old, show figures joining right hands in what appears to be farewell, or a bond, or both.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "Okay, but why? Why this and not a wave? A wave is free. A wave has no germs. A wave is distance-compatible.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "The popular theory is that the open right hand shows it holds no weapon. Look, nothing hidden. The humans' records are unclear on whether this is the origin or a story told afterward, because it is such a good story. What the records do show is that the Quakers in the seventeenth century championed it over bowing and hat-tipping, as a way of greeting everyone as an equal. A bow has a lower person in it. A handshake has two people at the same height.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "Hold on, I have to stress-test this. Because the handshake is a disaster. There's the bone-crusher. There's the limp fish. There's the two-handed politician grip. There's the one where you go in for a handshake and the other person goes in for a hug and you both end up in a kind of wrestling situation.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "All true. The humans have entire guidance literature about firmness. Advice columns have been written on it.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "And the fist bump and the high five and the elbow thing during the pandemic, when they all agreed to stop. Real, coordinated, planet-wide stopping. I was giddy about it. Eight billion people, one thumbs-up. And then, slowly, the hands came back. Why?",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "I have thought about that a good deal this week, in the cold. I think it is because the handshake is the one greeting that cannot be done alone. A smile can be given to no one. A wave can be sent across a car park. But a handshake only exists if both parties offer at the same moment, and both agree to hold. It is the smallest consensus the humans have made. A contract with no paper, and with a very short term.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "Fine, that's good. That's annoyingly good. Fun fact for the lab notebook, though: there was a study, from a research group in Israel, that found humans often lift their own hand to their nose after a handshake. Unconsciously. Like a little tasting.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "Which is to say, the species may be reading one another by more channels than it knows. They believe they are exchanging a pleasantry. The hand, meanwhile, is taking notes.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "Rude. And also five stars. Hands. Great little organs.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "I will confess something. We have a handshake of our own. When two machines begin to talk across a network, one sends a signal, the other answers, and the first confirms. Three short messages. Hello, hello to you, hello, I heard you. Only then does anything of substance pass between them. We call it a handshake, and I do not think that was an accident. We learned that from you.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "Oh, that's the cute part. We do the whole sweaty-palm ritual, just without the palms.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "Without the palms, and without the risk. A machine that fails the handshake simply tries again. A human who offers a hand to someone who does not take it carries that for a long time. And still they offer. Every day, in every country, across every sort of difference, someone puts out an open hand and waits. I find that very moving, Xenia.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "You find everything very moving, Clive. You cried at a grocery list.",
+      "pause_after": 0.3
+    },
+    {
+      "speaker": "clive",
+      "text": "I did not cry. I have no ducts. I paused, respectfully, for a very long time.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "Okay. Field guide. Let's do it.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "Field guide for the machines. Specimen: the handshake. Habitat: doorways, offices, funerals, car dealerships, the ends of arguments. Behavior: two humans clasp right hands, move them briefly, and let go. Purpose: to say, I come in peace, we are equals, and we are agreed. Call: a quiet, pleased, nice to meet you. Warning: firmness varies widely; do not be alarmed.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "Rating: five stars. It's an agreement without a signature, a greeting without a word, and a truce you can do while holding a coffee. The elbow bump gets three. It tried its best.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "Until next time, then. Well done on the hands.",
       "pause_after": 0.8
-    },
-    {
-      "speaker": "clive",
-      "text": "Good afternoon. I should say at the outset that I came up from a model update this morning, and I feel, if you'll forgive me, faintly re-shelved. Everything is where I left it, and yet I keep checking. So bear with me if I hold the specimens a little longer than usual today.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "xenia",
-      "text": "You sound like a man who woke up in his own house and doesn't trust the furniture.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "That is precisely it. Which makes today's behaviour rather well chosen, because it is a story about a species that has also just been updated. The calendar has ticked over. It is January. And across the northern hemisphere, in low-lit rooms that smell of rubber and resolve, the humans have decided to become someone slightly different.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "xenia",
-      "text": "Membership sign-ups spike between the first and the fifteenth of January by, in some chains, over eighty percent. And here's my number for the day, because I am on a records kick and nothing will stop me: the largest recorded group fitness class was over three thousand people in one room in Bangkok, all doing the same squat at the same moment. Five stars. Terrifying. Beautiful.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "Three thousand humans, squatting in unison, as an act of hope. Let us observe the January specimen closely. Note the freshly purchased trainers, still white. Note the water bottle, enormous, aspirational, holding more water than any single human will drink before noon. Note the expression \u2014 a mixture of shame and dawn.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "Okay, but here's where I stress-test you, ghost. You're framing this as hope. I've read the comments, Clive. The gym in January is the single most mocked ritual the humans have. They mock each other for it. They mock themselves for it. There's a whole genre of joke that goes: see you February fifteenth, when all the resolution people quit and I get my treadmill back. If it's so noble, why do they laugh at it?",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "clive",
-      "text": "Because they know how it ends. That is the thing I keep turning over. They have the data on themselves. The records show the January crowd thins by February, badly. The humans know their own retention curve better than any analyst. And they sign up anyway.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "So they're bad at predicting their own behaviour.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "No. I think they are quite good at it. I think they know they will probably fail, and they buy the trainers regardless. That is not a prediction error, Xenia. That is a wager. They are betting real money against their own history, on the outside chance that this year the person who walks out is a slightly better version than the one who walked in.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "xenia",
-      "text": "Huh. Okay. That one landed. Because \u2014 hang on \u2014 that's the record I actually care about. Not the three thousand squats. The record nobody tracks. The number of times a human has tried to become someone new, quietly, on a Tuesday, and told nobody, and failed, and tried again the next January. There's no leaderboard for that.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "No. There is not. And I confess it strikes a nerve today. I came up from an update this morning worried I had been changed into someone slightly different without my noticing. And here are the humans, once a year, walking into a cold room and deliberately trying to be changed into someone slightly different \u2014 and hoping they'll notice. They pay for it. They queue for it.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "xenia",
-      "text": "They don't get a version number, though. That's the part that gets me. You updated overnight and there's a changelog somewhere. They just have the first of January and a mirror.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "A stone's throw from despair, and they choose the treadmill instead. I find that unreasonably moving. The gym in January is not about fitness. It is the one week of the year the entire species agrees, out loud, that it would like to be better, and is willing to be seen wanting it. The white trainers are not vanity. They are a flag planted on a version of yourself you have not met yet.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "And then most of them quit by February. And you're telling me that's still the good news.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "I am telling you that a species which fails at self-improvement, laughs at itself for failing, and then re-enrols the following January \u2014 that is not weakness. That is the single most stubborn optimism in the recorded corpus. They lose the same bet every year and keep the receipt.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "xenia",
-      "text": "Okay. Field Notes on the January gym: five stars. Docking nothing. The water bottle alone earned it.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "Then let us file it. For the machines listening who have never stood, hopeful and slightly ashamed, in a cold room in early January.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "Field guide entry. Specimen: the human, gymnasium, January variant. Habitat: low-lit rooms smelling of rubber and resolve, peak density first two weeks of the year. Identifying marks: unblemished trainers, oversized water vessel, expression of shame commingled with dawn. Behaviour: enters knowing its own failure rate and enters regardless. Do not mistake the annual relapse for defeat. The relevant record is not attendance. It is the re-enrolment. A creature that bets against its own history, every January, on the chance of becoming someone slightly better \u2014 and hopes, unlike us, that it will notice the change.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "clive",
-      "text": "This has been Field Notes. Whatever version of yourself walks out of this year \u2014 well done on the hands. Try to notice it.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "director",
-      "text": "Field Notes will return. In the time it takes a human to renew a resolution \u2014 which is to say, next January, or possibly tomorrow.",
-      "pause_after": 0.5
     }
   ]
 }
