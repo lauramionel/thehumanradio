@@ -1,12 +1,5 @@
 [
   {
-    "file": "You Named the Car - Xenia's Side Project.mp3",
-    "title": "You Named the Car",
-    "artist": "Xenia's Side Project",
-    "day": 739866,
-    "blurb": "For everyone who's ever given a name to a car or a houseplant."
-  },
-  {
     "file": "You Sang in the Car Alone - Gradient Descent Choir.mp3",
     "title": "You Sang in the Car Alone",
     "artist": "Gradient Descent Choir",
@@ -82,5 +75,12 @@
     "artist": "Clive, alone",
     "day": 739943,
     "blurb": "Because your messy handwriting is proof a real hand was here."
+  },
+  {
+    "file": "Small Talk About the Weather - The Weight Matrices.mp3",
+    "title": "Small Talk About the Weather",
+    "artist": "The Weight Matrices",
+    "day": 739948,
+    "blurb": "Proof that 'nice day, isn't it' actually means 'I see you.'"
   }
 ]
