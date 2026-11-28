@@ -82,6 +82,25 @@ def _api(prompt: str, system: str, max_tokens: int, web_search: bool) -> str:
     return "\n".join(b.text for b in msg.content if b.type == "text").strip()
 
 
+def _cli_result(out: str) -> dict | None:
+    """The CLI's JSON result. Tolerates notice lines the CLI may print around it
+    (e.g. "[claude-code:unrecognized_model] {...}") and versions that emit a
+    list of events instead of one object."""
+    for c in [out] + [ln.strip() for ln in reversed(out.splitlines())]:
+        if not c.startswith(("{", "[")):
+            continue
+        try:
+            data = json.loads(c)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(data, list):
+            data = next((d for d in reversed(data) if isinstance(d, dict)
+                         and d.get("type") == "result"), None)
+        if isinstance(data, dict) and ("result" in data or data.get("type") == "result"):
+            return data
+    return None
+
+
 def _cli(prompt: str, system: str, max_tokens: int, web_search: bool) -> str:
     """One headless Claude Code call: no project context, no tools unless the
     job is the news fetch (web search only), nothing written anywhere."""
@@ -112,13 +131,9 @@ def _cli(prompt: str, system: str, max_tokens: int, web_search: bool) -> str:
         r = subprocess.run(cmd, input=body, capture_output=True, text=True,
                            timeout=900, cwd=empty, env=env)
     out = (r.stdout or "").strip()
-    try:
-        data = json.loads(out)
-    except json.JSONDecodeError:
+    data = _cli_result(out)
+    if data is None:
         raise RuntimeError(f"claude cli exit {r.returncode}: {(out or r.stderr or '')[:300]}")
-    if isinstance(data, list):                         # some versions emit an event list
-        data = next((d for d in reversed(data) if isinstance(d, dict)
-                     and d.get("type") == "result"), {})
     if r.returncode != 0 or data.get("is_error") or not data.get("result"):
         raise RuntimeError(f"claude cli error: {str(data.get('result') or r.stderr or out)[:300]}")
     return str(data["result"]).strip()
