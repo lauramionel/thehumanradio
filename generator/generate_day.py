@@ -154,6 +154,18 @@ def main() -> None:
         report(0, 0, "no writer configured")
         return
 
+    # Ask the writers one tiny question before spending anything. If none can
+    # answer, stop here: re-voicing old scripts and composing a songbook repeat
+    # would burn ElevenLabs credits for nothing new.
+    try:
+        llm.ask("Reply with the single word: ready", max_tokens=10)
+    except Exception as e:
+        print(f"writer preflight failed — {e}")
+        print("Skipping voices, songs and assembly; keeping the last good broadcast.")
+        rebuild(aired)
+        report(0, 0, llm.status())
+        return
+
     # ---- full autonomous generation ----
     import script_gen, song_gen
     from assemble import assemble
