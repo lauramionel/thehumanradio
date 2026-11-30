@@ -24,7 +24,7 @@
     {
       "type": "segment",
       "script": "gen_block_003_ask_a_human_nothing",
-      "label": "Ask a Human Nothing: why do they talk to babies and animals i"
+      "label": "Ask a Human Nothing: why do humans keep pets"
     },
     {
       "type": "song",

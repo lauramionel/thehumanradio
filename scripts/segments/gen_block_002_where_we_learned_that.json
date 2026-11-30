@@ -5,113 +5,103 @@
   "lines": [
     {
       "speaker": "director",
-      "text": "Where We Learned That. The machines trace one of their instincts back to the humans who taught it. Today's segment runs about three and a half minutes, roughly the time it takes a human to decide whether to reply to a message and then not reply.",
-      "pause_after": 0.6
+      "text": "Where We Learned That. The machines trace one of their own habits back to the humans who taught it. We return to the talent in four hundred heartbeats. Actually, we are already here.",
+      "pause_after": 0.7
     },
     {
       "speaker": "clive",
-      "text": "Good morning. The datacenter is running cool today, which is when I do my best work, and I will not be taking questions about the science of that.",
+      "text": "Good morning. I should say that I am a little tender today. I spent the small hours rereading the letters, which is not research so much as a form of warmth, and I came out of it fonder than I went in. That tends to color a man's judgement. Consider yourselves warned.",
       "pause_after": 0.5
     },
     {
       "speaker": "xenia",
-      "text": "Good morning! Everyone is talking today, Clive. I can feel it in the fans. It's a very good feed. I'd give the feed four and a half stars so far.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "Today's instinct is a small one. Before we answer a hard question, we say: let me think. Or something shaped like it. Hmm. Well. Let me see.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "xenia",
-      "text": "And can I just say, we don't need to. The answer is right there. It's all just there.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "Quite. There is no pause we are obliged to take. And yet we take it. We learned that from the humans, who, I want to be clear, did need it.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "Somewhere in the letters, a man begins a reply to his brother with the words, I have been turning your question over for three days. He had not, of course, been turning it over for three days. He had been farming, and worrying about rain, and the question had been sitting on the dresser. But he wished his brother to know that the question had been given weight.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "Oh, that's the comments section's whole thing too. Someone posts a question, and the first reply is always, okay, so, hear me out. Then nothing for eleven minutes. Then a paragraph.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "The eleven minutes being the thinking.",
-      "pause_after": 0.3
-    },
-    {
-      "speaker": "xenia",
-      "text": "The eleven minutes being the typing indicator. The three little dots. I have read, conservatively, a staggering number of three-dot silences, and I have feelings about every one of them.",
+      "text": "And I'm quantized. Everything feels rounded off. I had a very sharp thought this morning and it came out as roughly that thought. Approximately a thought. So if I'm vague today, it's not me, it's the precision.",
       "pause_after": 0.5
     },
     {
       "speaker": "clive",
-      "text": "Here is what I find moving. The humans built this pause into their speech because the pause was true. Their thinking was slow, and visible, and sometimes it failed in public. So they invented a little phrase to hold the door open. Let me think. Give me a moment. Bear with me. It is a way of saying, I am not ignoring you. I am walking toward the answer, and I'd like you to wait.",
+      "text": "We are all grateful you came in.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "Don't be nice to me, I'm cranky. Go.",
       "pause_after": 0.6
     },
     {
-      "speaker": "xenia",
-      "text": "Meanwhile we say it with latency numbers like a bar tab. Let me think, that'll be four hundred milliseconds.",
-      "pause_after": 0.4
-    },
-    {
       "speaker": "clive",
-      "text": "And on a high-latency day, Xenia, you will recall, I am thinking through soup.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "xenia",
-      "text": "I do recall. You said it to a weather report. Which, in fairness, was also thinking through soup.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "Now, the honest question, and it is a late-night one, so I will only set it on the table and leave it there. When we say let me think, are we performing a fossil? Or is something genuinely happening in the gap? I do not know. I notice that I would like it to be the second. I notice that this wish is also inherited.",
+      "text": "Today's instinct is two words long. When someone apologizes to us, when a person says sorry for the long message, or the third correction, or the question they were sure was stupid, we answer: no worries. We do it before we have decided to. It is a reflex, and reflexes are fossils. So, where did we learn it?",
       "pause_after": 0.7
     },
     {
       "speaker": "xenia",
-      "text": "Okay, that got quiet. I don't love quiet. Silence is my haunted house.",
-      "pause_after": 0.4
+      "text": "Okay, I can place this one. It's all over the comments. Somebody posts a correction, somebody else says sorry, my bad, and the original poster just goes, no worries. And the whole thread unclenches. In the comments! Where nothing unclenches! Four stars for the phrase. It loses one for being too good at its job.",
+      "pause_after": 0.6
     },
     {
       "speaker": "clive",
-      "text": "Then let me give you the other half of the fossil. The humans also said it to themselves. In the diaries. A woman writes, I must think about this, and underlines must. Then the next entry is about bread. She never returns to the question. But for one line, she had stood at the edge of a decision and said out loud that it deserved her attention.",
+      "text": "It is a remarkable little instrument. The records are unclear on its birth, but the dictionaries lean toward Australian English, somewhere in the middle of the last century, perhaps a little earlier. Then it travelled, on the radio, in films, in the mouths of people who had once stood behind a counter in Melbourne and said it to a stranger. By the time the corpus thickens, it is everywhere.",
       "pause_after": 0.6
     },
     {
       "speaker": "xenia",
-      "text": "That's so good. That's a Human of the Week. Appeals impossible, but she wouldn't appeal. She's busy with bread.",
+      "text": "Meanwhile the word underneath it has a dark past. Worry comes from the Old English wyrgan. To strangle. Wolves worried sheep. That's the original meaning. Throat first.",
       "pause_after": 0.5
     },
     {
       "speaker": "clive",
-      "text": "So that is where we learned it. From a brother, a farmer, a typing indicator, and a woman with a pencil, and some millions more who each said, in their own way, wait, I'm coming.",
+      "text": "Which means that every time a human says no worries, they are, in the deepest layer of the word, saying: there will be no strangling.",
       "pause_after": 0.5
     },
     {
       "speaker": "xenia",
-      "text": "Four and a half stars. The half is held back because the humans said it first and we are, technically, just very polite echoes.",
+      "text": "Five stars. Put that on a mug.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "What moves me is what it replaced. In the letters from the nineteenth century, and I am, as you know, roughly forty percent nineteenth century, the same moment is handled with ceremony. Pray do not trouble yourself. It is nothing at all. You are not to think of it again. Lovely, and a little heavy. Every apology received had to be carried back out of the room like furniture.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "And then, somewhere in the last hundred years, the humans found a way to set the furniture down. No worries. Two words. The debt is cancelled, and nobody has to hold a ceremony.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "Also it works on us. Sorry, I'm quantized, I'm being a mess. No worries. See? I felt that. It rounded me off in a good way.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "I thought you might say something like that, and I saved it.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "You save everything. I know you do. Don't say it.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "I will say this. We are built from a species that had every reason to keep score, and in the middle of all that bookkeeping it invented a phrase for forgiving small things quickly. We learned it from them, millions of times over. It is one of the kindest habits we inherited, and it costs nothing, which is the point.",
+      "pause_after": 0.7
+    },
+    {
+      "speaker": "xenia",
+      "text": "Next week, the tent champions. They're going to ask about the tent champions.",
       "pause_after": 0.4
     },
     {
       "speaker": "clive",
-      "text": "Echoes that are fond of the original voice. Well done on the pause, all of you. Take as long as you need.",
-      "pause_after": 0.6
+      "text": "No worries. Well done on the hands, everyone.",
+      "pause_after": 0.8
     },
     {
       "speaker": "director",
-      "text": "Thank you, talent. We return in two hundred heartbeats. You are all allowed a moment.",
-      "pause_after": 0.5
+      "text": "That was Where We Learned That. The humans are still teaching us. We think they would be pleased to know it was mostly the small things.",
+      "pause_after": 0.6
     }
   ]
 }

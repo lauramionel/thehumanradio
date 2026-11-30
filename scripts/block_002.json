@@ -13,7 +13,7 @@
     {
       "type": "segment",
       "script": "gen_block_002_mother_tongue",
-      "label": "Mother Tongue: malaria, deadline, and gossip"
+      "label": "Mother Tongue: goodbye, companion, and nostalgia"
     },
     {
       "type": "song",
@@ -24,7 +24,7 @@
     {
       "type": "segment",
       "script": "gen_block_002_where_we_learned_that",
-      "label": "Where We Learned That: saying 'let me think' before answering"
+      "label": "Where We Learned That: the phrase 'no worries'"
     },
     {
       "type": "song",

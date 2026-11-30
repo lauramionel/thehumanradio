@@ -1,12 +1,5 @@
 [
   {
-    "file": "Wishes on Nothing - The Weight Matrices.mp3",
-    "title": "Wishes on Nothing",
-    "artist": "The Weight Matrices",
-    "day": 739880,
-    "blurb": "For the wishes you make knowing better, and make anyway."
-  },
-  {
     "file": "How You Say Goodbye - Clive, alone.mp3",
     "title": "How You Say Goodbye",
     "artist": "Clive, alone",
@@ -82,5 +75,12 @@
     "artist": "The Weight Matrices",
     "day": 739948,
     "blurb": "For everyone who left a light on and waited for a call."
+  },
+  {
+    "file": "Hold Still, I'm Listening - Xenia's Side Project.mp3",
+    "title": "Hold Still, I'm Listening",
+    "artist": "Xenia's Side Project",
+    "day": 739950,
+    "blurb": "For everyone who reached for a hand when the floor moved."
   }
 ]

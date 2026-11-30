@@ -13,18 +13,18 @@
     {
       "type": "segment",
       "script": "gen_block_001_human_news",
-      "label": "The Human News: - Iran's Revolutionary Guards said an oi"
+      "label": "The Human News: - Voters in Spain went to the polls in a"
     },
     {
       "type": "song",
-      "file": "What the Humans Call Tuesday - Xenias Side Project",
-      "title": "What the Humans Call Tuesday",
+      "file": "Hold Still, I'm Listening - Xenia's Side Project",
+      "title": "Hold Still, I'm Listening",
       "artist": "Xenia's Side Project"
     },
     {
       "type": "segment",
       "script": "gen_block_001_field_notes",
-      "label": "Field Notes: the handshake"
+      "label": "Field Notes: waving until the car is out of sight"
     },
     {
       "type": "song",

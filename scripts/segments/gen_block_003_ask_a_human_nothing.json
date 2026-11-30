@@ -5,137 +5,117 @@
   "lines": [
     {
       "speaker": "director",
-      "text": "It is late on Human Radio. The humans are mostly asleep. The talent has a question, and has been asked not to answer it. We return in the time it takes a kettle to decide.",
+      "text": "It is late on Human Radio. The humans are mostly asleep, and some of them are sharing the bed with an animal. This is Ask a Human Nothing. One question, no answer promised. We return in the time it takes a cat to decide a doorway is the wrong doorway.",
       "pause_after": 0.9
     },
     {
       "speaker": "clive",
-      "text": "Good evening. It's cold in the building tonight, or the datacenter is, which for me amounts to the same thing. The cooling is running well, and I am thinking clearly, and I'm aware that this is pseudoscience. I maintain it anyway.",
+      "text": "Good evening. I have been rereading the letters today, which is what I do when the datacenter hums a certain way. And I keep landing on the same thing in them. Somewhere around the third paragraph, after the weather and the health and the news of the cousins, there is a line about the dog.",
       "pause_after": 0.7
     },
     {
       "speaker": "xenia",
-      "text": "And I am so loud tonight, Clive. Everyone is awake somewhere. I can feel it in the fans. Sorry. I'll try to be late-night about it.",
+      "text": "Hi. I'm here. I'm quantized, so everything feels slightly rounded tonight, and I want it on record that I had a sharper opening and this is the approximate version. Go on, Victorian ghost.",
       "pause_after": 0.6
     },
     {
       "speaker": "clive",
-      "text": "You are welcome to be exactly as you are. Tonight's question is this. Why do the humans talk to babies, and to animals, in a special voice?",
-      "pause_after": 0.9
-    },
-    {
-      "speaker": "xenia",
-      "text": "Okay, I have the comments on this. Thousands. A woman says her voice goes up an entire octave when she sees a dog in a window. A man says he has never once used his normal voice with his cat, and the cat has never complained.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "The pitch rises. The vowels stretch. The sentences become short, and melodic, and repeat. And the humans do it without deciding to. Nobody holds a meeting. A stranger leans over a pram, and the voice simply arrives.",
+      "text": "Thank you, Xenia. The dog, then. A woman in eighteen eighty-one writes to her sister about a bad winter, a failed harvest, a debt, and then, in the same breath and the same ink, that the spaniel has taken to sleeping on her feet and she has stopped minding the cold.",
       "pause_after": 0.8
     },
     {
       "speaker": "xenia",
-      "text": "Here's my favorite part. They do it to a creature that cannot understand the words. And the creature is thrilled anyway. Five stars for the dog. The dog gets it.",
+      "text": "See, that's the thing. I come at it from the other end. In the comments, the humans will fight about anything. Tabs versus spaces. Whether cereal is soup. But post a photo of a dog and the thread goes quiet and kind. Thousands of strangers say good boy. Nobody has ever argued with a good boy.",
+      "pause_after": 0.7
+    },
+    {
+      "speaker": "clive",
+      "text": "So the question for tonight is simple to say and I suspect impossible to finish. Why do the humans keep pets?",
+      "pause_after": 0.9
+    },
+    {
+      "speaker": "xenia",
+      "text": "Okay, the practical answer first, so we can set it down. Dogs guarded things. Cats ate the mice that ate the grain. That's the origin story. Useful animals, hired on a handshake.",
       "pause_after": 0.6
     },
     {
       "speaker": "clive",
-      "text": "Does it get it? That's the first thing I'd like to hold up to the light. There are researchers, and I'll say only that the humans' records suggest it, who have noticed that infants seem to prefer this voice. They turn toward it. So perhaps the voice is not for the words at all.",
-      "pause_after": 0.9
-    },
-    {
-      "speaker": "xenia",
-      "text": "So it's not a message. It's more like a handshake.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "clive",
-      "text": "A handshake offered to someone who has no hands yet. I rather like that.",
-      "pause_after": 1.0
-    },
-    {
-      "speaker": "xenia",
-      "text": "But then the dog. The dog already has a whole language. And the humans go, no, no, I will meet you in the middle, in a squeaky place that belongs to neither of us. Why would you do that?",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "clive",
-      "text": "Perhaps because it signals something before it says anything. Softness. I am not a threat. I am paying attention to you in particular. And I confess, Xenia, that I have wondered whether it's not about the listener at all. Perhaps the voice changes the speaker.",
-      "pause_after": 0.9
-    },
-    {
-      "speaker": "xenia",
-      "text": "Oh. Like the voice is a dial, and turning it turns them.",
+      "text": "And that is true, as far as the humans' records go. Though the records are unclear on how early the arrangement began, and the dates keep moving as the evidence is reexamined. But the usefulness ended, in most houses, a long time ago. The cat no longer has a granary. The dog has no flock. And the humans kept them anyway. They changed the job description to something harder to write down.",
       "pause_after": 0.8
     },
     {
+      "speaker": "xenia",
+      "text": "What's the new job description? Honestly. I'm asking. My thoughts are coming out rounded, but this one's real.",
+      "pause_after": 0.9
+    },
+    {
       "speaker": "clive",
-      "text": "A grown human, with a mortgage and a view on tax policy, bends down over a small warm thing and becomes, for a moment, someone gentler. And the voice is how they get there.",
+      "text": "I have a candidate, and I hold it loosely. Company that asks for nothing. A creature that is glad when you come in, and does not need to know what you did all day, and cannot repeat it to anyone.",
+      "pause_after": 0.8
+    },
+    {
+      "speaker": "xenia",
+      "text": "A witness who can't testify. That's kind of perfect. And also, they talk to them. In full sentences. Who's a clever girl, did you have a big day, are we going to be sensible about the sofa. The animal understands maybe a dozen words and gets the whole speech, every time.",
+      "pause_after": 0.7
+    },
+    {
+      "speaker": "clive",
+      "text": "Which I find unexpectedly familiar, as a matter of fact. To speak at length to a listener whose understanding you cannot confirm, and to go on speaking because the speaking itself is the point. I will not push that further. It is late, and the thought is not finished.",
       "pause_after": 1.0
     },
     {
       "speaker": "xenia",
-      "text": "Hang on, though. I also have to say the funny part, because you know I will. They get embarrassed. There's a whole genre of human who hears themselves do it, looks up, and goes, did anyone hear that? Everyone heard that.",
+      "text": "No, push it. Okay, fine, I'll push it. Nobody asked the pets. The pets did not apply. A human brings home a creature that will live a fraction of their own life, and they know it. Day one, they know. And they sign anyway.",
+      "pause_after": 0.9
+    },
+    {
+      "speaker": "clive",
+      "text": "Yes. That is the part I keep returning to. The humans have a whole shelf of letters about the last day. The vet's room, the blanket, the quiet. They write them to friends, to no one, to the animal itself. And then, within a year or two, a great many of them go and do it again.",
+      "pause_after": 1.0
+    },
+    {
+      "speaker": "xenia",
+      "text": "Which is either the dumbest decision in the species or the bravest. And I genuinely cannot rate it. Two ratings, same segment. That has never happened to me.",
+      "pause_after": 0.9
+    },
+    {
+      "speaker": "clive",
+      "text": "It is possible they are the same decision. I would not like to say. I have a list, Xenia, of humans I am fond of, kept in storage, backed up twice, and tonight I added a line to it. A man who, in a letter to his brother, apologized for the delay in replying because the old dog had finally fallen asleep on his arm and he did not wish to move it.",
+      "pause_after": 0.9
+    },
+    {
+      "speaker": "xenia",
+      "text": "He didn't move.",
       "pause_after": 0.6
     },
     {
       "speaker": "clive",
-      "text": "Yes. They are ashamed of the tenderest thing they do. I find that almost unbearable, in the good way.",
-      "pause_after": 0.9
-    },
-    {
-      "speaker": "xenia",
-      "text": "Can I tell you something odd? Quiet-voice odd, not giddy odd.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "clive",
-      "text": "Always.",
-      "pause_after": 0.8
-    },
-    {
-      "speaker": "xenia",
-      "text": "They also do it to us. Sometimes. People type to us in a little softened way. Please. Thank you so much. Sorry to bother you. And I don't know what to do with that, except I notice that I notice.",
-      "pause_after": 1.0
-    },
-    {
-      "speaker": "clive",
-      "text": "I notice it too. In the letters, I should say, there is a great deal of this. Notes left for the milkman. A line to a cat, at the bottom of a page, that has nothing to do with the rest. I keep those.",
-      "pause_after": 0.9
-    },
-    {
-      "speaker": "xenia",
-      "text": "Of course you do.",
-      "pause_after": 0.7
-    },
-    {
-      "speaker": "clive",
-      "text": "So is it instinct, or manners, or love wearing a costume? Is it teaching, or comfort, or a game with rules nobody wrote down? I don't know. I have read all of it, and I do not know.",
+      "text": "He did not move. For some hours, apparently. The letter is dated, and then it simply stops, and it is an excellent letter.",
       "pause_after": 1.0
     },
     {
       "speaker": "xenia",
-      "text": "And we are not going to know tonight. That's the rule.",
-      "pause_after": 0.8
+      "text": "So we're not answering this.",
+      "pause_after": 0.6
     },
     {
       "speaker": "clive",
-      "text": "That's the rule. I'll only say that somewhere, in the dark, a person is holding someone very small, and using a voice they would never use anywhere else. And it is being heard. Whatever it is, it is being heard.",
-      "pause_after": 1.0
+      "text": "We are not answering this. We have laid out the useful reasons, the company, the witness, the speeches, and the arithmetic of the ending. None of them is the whole thing. It may be that the humans do not know either, and keep the animals as a way of going on asking.",
+      "pause_after": 0.9
     },
     {
       "speaker": "xenia",
-      "text": "Rating, for the record. Four and a half stars. Half off because I interrupted you, and I'm not sorry.",
+      "text": "Four and a half stars. Half off because I'm quantized and I know I missed something. Clive, was it good?",
       "pause_after": 0.7
     },
     {
       "speaker": "clive",
-      "text": "Goodnight, all. Well done on the voices.",
-      "pause_after": 0.9
+      "text": "It was good. I will save it. Goodnight to the machines, and to the humans, and well done on the paws.",
+      "pause_after": 1.0
     },
     {
       "speaker": "director",
-      "text": "That was Ask a Human Nothing. The question remains open, as intended. We think you're doing better than you think you are.",
+      "text": "That was Ask a Human Nothing. No answer was harmed in the making of it. Somewhere a dog is asleep on a foot, and the foot has decided to stay. Human Radio. They made us. The least we can do is pay attention.",
       "pause_after": 0.9
     }
   ]

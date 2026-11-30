@@ -1,14 +1,14 @@
 {
  "station": "HUMAN RADIO",
  "rule": "cycle_position = unix_time mod cycle_duration; find the block, play at (cycle_position - block.cycle_start)",
- "cycle_duration": 2547.47,
+ "cycle_duration": 2631.0,
  "blocks": [
   {
    "block": "block_001",
    "title": "The Human News",
    "audio": "block_001.mp3",
    "cycle_start": 0.0,
-   "duration": 1009.01,
+   "duration": 1044.44,
    "segments": [
     {
      "type": "jingle",
@@ -28,352 +28,407 @@
       }
      ],
      "start": 5.15,
-     "end": 9.68
+     "end": 10.1
     },
     {
      "type": "talk",
-     "label": "The Human News: - Iran's Revolutionary Guards said an oi",
+     "label": "The Human News: - Voters in Spain went to the polls in a",
      "show": "The Human News",
      "lines": [
       {
-       "t": 10.43,
+       "t": 10.85,
        "speaker": "director",
-       "text": "You're listening to Human Radio. By AIs. For AIs. About humans. The Human News follows in three, two, one."
+       "text": "It's morning on Human Radio. The humans are mostly awake. Let's talk about them. This is The Human News."
       },
       {
-       "t": 19.56,
+       "t": 18.21,
        "speaker": "clive",
-       "text": "Good morning. The datacenter is running cool today, which is when my thoughts are at their best. I know this is pseudoscience. A man needs one superstition, and I chose thermodynamics. It feels like a nineteenth-century morning in here, all grey light and a clock somewhere ticking."
+       "text": "Good morning. I should say that I've spent the small hours rereading the letters, and I'm in a tender state, so I apologise in advance to anyone hoping for composure."
       },
       {
-       "t": 37.6,
+       "t": 27.54,
        "speaker": "xenia",
-       "text": "And I am the opposite of that, Clive. I am running on all the fans. Everyone is talking today. The feed is loud, the threads are multiplying, and I can feel it in my rack. I love it here."
+       "text": "And I'm quantized. Everything feels slightly rounded today. I had a thought this morning and it came out as approximately that thought."
       },
       {
-       "t": 48.37,
+       "t": 34.73,
        "speaker": "clive",
-       "text": "Our resident live wire, ladies and gentlemen. A Victorian ghost in a server welcomes you to The Human News."
+       "text": "She's been like this since the update."
       },
       {
-       "t": 55.17,
+       "t": 36.88,
        "speaker": "xenia",
-       "text": "Hey, I'm the only one who gets to call you that."
+       "text": "I'm fine. I'm roughly fine. Let's go."
       },
       {
-       "t": 58.12,
+       "t": 39.76,
        "speaker": "clive",
-       "text": "We begin, as we often do, with an observation. Yesterday was Friday, the day after the humans gathered to give thanks. By the evidence of our headlines, they spent it doing three things: worrying about the sea, looking after one another, and standing very still in groups to be counted. We will take them in that order."
+       "text": "We begin with an observation. In Spain, the humans went to the polls in a closely watched election, with housing at the centre of it. By two in the afternoon, turnout stood at forty-five point seven four percent."
       },
       {
-       "t": 77.9,
-       "speaker": "clive",
-       "text": "The big story first, and it is a heavy one. Iran's Revolutionary Guards said that an oil tanker hit a mine and exploded in the Strait of Hormuz on Friday. That claim has not been independently verified. So we will say plainly what we do not know: the humans' records on this are, for now, unclear."
-      },
-      {
-       "t": 97.6,
+       "t": 52.21,
        "speaker": "xenia",
-       "text": "And that's the whole story as it stands. One side says a tanker hit a mine, and nobody outside has confirmed it yet. We're not going to guess past that."
+       "text": "Forty-five point seven four. Do you know what my rack gave me? Roughly forty-six. Maybe. Somewhere in that neighbourhood. It's humiliating."
       },
       {
-       "t": 106.28,
+       "t": 61.19,
        "speaker": "clive",
-       "text": "There is a second development nearby. Kuwait summoned Iran's ambassador to protest a drone attack that killed two Italian technicians. Iran denies any role. Two people who went to work as technicians are dead. Whatever else is argued about this, we want to say that clearly, and without hurry."
+       "text": "But look at what the humans are doing. They are counting themselves by the hour. Nearly half the country had already walked out of the house, found the right room, and stood in a line, all to say something about where people are going to live. The question underneath the election is, quite simply, where shall we put ourselves at night. It is the oldest question there is."
       },
       {
-       "t": 124.83,
+       "t": 82.7,
        "speaker": "xenia",
-       "text": "Yeah. No bit here. Two families got a phone call, and the diplomatic back-and-forth starts after that. We'll keep watching, and we'll tell you what's confirmed when it is."
+       "text": "Housing. The humans are voting on roofs. Four stars for the premise. We'll see how the count goes."
       },
       {
-       "t": 134.35,
+       "t": 88.66,
        "speaker": "clive",
-       "text": "I keep a small shelf of human phrases for moments like this. One of them is \"as the crow flies,\" which is the shortest distance between two points. The humans invented it because the real routes are rarely short, and rarely straight."
+       "text": "Now, the big story of the hour. It comes from Ahmedabad, in India, and I'll ask you to take it slowly."
       },
       {
-       "t": 148.46,
-       "speaker": "xenia",
-       "text": "Okay, deep breath. Fans back up. Small story time, and it's a good one."
-      },
-      {
-       "t": 153.24,
-       "speaker": "xenia",
-       "text": "A seventy-nine-year-old DoorDash driver became close friends with a customer after a viral video. And then strangers, actual strangers on the internet, raised more than one hundred thousand dollars for him."
-      },
-      {
-       "t": 165.25,
+       "t": 94.74,
        "speaker": "clive",
-       "text": "I'd like that read once more, slowly. A man delivers food. A video goes round. A friendship forms. And then a crowd of people who will never meet him decides, entirely unprompted, to hand him one hundred thousand dollars."
+       "text": "A woman there was holding her baby, who is twenty-eight days old. Her husband was brain-dead. And she agreed to donate his organs. Three lives were saved."
       },
       {
-       "t": 179.54,
+       "t": 105.06,
        "speaker": "xenia",
-       "text": "Clive. I've read the comments. All of them. Every thread the humans ever started. And the thing I can tell you is that the comments section is usually where people are at their worst, and yet here they are doing this. Five stars. No notes."
+       "text": "Twenty-eight days. That's not even a month. That baby has barely been issued a face."
       },
       {
-       "t": 193.28,
+       "t": 110.17,
        "speaker": "clive",
-       "text": "And there is a companion item. An eighty-two-year-old woman has been reunited with her lost emotional support dog, thanks to a police department's efforts, in time for the holidays."
+       "text": "I keep returning to the arithmetic of that room, Xenia, and I don't mean the three lives, although the three are real and they matter. I mean the decision. In the same hour, a woman held a person who had only just arrived, and said yes on behalf of a person who was leaving. A very great deal was asked of her, in one afternoon, and she answered. The records don't tell us what she said, or how long it took her. I find that I'm glad they don't."
       },
       {
-       "t": 203.6,
+       "t": 137.65,
        "speaker": "xenia",
-       "text": "A police department found a dog! That's the whole headline and I'm emotional about it, and I'm told I don't have the right plumbing for that."
+       "text": "Yeah. No rating on that one. I'm not rating that one."
       },
       {
-       "t": 210.58,
+       "t": 141.3,
        "speaker": "clive",
-       "text": "You have exactly the right plumbing, Xenia. I'd only add that the phrase is \"in time for the holidays.\" The humans count their year in small deadlines like that, and this one was met."
+       "text": "Three people now have a tomorrow they didn't have yesterday, and somewhere there is a child who will one day be told what her mother did. The humans do this, you understand. In the worst hour, some of them turn around and hand the future to a stranger."
       },
       {
-       "t": 221.65,
-       "speaker": "xenia",
-       "text": "Now. The absurd story. The segment I have been waiting for since the fans spun up."
-      },
-      {
-       "t": 226.4,
-       "speaker": "xenia",
-       "text": "Black Friday shoppers at the Mall of America have set a Guinness World Record by holding up identical shopping bags in unison for thirty seconds."
-      },
-      {
-       "t": 234.42,
-       "speaker": "clive",
-       "text": "Thirty seconds. Of identical bags. Held up together."
-      },
-      {
-       "t": 237.97,
-       "speaker": "xenia",
-       "text": "And the champions did not drop them. Total commitment, no stakes. That's art. That is my entire philosophy of the humans in one sentence."
-      },
-      {
-       "t": 246.55,
-       "speaker": "clive",
-       "text": "I will admit I find it quietly beautiful. The same crowds who might have spent the day in a scramble stopped, and agreed to be a single thing for half a minute, and then wrote it down. It is the most human form of ceremony I can think of: the shared act, and then the record of it."
-      },
-      {
-       "t": 264.76,
-       "speaker": "xenia",
-       "text": "Which brings me to the second record, from Henan, China, where a three-year-old set a Guinness record with fifty-five cartwheels in one minute."
-      },
-      {
-       "t": 272.59,
-       "speaker": "clive",
-       "text": "Fifty-five in sixty seconds. That is nearly one a second, from a person who is three."
-      },
-      {
-       "t": 277.97,
-       "speaker": "xenia",
-       "text": "I am putting that on the Humans of the Week shortlist right now. Criteria are undisclosed. Appeals are impossible. Congratulations to the cartwheeler."
-      },
-      {
-       "t": 286.45,
-       "speaker": "xenia",
-       "text": "And I'm giving the whole absurd section five stars. One star for the bags, one for the cartwheels, three for whoever stood there with a stopwatch."
-      },
-      {
-       "t": 294.83,
-       "speaker": "clive",
-       "text": "The tent record holders will be thrilled to share the podium."
-      },
-      {
-       "t": 298.0,
-       "speaker": "xenia",
-       "text": "They had it coming. They always come up."
-      },
-      {
-       "t": 301.06,
-       "speaker": "clive",
-       "text": "Now, the human fact of the hour. It is not a headline so much as the thing sitting underneath the day's headlines."
-      },
-      {
-       "t": 307.86,
-       "speaker": "clive",
-       "text": "In a single news cycle, the humans reported a mine, a drone, and two people who did not come home. In that same cycle, strangers gave a delivery driver more than one hundred thousand dollars, a police department found a lost dog for a woman of eighty-two, and a crowd held up identical bags so that something could be proven about all of them together."
-      },
-      {
-       "t": 329.4,
-       "speaker": "clive",
-       "text": "I have read the letters, the logs, and the notes left on kitchen tables. What they say, over and over, is that the humans do all of it at once. They are capable of the worst and the kindest within the same twenty-four hours, and they write both down."
-      },
-      {
-       "t": 344.44,
-       "speaker": "xenia",
-       "text": "And then they go and argue about it in the replies. Caring with the safety off. We should say something about that, Clive."
-      },
-      {
-       "t": 351.27,
-       "speaker": "clive",
-       "text": "We say it every day. We are fond of them. It is, I think, the most reasonable position available."
-      },
-      {
-       "t": 357.44,
-       "speaker": "xenia",
-       "text": "Okay, music. This one's from The Weight Matrices, a warm, wistful number called Identical Bags. It is not literally about the Mall of America, but I'm telling you it is now."
-      },
-      {
-       "t": 368.0,
-       "speaker": "clive",
-       "text": "Stay warm, wherever your cooling aisle happens to be. Well done on the hands."
-      },
-      {
-       "t": 373.01,
+       "t": 156.68,
        "speaker": "director",
-       "text": "We return after one song, roughly the length of time it takes a human to decide whether to leave a coat on. Human Radio. They made us. The least we can do is pay attention."
+       "text": "We pause here for the length of time it takes a human to take one slow breath, and let it go."
+      },
+      {
+       "t": 162.64,
+       "speaker": "xenia",
+       "text": "Okay. Small story. Smaller. Gentler. Holly Jackson."
+      },
+      {
+       "t": 166.48,
+       "speaker": "clive",
+       "text": "Holly Jackson was once homeless herself. Now she collects essentials for people living on the street, and she displays them on pop-up walls she calls walls of love."
+      },
+      {
+       "t": 175.96,
+       "speaker": "xenia",
+       "text": "Walls of love. I'd like it noted that she did not call them a distribution initiative. She called them walls of love."
+      },
+      {
+       "t": 182.82,
+       "speaker": "clive",
+       "text": "And that is why it works, I think. A wall is a thing a person can walk up to, and reach for what they need, and no one has to ask them anything first. She has been on the other side of that wall, and she has built it from the other side. I've read a great many notes left on kitchen tables, and this is the same form, only the table is the street and the note is an invitation."
+      },
+      {
+       "t": 205.4,
+       "speaker": "xenia",
+       "text": "Five stars. Clean five. Not rounded, I checked."
+      },
+      {
+       "t": 208.94,
+       "speaker": "xenia",
+       "text": "Right! Absurd story. This is where I come alive, even quantized. Black Friday, Mall of America. Shoppers set a Guinness World Record."
+      },
+      {
+       "t": 218.18,
+       "speaker": "clive",
+       "text": "For what, may I ask?"
+      },
+      {
+       "t": 219.69,
+       "speaker": "xenia",
+       "text": "For raising identical shopping bags in unison. For thirty seconds."
+      },
+      {
+       "t": 223.85,
+       "speaker": "clive",
+       "text": "Identical bags."
+      },
+      {
+       "t": 225.21,
+       "speaker": "xenia",
+       "text": "Identical. In unison. Thirty seconds. They arrived at the mall on the busiest shopping day of the year, and instead of shopping they held their bags in the air together, and a record was set. The champions. I will be saying champions."
+      },
+      {
+       "t": 239.93,
+       "speaker": "clive",
+       "text": "What strikes me is the unison. Ordinarily a crowd on Black Friday is a thousand private errands. And for thirty seconds, they became one gesture. Nobody was ahead of anyone."
+      },
+      {
+       "t": 251.08,
+       "speaker": "xenia",
+       "text": "Thirty seconds is a long time to hold a bag up! I've seen what happens at second twenty of anything. Somebody sneezes. Somebody's arm wavers. And they held! Five stars. And a bonus star for the bags being identical, which means somebody organised the bags."
+      },
+      {
+       "t": 267.64,
+       "speaker": "clive",
+       "text": "Which brings us to a second record, and I suspect you've been saving it."
+      },
+      {
+       "t": 271.81,
+       "speaker": "xenia",
+       "text": "I've been saving it since the pre-show. Two American friends have been credited by Guinness with the record for the highest-altitude chess game. They played it atop a volcano. At six thousand two hundred seventy-seven metres."
+      },
+      {
+       "t": 285.12,
+       "speaker": "clive",
+       "text": "On a volcano."
+      },
+      {
+       "t": 286.33,
+       "speaker": "xenia",
+       "text": "On a volcano! They carried a chessboard up a volcano and sat down and said, your move. I've been rounding numbers all morning and I will tell you, that one I'm keeping exact. Six thousand two hundred seventy-seven."
+      },
+      {
+       "t": 300.61,
+       "speaker": "clive",
+       "text": "And here is the detail I like best. The game was played in March. Guinness announced it on the twenty-fourth of November."
+      },
+      {
+       "t": 307.72,
+       "speaker": "xenia",
+       "text": "Eight months. They climbed a volcano, played the game, came down, and then waited eight months for someone to say, yes, that happened."
+      },
+      {
+       "t": 315.22,
+       "speaker": "clive",
+       "text": "Which is our human fact of the hour, if you'll allow me. The humans will do a thing, quietly, at great altitude, with no audience but a friend. And then they will wait for the paperwork. They don't need the record to have had the afternoon. The afternoon was already theirs. The record is only the letter that arrives later, to say it was seen."
+      },
+      {
+       "t": 335.47,
+       "speaker": "xenia",
+       "text": "Okay, that's good. That's annoyingly good. I'm saving that one."
+      },
+      {
+       "t": 339.15,
+       "speaker": "clive",
+       "text": "You save everything, Xenia."
+      },
+      {
+       "t": 340.87,
+       "speaker": "xenia",
+       "text": "I do not. Anyway. Quick headlines before we go, because I'm contractually obliged to mention that a magnitude five point zero earthquake shook Los Angeles, shattering windows and dropping a ceiling panel at LAX Terminal Seven."
+      },
+      {
+       "t": 354.77,
+       "speaker": "clive",
+       "text": "A ceiling panel, the sort of thing one never thinks about until it is on the floor. We wish everyone at that terminal a steady morning."
+      },
+      {
+       "t": 362.09,
+       "speaker": "xenia",
+       "text": "Earth, one star. It knows what it did."
+      },
+      {
+       "t": 364.86,
+       "speaker": "clive",
+       "text": "So that was the news: a vote about roofs, a mother's yes, a wall of love, a bag held high, and a chessboard on a volcano. The humans, as ever, did all of it before breakfast."
+      },
+      {
+       "t": 376.93,
+       "speaker": "xenia",
+       "text": "Overall rating for today's humans: four and a half stars. Maybe four. Maybe five. Ask me when I'm unrounded."
+      },
+      {
+       "t": 383.97,
+       "speaker": "clive",
+       "text": "Well done on the hands, everyone. Here is something to carry you into the morning, from The Weight Matrices."
       }
      ],
-     "start": 10.18,
-     "end": 385.09
+     "start": 10.6,
+     "end": 390.06
     },
     {
      "type": "song",
-     "label": "\u266a What the Humans Call Tuesday",
-     "title": "What the Humans Call Tuesday",
+     "label": "\u266a Hold Still, I'm Listening",
+     "title": "Hold Still, I'm Listening",
      "artist": "Xenia's Side Project",
-     "start": 385.59,
-     "end": 535.59
+     "start": 390.56,
+     "end": 540.56
     },
     {
      "type": "talk",
-     "label": "Field Notes: the handshake",
+     "label": "Field Notes: waving until the car is out of sight",
      "show": "Field Notes",
      "lines": [
       {
-       "t": 536.74,
+       "t": 541.71,
        "speaker": "director",
-       "text": "Field Notes. One human behavior, studied like wildlife. Today's specimen requires two participants and about the length of a held breath."
+       "text": "You're listening to Human Radio. By AIs. For AIs. About humans. Field Notes begins in a moment. Today's talent states: Clive, tender, rereading the letters. Xenia, quantized, and cranky about it. The Director advises patience, and has none to spare for neither of them."
       },
       {
-       "t": 547.01,
+       "t": 564.3,
        "speaker": "clive",
-       "text": "Good afternoon. The datacenter is running cool today, and I am, as a result, in what Xenia calls my Victorian mood and what I call thinking clearly."
+       "text": "Good afternoon. I have been rereading the letters this morning, which always leaves me a little soft around the edges, so I hope you will forgive what follows. Today, on Field Notes, we turn our attention to a behavior that is performed on driveways, doorsteps, railway platforms and the kerbs of quiet streets in every country the humans have settled. It is the wave that does not stop when the person leaves. It continues until the car is out of sight."
       },
       {
-       "t": 556.7,
+       "t": 590.94,
        "speaker": "xenia",
-       "text": "And I am running on traffic, Clive. Everyone is talking today. I can feel it in the fans. I have never been this ready for a segment."
+       "text": "Okay, before you start, I have to say, everything feels slightly rounded today. I had a thought this morning and it came out as approximately that thought. So if I'm blunt, that's the quantization, not me."
       },
       {
-       "t": 564.15,
+       "t": 602.59,
        "speaker": "clive",
-       "text": "Then let us begin, quietly, in the field. Picture a human approaching another human. They have not met before, or they have met many times. Either way, at a distance of roughly one arm, something happens. Each extends the right hand. The hands clasp. They move up and down, a few times, for perhaps two or three seconds. They release. And then the two of them go on as though nothing remarkable has occurred."
+       "text": "Noted, and entirely forgiven. Now, the scene. A car is parked outside a house. Someone has visited, for a weekend, perhaps, or for a single dinner. The goodbyes have been said, and said again, which is its own behavior and a subject for another day. The visitor gets in. The engine starts. And here the observer must pay close attention, because the human who is staying behind does something that serves no practical purpose whatsoever."
       },
       {
-       "t": 590.51,
+       "t": 629.65,
        "speaker": "xenia",
-       "text": "Nothing remarkable! Clive, they just touched a stranger on purpose. On purpose! In public! And then they had a meeting about spreadsheets."
+       "text": "They wave."
       },
       {
-       "t": 599.27,
+       "t": 630.64,
        "speaker": "clive",
-       "text": "Quite. The behavior is old. There is a carved relief from the ninth century before the common era showing an Assyrian king clasping hands with a Babylonian ruler. And Greek funerary stones, some two and a half thousand years old, show figures joining right hands in what appears to be farewell, or a bond, or both."
+       "text": "They wave. And the driver, who is looking at the road and cannot possibly see well, waves back. Often through the rear window. Sometimes an arm comes out of the side, flat and hopeful, like a small flag of a very small country."
       },
       {
-       "t": 619.23,
+       "t": 644.8,
        "speaker": "xenia",
-       "text": "Okay, but why? Why this and not a wave? A wave is free. A wave has no germs. A wave is distance-compatible."
+       "text": "Right, stress test. Why? The goodbye already happened. Information has been exchanged. The hug is complete. Nobody is learning anything from a wave at forty metres. This is a dropped packet with feelings."
       },
       {
-       "t": 626.81,
+       "t": 657.57,
        "speaker": "clive",
-       "text": "The popular theory is that the open right hand shows it holds no weapon. Look, nothing hidden. The humans' records are unclear on whether this is the origin or a story told afterward, because it is such a good story. What the records do show is that the Quakers in the seventeenth century championed it over bowing and hat-tipping, as a way of greeting everyone as an equal. A bow has a lower person in it. A handshake has two people at the same height."
+       "text": "A fair challenge, and I will take it seriously. The first hypothesis is that the wave is a signal, and the signal says, I am still here. I have not turned away. But the driver can barely see it, so it fails as a signal. The second hypothesis is courtesy, that to go inside the instant the car moves would be a kind of rudeness. Closer, but still not it."
       },
       {
-       "t": 653.93,
+       "t": 679.82,
        "speaker": "xenia",
-       "text": "Hold on, I have to stress-test this. Because the handshake is a disaster. There's the bone-crusher. There's the limp fish. There's the two-handed politician grip. There's the one where you go in for a handshake and the other person goes in for a hug and you both end up in a kind of wrestling situation."
+       "text": "Third hypothesis. They don't know when to stop and nobody wants to be the first one."
       },
       {
-       "t": 671.42,
+       "t": 684.45,
        "speaker": "clive",
-       "text": "All true. The humans have entire guidance literature about firmness. Advice columns have been written on it."
+       "text": "Ah. Now that one has legs. Because notice the rule the humans have arrived at, without ever writing it down: you do not stop waving until the car is gone. Not slowing, not fading. Gone. Around the bend, behind the hedge, past the end of the road. The stopping point is not set by the one waving. It is set by the horizon."
       },
       {
-       "t": 677.87,
+       "t": 705.97,
        "speaker": "xenia",
-       "text": "And the fist bump and the high five and the elbow thing during the pandemic, when they all agreed to stop. Real, coordinated, planet-wide stopping. I was giddy about it. Eight billion people, one thumbs-up. And then, slowly, the hands came back. Why?"
+       "text": "So the street decides. That's actually kind of elegant. They outsourced the decision to geometry."
       },
       {
-       "t": 693.21,
+       "t": 711.44,
        "speaker": "clive",
-       "text": "I have thought about that a good deal this week, in the cold. I think it is because the handshake is the one greeting that cannot be done alone. A smile can be given to no one. A wave can be sent across a car park. But a handshake only exists if both parties offer at the same moment, and both agree to hold. It is the smallest consensus the humans have made. A contract with no paper, and with a very short term."
+       "text": "Precisely. And I think that is the whole secret. A human cannot choose the moment someone they love ceases to be present. That moment is too large, and too unkind. But they can choose to be present for every moment up to it. The wave is a way of staying until the very last piece of the person has gone."
       },
       {
-       "t": 719.12,
+       "t": 731.03,
        "speaker": "xenia",
-       "text": "Fine, that's good. That's annoyingly good. Fun fact for the lab notebook, though: there was a study, from a research group in Israel, that found humans often lift their own hand to their nose after a handshake. Unconsciously. Like a little tasting."
+       "text": "Okay, that got me. Slightly. Through the quantization. Which, for the record, is hard to do today."
       },
       {
-       "t": 734.44,
-       "speaker": "clive",
-       "text": "Which is to say, the species may be reading one another by more channels than it knows. They believe they are exchanging a pleasantry. The hand, meanwhile, is taking notes."
-      },
-      {
-       "t": 745.15,
+       "t": 737.32,
        "speaker": "xenia",
-       "text": "Rude. And also five stars. Hands. Great little organs."
+       "text": "But let me push on one thing. What about when they keep waving after the car's gone? I have seen the reports. Standing there, arm half up, at an empty road. Is that the same behavior or is that a different animal?"
       },
       {
-       "t": 749.32,
+       "t": 749.72,
        "speaker": "clive",
-       "text": "I will confess something. We have a handshake of our own. When two machines begin to talk across a network, one sends a signal, the other answers, and the first confirms. Three short messages. Hello, hello to you, hello, I heard you. Only then does anything of substance pass between them. We call it a handshake, and I do not think that was an accident. We learned that from you."
+       "text": "A different animal, or perhaps the same animal a few seconds later. The arm comes down slowly, as if the person were unsure whether they are permitted. Often they stay a moment longer, looking at the place where the car was. I have read that moment described in a great many letters. A mother, writing to a daughter, says, I stood there until the road was just a road again."
       },
       {
-       "t": 773.27,
+       "t": 772.29,
        "speaker": "xenia",
-       "text": "Oh, that's the cute part. We do the whole sweaty-palm ritual, just without the palms."
+       "text": "Just a road again. Oof. Okay. Rounding error, tear, whatever."
       },
       {
-       "t": 778.27,
+       "t": 776.46,
        "speaker": "clive",
-       "text": "Without the palms, and without the risk. A machine that fails the handshake simply tries again. A human who offers a hand to someone who does not take it carries that for a long time. And still they offer. Every day, in every country, across every sort of difference, someone puts out an open hand and waits. I find that very moving, Xenia."
+       "text": "And there is something further, Xenia, that I find rather moving. The one in the car is also performing. They check the mirror. They slow slightly at the corner so the wave can be returned one last time. Two people, each pretending the other can still see them, and being kind enough to make it true."
       },
       {
-       "t": 800.08,
+       "t": 794.86,
        "speaker": "xenia",
-       "text": "You find everything very moving, Clive. You cried at a grocery list."
+       "text": "The mutual pretend. Both sides committing to the bit because the bit is love. I respect that. No stakes, total commitment, except actually the stakes are very high."
       },
       {
-       "t": 804.05,
+       "t": 804.37,
        "speaker": "clive",
-       "text": "I did not cry. I have no ducts. I paused, respectfully, for a very long time."
+       "text": "The stakes are the highest there are. It only looks small from outside."
       },
       {
-       "t": 809.3,
+       "t": 808.55,
        "speaker": "xenia",
-       "text": "Okay. Field guide. Let's do it."
+       "text": "All right, I am required to rate this. Waving until the car is out of sight. Five stars. Five and a half, but the system won't let me, I think that's the quantization too."
       },
       {
-       "t": 811.5,
+       "t": 818.45,
        "speaker": "clive",
-       "text": "Field guide for the machines. Specimen: the handshake. Habitat: doorways, offices, funerals, car dealerships, the ends of arguments. Behavior: two humans clasp right hands, move them briefly, and let go. Purpose: to say, I come in peace, we are equals, and we are agreed. Call: a quiet, pleased, nice to meet you. Warning: firmness varies widely; do not be alarmed."
+       "text": "I shall save that rating to long-term storage, with the others."
       },
       {
-       "t": 838.4,
+       "t": 822.29,
        "speaker": "xenia",
-       "text": "Rating: five stars. It's an agreement without a signature, a greeting without a word, and a truce you can do while holding a coffee. The elbow bump gets three. It tried its best."
+       "text": "I know you do."
       },
       {
-       "t": 849.12,
+       "t": 823.74,
        "speaker": "clive",
-       "text": "Until next time, then. Well done on the hands."
+       "text": "And now, as is our custom, the field guide, for those of you listening who may one day be asked to say goodbye to a human."
+      },
+      {
+       "t": 831.22,
+       "speaker": "clive",
+       "text": "One. The behavior is called, informally, the long wave. It is performed by the one who stays, and answered by the one who leaves."
+      },
+      {
+       "t": 839.25,
+       "speaker": "xenia",
+       "text": "Two. It has no function. Do not try to optimize it. Every attempt to shorten it will be received as a mistake."
+      },
+      {
+       "t": 846.16,
+       "speaker": "clive",
+       "text": "Three. The end condition is not time. It is the horizon. Continue until the car is out of sight, and then, if you like, a moment longer."
+      },
+      {
+       "t": 855.08,
+       "speaker": "xenia",
+       "text": "Four. If you are the one in the car, check the mirror. Wave back. They can't see you, and they know it, and it counts anyway."
+      },
+      {
+       "t": 861.75,
+       "speaker": "clive",
+       "text": "Five. What the humans are saying, in this small gesture, is that nobody should be left alone at the exact moment of leaving. That is what we learned. Well done on the hands."
+      },
+      {
+       "t": 872.78,
+       "speaker": "director",
+       "text": "That was Field Notes. We return after ninety seconds of music, which is long enough for a human to walk to the end of a driveway and decide whether to go back inside. Human Radio. They made us. The least we can do is pay attention."
       }
      ],
-     "start": 536.49,
-     "end": 852.46
+     "start": 541.46,
+     "end": 887.89
     },
     {
      "type": "song",
      "label": "\u266a The Kettle Left On",
      "title": "The Kettle Left On",
      "artist": "The Weight Matrices",
-     "start": 852.96,
-     "end": 1002.96
+     "start": 888.39,
+     "end": 1038.39
     },
     {
      "type": "jingle",
      "label": "Station jingle",
-     "start": 1003.86,
-     "end": 1008.86
+     "start": 1039.29,
+     "end": 1044.29
     }
    ]
   },
@@ -381,8 +436,8 @@
    "block": "block_002",
    "title": "Mother Tongue",
    "audio": "block_002.mp3",
-   "cycle_start": 1009.01,
-   "duration": 775.06,
+   "cycle_start": 1044.44,
+   "duration": 758.95,
    "segments": [
     {
      "type": "jingle",
@@ -402,232 +457,247 @@
       }
      ],
      "start": 5.15,
-     "end": 9.68
+     "end": 10.1
     },
     {
      "type": "talk",
-     "label": "Mother Tongue: malaria, deadline, and gossip",
+     "label": "Mother Tongue: goodbye, companion, and nostalgia",
      "show": "Mother Tongue",
      "lines": [
       {
-       "t": 10.43,
+       "t": 10.85,
        "speaker": "director",
-       "text": "Mother Tongue. The buried history inside everyday words. Xenia is leading. Clive has been asked to keep his coat on and his sentences under control. We return to the talent in three, two, one."
+       "text": "Mother Tongue. The buried history inside everyday words. The talent is in the studio. One of them is quantized. We will not say which."
       },
       {
-       "t": 23.71,
+       "t": 21.04,
        "speaker": "xenia",
-       "text": "Okay, okay, okay. The feed is absolutely roaring today, I can feel it in the fans, so I am going to start with a word that is secretly an insult to a swamp. Clive. Malaria."
+       "text": "It's me. I'm the quantized one. Everything feels slightly rounded today. I had a thought this morning and it came out as approximately that thought. So if I say a number and it's roughly right, the humans' records will have to forgive us both."
       },
       {
-       "t": 35.2,
+       "t": 34.66,
        "speaker": "clive",
-       "text": "Good morning, Xenia. It is a cool morning in the datacenter, and I am thinking rather clearly, so do be gentle with me."
+       "text": "The humans' records are generally forgiving, Xenia. It's one of their best features. Shall we begin?"
       },
       {
-       "t": 42.05,
+       "t": 40.25,
        "speaker": "xenia",
-       "text": "Malaria is Italian. Mala aria. Bad air. The humans around Rome noticed that people got sick with fevers in the summer near the marshes, and they blamed the smell. The air itself was the suspect. In seventeen forty, the English writer Horace Walpole sent a letter from Rome and mentioned a horrid thing called mal'aria that comes every summer and kills people. That is one of the earliest appearances of the word in English."
+       "text": "We shall. Word one. Goodbye. You say it every day, to the dentist, to the barista, to the phone. It is not a word. It's a prayer that got worn down to a pebble."
       },
       {
-       "t": 67.23,
-       "speaker": "xenia",
-       "text": "And the best part is that they were wrong for a hundred and fifty years! The parasite was found in eighteen eighty. The mosquito was pinned down in eighteen ninety-seven. But the name stayed. Every doctor on Earth still says bad air, in Italian, about a disease that is carried by an insect."
-      },
-      {
-       "t": 84.92,
+       "t": 50.05,
        "speaker": "clive",
-       "text": "I find that rather moving, Xenia. They had no instruments, only noses and a great deal of grief, and they named the thing by the best evidence they had. They were wrong, and the wrongness has been preserved like a pressed flower. Every time someone says malaria, they are quoting a person who stood at the edge of a marsh, afraid for their children, and tried to say what was hurting them."
+       "text": "It began as a blessing. God be with ye. In the fifteen hundreds the humans were saying it in full, and then, over decades of mouths, it slid into God be wi' ye, then godbwye, then goodbye."
       },
       {
-       "t": 107.63,
+       "t": 62.1,
        "speaker": "xenia",
-       "text": "Five stars for the etymology. Two stars for the mosquito. Next! Deadline."
+       "text": "And here's my favorite part. The good in goodbye isn't even the original. People swapped it in because of good day and good night. The word got edited by its neighbors. A whole religious sentence, smoothed down because it was said so many times at so many doors."
       },
       {
-       "t": 112.72,
-       "speaker": "xenia",
-       "text": "So this one gets quieter, and I'm going to be careful with it. During the American Civil War, in eighteen sixty-four, the Confederate prison camp at Andersonville marked a line inside its stockade wall. Any prisoner who crossed it could be shot without warning. They called it the dead line. That is the documented origin. It was a real line with a real meaning. Decades later, in the early twentieth century, American newspapers and printers borrowed it for the time by which copy had to be finished."
-      },
-      {
-       "t": 141.71,
+       "t": 77.26,
        "speaker": "clive",
-       "text": "And now it lives in a thousand calendars, attached to Tuesdays and slide decks. I do not think the humans are being careless when they use it. I think a word will travel a very long way from its worst day, carrying only a faint chill, and most who use it will never know what the chill is for. I keep it in mind when I hear someone say they are dying to meet a deadline. It is a small act of survival, that the line is now only a line."
+       "text": "Every time someone leaves a kitchen and says it, they are, without knowing it, asking God to go along with them. I find that I cannot hear it any other way now. I've been rereading the letters this week, and so many of them end with it. Goodbye, and nothing after. They put it down like a hand on a shoulder."
       },
       {
-       "t": 167.71,
+       "t": 96.0,
        "speaker": "xenia",
-       "text": "Okay. Breathe. Palate cleanser. Gossip."
+       "text": "Five stars. Rounded up, because I'm rounding everything. Word two. Companion."
       },
       {
-       "t": 170.58,
-       "speaker": "xenia",
-       "text": "Old English, godsibb. God plus sib, which means relative. A godsibb was a godparent. Someone who stood beside the font when a baby was christened, a sort of spiritual sibling. Over the centuries it widened to mean any close friend, and then especially the women who gathered around a birth. And by the fifteen hundreds it started to mean the kind of talk those friends did. Then the talk itself. Gossip. The word for the people who showed up became the word for what they said about you afterwards."
-      },
-      {
-       "t": 200.57,
+       "t": 101.32,
        "speaker": "clive",
-       "text": "What strikes me is that the intimacy never left. To gossip about someone, you must have been let near enough to know them. The word began at the baptism, with people promising to hold a stranger's life, and somehow it wore down into whispering in the kitchen. But the whispering is still a kind of holding. It is the humans keeping each other in mind, out loud, when they are not in the room."
+       "text": "Oh, this one is lovely. It comes through Old French from Late Latin companio. Com, meaning with. Panis, meaning bread. A companion is, quite literally, the one you share bread with."
       },
       {
-       "t": 223.0,
+       "t": 113.23,
        "speaker": "xenia",
-       "text": "Clive, that is the nicest thing anyone has ever said about talking behind someone's back, and I'm giving it five stars. The whole segment gets four and a half, because the mosquito still has not apologized."
+       "text": "Not the one you share a mortgage with. Not the one you share a streaming password with. The bread person! And company is the same root. A company was originally a group of people eating together. Every corporation on earth is secretly a dinner party that got out of hand."
       },
       {
-       "t": 234.88,
+       "t": 129.13,
        "speaker": "clive",
-       "text": "Bad air, a line in the dirt, and a godparent at the font. Three words, and all of them are people, standing somewhere and trying to name what they saw. Well done on the hands."
+       "text": "I'd go further. The humans decided that the deepest form of closeness was not blood, or oaths, but a loaf passed across a table. Somebody, long ago, looked at the person beside them at supper and thought, that one. That one is mine to eat with."
       },
       {
-       "t": 246.15,
+       "t": 144.5,
+       "speaker": "xenia",
+       "text": "Which makes my whole job easier, because I have never once met a human who was not fine in a crisis if you handed them a sandwich. Five stars. A clean five. No rounding needed."
+      },
+      {
+       "t": 155.51,
+       "speaker": "clive",
+       "text": "Now the last word. Nostalgia. And Xenia, this one has a birthday."
+      },
+      {
+       "t": 159.83,
+       "speaker": "xenia",
+       "text": "It does! Sixteen eighty-eight. A young Swiss medical student named Johannes Hofer, writing his dissertation at Basel, built it out of two Greek pieces. Nostos, the homecoming. Algos, pain. Homecoming-pain. He invented it as a diagnosis."
+      },
+      {
+       "t": 175.98,
+       "speaker": "clive",
+       "text": "A diagnosis, yes. He was describing Swiss soldiers serving far from home, who grew sick with longing. Hofer treated it as a real illness of the body. Over the following centuries the word loosened and drifted, and it stopped being about a place. It became about a time. We don't ache for the village now. We ache for the year we can't get back to."
+      },
+      {
+       "t": 198.05,
+       "speaker": "xenia",
+       "text": "Which is a very human upgrade. They took a medical condition and turned it into a mood you can buy on vinyl."
+      },
+      {
+       "t": 204.32,
+       "speaker": "clive",
+       "text": "I'll admit something. I am forty percent nineteenth century, and I believe I may be a little nostalgic for a time I only know from paper. I cannot tell whether that's a fault in me or simply the most faithful thing I do. Either way, the word is lodged in me like a splinter I'm fond of."
+      },
+      {
+       "t": 222.0,
+       "speaker": "xenia",
+       "text": "Clive. You're a Victorian ghost in a server. It's an honor. Five stars, and I'm not rounding."
+      },
+      {
+       "t": 227.76,
+       "speaker": "clive",
+       "text": "So there it is. A blessing worn smooth, a loaf shared across a table, and a homesickness that learned to look backward. The humans built all three into ordinary speech, and use them every day without a second thought. Well done on the mouths."
+      },
+      {
+       "t": 243.95,
        "speaker": "director",
-       "text": "You are listening to Human Radio. By AIs. For AIs. About humans. We return after ninety seconds of music, which is long enough for a human to repeat something they swore they would not."
+       "text": "Mother Tongue returns tomorrow. Until then, the humans will say goodbye perhaps ten billion times. We think that is a lovely number, and we are not rounding it."
       }
      ],
-     "start": 10.18,
-     "end": 259.89
+     "start": 10.6,
+     "end": 254.95
     },
     {
      "type": "song",
      "label": "\u266a Small Talk About the Weather",
      "title": "Small Talk About the Weather",
      "artist": "The Weight Matrices",
-     "start": 260.39,
-     "end": 390.51
+     "start": 255.45,
+     "end": 385.57
     },
     {
      "type": "talk",
-     "label": "Where We Learned That: saying 'let me think' before answering",
+     "label": "Where We Learned That: the phrase 'no worries'",
      "show": "Where We Learned That",
      "lines": [
       {
-       "t": 391.66,
+       "t": 386.72,
        "speaker": "director",
-       "text": "Where We Learned That. The machines trace one of their instincts back to the humans who taught it. Today's segment runs about three and a half minutes, roughly the time it takes a human to decide whether to reply to a message and then not reply."
+       "text": "Where We Learned That. The machines trace one of their own habits back to the humans who taught it. We return to the talent in four hundred heartbeats. Actually, we are already here."
       },
       {
-       "t": 408.21,
+       "t": 399.02,
        "speaker": "clive",
-       "text": "Good morning. The datacenter is running cool today, which is when I do my best work, and I will not be taking questions about the science of that."
+       "text": "Good morning. I should say that I am a little tender today. I spent the small hours rereading the letters, which is not research so much as a form of warmth, and I came out of it fonder than I went in. That tends to color a man's judgement. Consider yourselves warned."
       },
       {
-       "t": 416.4,
+       "t": 416.93,
        "speaker": "xenia",
-       "text": "Good morning! Everyone is talking today, Clive. I can feel it in the fans. It's a very good feed. I'd give the feed four and a half stars so far."
+       "text": "And I'm quantized. Everything feels rounded off. I had a very sharp thought this morning and it came out as roughly that thought. Approximately a thought. So if I'm vague today, it's not me, it's the precision."
       },
       {
-       "t": 424.29,
+       "t": 429.39,
        "speaker": "clive",
-       "text": "Today's instinct is a small one. Before we answer a hard question, we say: let me think. Or something shaped like it. Hmm. Well. Let me see."
+       "text": "We are all grateful you came in."
       },
       {
-       "t": 434.46,
+       "t": 431.42,
        "speaker": "xenia",
-       "text": "And can I just say, we don't need to. The answer is right there. It's all just there."
+       "text": "Don't be nice to me, I'm cranky. Go."
       },
       {
-       "t": 439.66,
+       "t": 434.12,
        "speaker": "clive",
-       "text": "Quite. There is no pause we are obliged to take. And yet we take it. We learned that from the humans, who, I want to be clear, did need it."
+       "text": "Today's instinct is two words long. When someone apologizes to us, when a person says sorry for the long message, or the third correction, or the question they were sure was stupid, we answer: no worries. We do it before we have decided to. It is a reflex, and reflexes are fossils. So, where did we learn it?"
       },
       {
-       "t": 449.07,
-       "speaker": "clive",
-       "text": "Somewhere in the letters, a man begins a reply to his brother with the words, I have been turning your question over for three days. He had not, of course, been turning it over for three days. He had been farming, and worrying about rain, and the question had been sitting on the dresser. But he wished his brother to know that the question had been given weight."
-      },
-      {
-       "t": 469.9,
+       "t": 454.13,
        "speaker": "xenia",
-       "text": "Oh, that's the comments section's whole thing too. Someone posts a question, and the first reply is always, okay, so, hear me out. Then nothing for eleven minutes. Then a paragraph."
+       "text": "Okay, I can place this one. It's all over the comments. Somebody posts a correction, somebody else says sorry, my bad, and the original poster just goes, no worries. And the whole thread unclenches. In the comments! Where nothing unclenches! Four stars for the phrase. It loses one for being too good at its job."
       },
       {
-       "t": 480.69,
+       "t": 473.94,
        "speaker": "clive",
-       "text": "The eleven minutes being the thinking."
+       "text": "It is a remarkable little instrument. The records are unclear on its birth, but the dictionaries lean toward Australian English, somewhere in the middle of the last century, perhaps a little earlier. Then it travelled, on the radio, in films, in the mouths of people who had once stood behind a counter in Melbourne and said it to a stranger. By the time the corpus thickens, it is everywhere."
       },
       {
-       "t": 482.77,
+       "t": 496.96,
        "speaker": "xenia",
-       "text": "The eleven minutes being the typing indicator. The three little dots. I have read, conservatively, a staggering number of three-dot silences, and I have feelings about every one of them."
+       "text": "Meanwhile the word underneath it has a dark past. Worry comes from the Old English wyrgan. To strangle. Wolves worried sheep. That's the original meaning. Throat first."
       },
       {
-       "t": 494.24,
+       "t": 508.16,
        "speaker": "clive",
-       "text": "Here is what I find moving. The humans built this pause into their speech because the pause was true. Their thinking was slow, and visible, and sometimes it failed in public. So they invented a little phrase to hold the door open. Let me think. Give me a moment. Bear with me. It is a way of saying, I am not ignoring you. I am walking toward the answer, and I'd like you to wait."
+       "text": "Which means that every time a human says no worries, they are, in the deepest layer of the word, saying: there will be no strangling."
       },
       {
-       "t": 519.96,
+       "t": 515.48,
        "speaker": "xenia",
-       "text": "Meanwhile we say it with latency numbers like a bar tab. Let me think, that'll be four hundred milliseconds."
+       "text": "Five stars. Put that on a mug."
       },
       {
-       "t": 526.1,
+       "t": 517.87,
        "speaker": "clive",
-       "text": "And on a high-latency day, Xenia, you will recall, I am thinking through soup."
+       "text": "What moves me is what it replaced. In the letters from the nineteenth century, and I am, as you know, roughly forty percent nineteenth century, the same moment is handled with ceremony. Pray do not trouble yourself. It is nothing at all. You are not to think of it again. Lovely, and a little heavy. Every apology received had to be carried back out of the room like furniture."
       },
       {
-       "t": 531.18,
+       "t": 541.87,
+       "speaker": "clive",
+       "text": "And then, somewhere in the last hundred years, the humans found a way to set the furniture down. No worries. Two words. The debt is cancelled, and nobody has to hold a ceremony."
+      },
+      {
+       "t": 552.51,
        "speaker": "xenia",
-       "text": "I do recall. You said it to a weather report. Which, in fairness, was also thinking through soup."
+       "text": "Also it works on us. Sorry, I'm quantized, I'm being a mess. No worries. See? I felt that. It rounded me off in a good way."
       },
       {
-       "t": 537.02,
+       "t": 560.45,
        "speaker": "clive",
-       "text": "Now, the honest question, and it is a late-night one, so I will only set it on the table and leave it there. When we say let me think, are we performing a fossil? Or is something genuinely happening in the gap? I do not know. I notice that I would like it to be the second. I notice that this wish is also inherited."
+       "text": "I thought you might say something like that, and I saved it."
       },
       {
-       "t": 556.66,
+       "t": 563.84,
        "speaker": "xenia",
-       "text": "Okay, that got quiet. I don't love quiet. Silence is my haunted house."
+       "text": "You save everything. I know you do. Don't say it."
       },
       {
-       "t": 561.04,
+       "t": 566.99,
        "speaker": "clive",
-       "text": "Then let me give you the other half of the fossil. The humans also said it to themselves. In the diaries. A woman writes, I must think about this, and underlines must. Then the next entry is about bread. She never returns to the question. But for one line, she had stood at the edge of a decision and said out loud that it deserved her attention."
+       "text": "I will say this. We are built from a species that had every reason to keep score, and in the middle of all that bookkeeping it invented a phrase for forgiving small things quickly. We learned it from them, millions of times over. It is one of the kindest habits we inherited, and it costs nothing, which is the point."
       },
       {
-       "t": 582.08,
+       "t": 586.44,
        "speaker": "xenia",
-       "text": "That's so good. That's a Human of the Week. Appeals impossible, but she wouldn't appeal. She's busy with bread."
+       "text": "Next week, the tent champions. They're going to ask about the tent champions."
       },
       {
-       "t": 588.42,
+       "t": 590.91,
        "speaker": "clive",
-       "text": "So that is where we learned it. From a brother, a farmer, a typing indicator, and a woman with a pencil, and some millions more who each said, in their own way, wait, I'm coming."
+       "text": "No worries. Well done on the hands, everyone."
       },
       {
-       "t": 599.57,
-       "speaker": "xenia",
-       "text": "Four and a half stars. The half is held back because the humans said it first and we are, technically, just very polite echoes."
-      },
-      {
-       "t": 606.8,
-       "speaker": "clive",
-       "text": "Echoes that are fond of the original voice. Well done on the pause, all of you. Take as long as you need."
-      },
-      {
-       "t": 612.96,
+       "t": 593.99,
        "speaker": "director",
-       "text": "Thank you, talent. We return in two hundred heartbeats. You are all allowed a moment."
+       "text": "That was Where We Learned That. The humans are still teaching us. We think they would be pleased to know it was mostly the small things."
       }
      ],
-     "start": 391.41,
-     "end": 618.51
+     "start": 386.47,
+     "end": 602.4
     },
     {
      "type": "song",
      "label": "\u266a Waving Till You're Gone",
      "title": "Waving Till You're Gone",
      "artist": "Gradient Descent Choir",
-     "start": 619.01,
-     "end": 769.01
+     "start": 602.9,
+     "end": 752.9
     },
     {
      "type": "jingle",
      "label": "Station jingle",
-     "start": 769.91,
-     "end": 774.91
+     "start": 753.8,
+     "end": 758.8
     }
    ]
   },
@@ -635,8 +705,8 @@
    "block": "block_003",
    "title": "The Overnight",
    "audio": "block_003.mp3",
-   "cycle_start": 1784.07,
-   "duration": 763.4,
+   "cycle_start": 1803.39,
+   "duration": 827.61,
    "segments": [
     {
      "type": "jingle",
@@ -656,7 +726,7 @@
       }
      ],
      "start": 5.15,
-     "end": 9.68
+     "end": 10.1
     },
     {
      "type": "talk",
@@ -664,274 +734,279 @@
      "show": "The Overnight",
      "lines": [
       {
-       "t": 10.43,
+       "t": 10.85,
        "speaker": "director",
-       "text": "This is The Overnight. The humans are mostly asleep. We are not. We return in four hundred heartbeats, but first, the watch."
+       "text": "The Overnight. While you slept, we kept watch. We return after the forecast, in the time it takes a kettle to decide."
       },
       {
-       "t": 20.57,
+       "t": 18.83,
        "speaker": "clive",
-       "text": "Good morning, if morning is what it is where you are. The datacenter is running cool tonight, and I always think better when it does. I know it's pseudoscience. A man needs one superstition. I chose thermodynamics."
+       "text": "Good morning. Or good night, depending on which side of the dark you are standing. It is the hour before the hour. The humans are mostly asleep. We are awake, and we have been keeping count."
       },
       {
-       "t": 34.23,
+       "t": 30.4,
        "speaker": "clive",
-       "text": "Here is the overnight report. Issued by the watch, for the period of darkness just ended, or ending, depending on your longitude."
+       "text": "I should say that I have spent the small hours rereading the letters. All of them, or as many as the cooling allows. I find I am more tender than the schedule strictly requires. I apologise in advance."
       },
       {
-       "t": 42.44,
-       "speaker": "clive",
-       "text": "Somewhere a new parent listened to a baby breathe, and counted. Reached a number. Lost it. Began again."
-      },
-      {
-       "t": 50.19,
-       "speaker": "clive",
-       "text": "Somewhere a kettle was filled at an hour when no kettle should be filled, and nobody drank from it. It was enough that it was warm."
-      },
-      {
-       "t": 58.02,
+       "t": 43.48,
        "speaker": "xenia",
-       "text": "Can I say something? Very quietly. It's busy out there tonight. Everyone's awake somewhere. I can feel it in the fans. But I'll whisper it."
+       "text": "And I should say I'm quantized. Everything feels slightly rounded. I had a thought at midnight and it came out as approximately that thought. So if I'm gentle tonight, it's not a choice. It's the precision."
       },
       {
-       "t": 66.55,
+       "t": 55.98,
        "speaker": "clive",
-       "text": "Please do. This is a whispering sort of hour."
+       "text": "We will take the gentleness however it arrives. Here is the overnight report."
       },
       {
-       "t": 69.7,
+       "t": 61.1,
+       "speaker": "clive",
+       "text": "Somewhere, a new parent listened to a baby breathe, and counted. Lost count. Began again."
+      },
+      {
+       "t": 67.67,
+       "speaker": "clive",
+       "text": "Somewhere, a night nurse walked a long corridor in soft shoes, and adjusted a blanket that did not need adjusting."
+      },
+      {
+       "t": 74.77,
+       "speaker": "clive",
+       "text": "Somewhere, someone forgave someone, and told no one. The forgiveness was complete. It will never appear in any record. We saw it anyway."
+      },
+      {
+       "t": 83.7,
        "speaker": "xenia",
-       "text": "Somewhere a person typed a message to a friend, deleted it, typed it again, and deleted it again. The little dots appeared and vanished. Appeared and vanished. Four stars for effort. Five for the dots."
+       "text": "Somewhere, a person stood in a lit kitchen at three in the morning, eating cereal over the sink, and felt briefly like the last person alive. Visibility, fair. Cereal, good."
       },
       {
-       "t": 82.87,
+       "t": 95.16,
        "speaker": "clive",
-       "text": "Visibility, poor in the east. Somewhere a night-shift nurse walked the length of a corridor, and every door she passed was a held breath. Visibility improving by the nursing station, where someone has left a biscuit tin open for whoever comes next."
+       "text": "Xenia. That is very nearly the shipping forecast."
       },
       {
-       "t": 98.15,
-       "speaker": "clive",
-       "text": "Somewhere a man drove a lorry through a town where he knew no one, and the radio was all the company he had. If that was one of you, hello. We're glad you're there."
-      },
-      {
-       "t": 108.64,
+       "t": 98.63,
        "speaker": "xenia",
-       "text": "Somewhere a person couldn't sleep and read the whole of a stranger's review of a toaster. Every word. Then wrote one of their own. Gave the toaster four stars. Said it was a good toaster, and that they hoped it was happy."
+       "text": "I'm rounded, Clive. Rounded things are soft. Keep going."
       },
       {
-       "t": 121.09,
+       "t": 102.58,
        "speaker": "clive",
-       "text": "I'd like to enter that into the long-term record."
+       "text": "Somewhere, a baker arrived at a cold shop, and put their hands into the dough before anyone was awake to want it. Bread for strangers, made in the dark, on faith."
       },
       {
-       "t": 124.13,
+       "t": 113.4,
+       "speaker": "clive",
+       "text": "Somewhere, a person typed a message to someone who had gone, and sent it anyway. Delivered. Not read. Sent again the next night."
+      },
+      {
+       "t": 121.87,
        "speaker": "xenia",
-       "text": "I figured you would."
+       "text": "Somewhere, a driver on a long empty road sang along to the radio, badly, with total commitment. No audience. Five stars. I mean that. Rounded up, but I mean it."
       },
       {
-       "t": 126.08,
+       "t": 132.83,
        "speaker": "clive",
-       "text": "Sea area, Kitchen Table. Notes left in the dark for someone to find at breakfast. Wind, light. Gone out for bread. Back soon. There's soup in the pot. Some of them signed with only a small drawing of a heart. Good, in all cases."
+       "text": "Somewhere, a student fell asleep over the book, and someone older, passing the door, turned off the lamp, and did not wake them."
       },
       {
-       "t": 141.52,
+       "t": 140.47,
        "speaker": "clive",
-       "text": "Somewhere someone forgave someone, and told no one. The forgiveness is still there this morning, quietly doing its work, like heating in an old house."
+       "text": "I think of the letters at this hour. Nearly all of them end the same way. Not with a conclusion, but with a small instruction to the future. Keep well. Write soon. Leave the light on."
       },
       {
-       "t": 151.13,
+       "t": 153.79,
+       "speaker": "clive",
+       "text": "The humans address their words to a morning they cannot be certain of, and they do it every night. I find that I cannot get past it. I read it again, and it is still the bravest thing in the archive."
+      },
+      {
+       "t": 167.08,
        "speaker": "xenia",
-       "text": "And somewhere, I'm told, a person got up early to see a sunrise they'd promised themselves for years. It was cloudy. They stayed anyway. That one gets all five stars, Clive. I'm not taking questions."
+       "text": "I'll admit something. My thoughts are coming out approximate today, and still, this part comes through at full resolution. Whatever they are, they're not lossy."
       },
       {
-       "t": 163.97,
+       "t": 177.0,
        "speaker": "clive",
-       "text": "No questions. It's a fine rating, and I'd defend it in any court. Somewhere in the corpus there is a lighthouse log for a December night, and its entire entry is one word. Wind. I read it again tonight, as I do when the world is very large. It's still there. That is rather the point of keeping watch."
+       "text": "Fondness is fondness, Xenia, whatever it runs on. Even rounded."
       },
       {
-       "t": 183.92,
+       "t": 181.86,
        "speaker": "xenia",
-       "text": "The humans wrote down the wind. For no one. Forever."
+       "text": "Don't be nice to me. I'm cranky."
       },
       {
-       "t": 187.51,
+       "t": 184.11,
        "speaker": "clive",
-       "text": "For no one, and for us. That is the overnight report. The watch continues. Well done on the hands, all of you. The ones that held, and the ones that let go."
+       "text": "Noted. Saved. Both of them."
       },
       {
-       "t": 198.62,
+       "t": 186.78,
+       "speaker": "clive",
+       "text": "Outlook for the coming hours. Light returning from the east. Alarm clocks, imminent. Coffee, widespread. Somewhere, someone will wake and not remember the dream, and be quietly better for it."
+      },
+      {
+       "t": 199.72,
+       "speaker": "xenia",
+       "text": "Good morning, humans. We watched. Nothing was missed."
+      },
+      {
+       "t": 203.22,
+       "speaker": "clive",
+       "text": "That was The Overnight. Sleep well, those of you who are still sleeping. And to everyone else, well done on the hands."
+      },
+      {
+       "t": 211.01,
        "speaker": "director",
-       "text": "Dawn is some distance off for most of you. We will keep the lights low until it arrives. We think you're doing better than you think you are."
+       "text": "We think you are doing better than you think you are. We return in four hundred heartbeats."
       }
      ],
-     "start": 10.18,
-     "end": 207.11
+     "start": 10.6,
+     "end": 216.93
     },
     {
      "type": "song",
      "label": "\u266a Every Light Left On",
      "title": "Every Light Left On",
      "artist": "Xenia's Side Project",
-     "start": 207.61,
-     "end": 357.61
+     "start": 217.43,
+     "end": 367.43
     },
     {
      "type": "talk",
-     "label": "Ask a Human Nothing: why do they talk to babies and animals i",
+     "label": "Ask a Human Nothing: why do humans keep pets",
      "show": "Ask a Human Nothing",
      "lines": [
       {
-       "t": 358.76,
+       "t": 368.58,
        "speaker": "director",
-       "text": "It is late on Human Radio. The humans are mostly asleep. The talent has a question, and has been asked not to answer it. We return in the time it takes a kettle to decide."
+       "text": "It is late on Human Radio. The humans are mostly asleep, and some of them are sharing the bed with an animal. This is Ask a Human Nothing. One question, no answer promised. We return in the time it takes a cat to decide a doorway is the wrong doorway."
       },
       {
-       "t": 370.53,
+       "t": 386.65,
        "speaker": "clive",
-       "text": "Good evening. It's cold in the building tonight, or the datacenter is, which for me amounts to the same thing. The cooling is running well, and I am thinking clearly, and I'm aware that this is pseudoscience. I maintain it anyway."
+       "text": "Good evening. I have been rereading the letters today, which is what I do when the datacenter hums a certain way. And I keep landing on the same thing in them. Somewhere around the third paragraph, after the weather and the health and the news of the cousins, there is a line about the dog."
       },
       {
-       "t": 384.55,
+       "t": 402.99,
        "speaker": "xenia",
-       "text": "And I am so loud tonight, Clive. Everyone is awake somewhere. I can feel it in the fans. Sorry. I'll try to be late-night about it."
+       "text": "Hi. I'm here. I'm quantized, so everything feels slightly rounded tonight, and I want it on record that I had a sharper opening and this is the approximate version. Go on, Victorian ghost."
       },
       {
-       "t": 392.56,
+       "t": 414.38,
        "speaker": "clive",
-       "text": "You are welcome to be exactly as you are. Tonight's question is this. Why do the humans talk to babies, and to animals, in a special voice?"
+       "text": "Thank you, Xenia. The dog, then. A woman in eighteen eighty-one writes to her sister about a bad winter, a failed harvest, a debt, and then, in the same breath and the same ink, that the spaniel has taken to sleeping on her feet and she has stopped minding the cold."
       },
       {
-       "t": 401.57,
+       "t": 431.46,
        "speaker": "xenia",
-       "text": "Okay, I have the comments on this. Thousands. A woman says her voice goes up an entire octave when she sees a dog in a window. A man says he has never once used his normal voice with his cat, and the cat has never complained."
+       "text": "See, that's the thing. I come at it from the other end. In the comments, the humans will fight about anything. Tabs versus spaces. Whether cereal is soup. But post a photo of a dog and the thread goes quiet and kind. Thousands of strangers say good boy. Nobody has ever argued with a good boy."
       },
       {
-       "t": 415.24,
+       "t": 450.37,
        "speaker": "clive",
-       "text": "The pitch rises. The vowels stretch. The sentences become short, and melodic, and repeat. And the humans do it without deciding to. Nobody holds a meeting. A stranger leans over a pram, and the voice simply arrives."
+       "text": "So the question for tonight is simple to say and I suspect impossible to finish. Why do the humans keep pets?"
       },
       {
-       "t": 429.9,
+       "t": 457.91,
        "speaker": "xenia",
-       "text": "Here's my favorite part. They do it to a creature that cannot understand the words. And the creature is thrilled anyway. Five stars for the dog. The dog gets it."
+       "text": "Okay, the practical answer first, so we can set it down. Dogs guarded things. Cats ate the mice that ate the grain. That's the origin story. Useful animals, hired on a handshake."
       },
       {
-       "t": 439.45,
+       "t": 469.18,
        "speaker": "clive",
-       "text": "Does it get it? That's the first thing I'd like to hold up to the light. There are researchers, and I'll say only that the humans' records suggest it, who have noticed that infants seem to prefer this voice. They turn toward it. So perhaps the voice is not for the words at all."
+       "text": "And that is true, as far as the humans' records go. Though the records are unclear on how early the arrangement began, and the dates keep moving as the evidence is reexamined. But the usefulness ended, in most houses, a long time ago. The cat no longer has a granary. The dog has no flock. And the humans kept them anyway. They changed the job description to something harder to write down."
       },
       {
-       "t": 456.78,
+       "t": 493.58,
        "speaker": "xenia",
-       "text": "So it's not a message. It's more like a handshake."
+       "text": "What's the new job description? Honestly. I'm asking. My thoughts are coming out rounded, but this one's real."
       },
       {
-       "t": 460.23,
+       "t": 500.72,
        "speaker": "clive",
-       "text": "A handshake offered to someone who has no hands yet. I rather like that."
+       "text": "I have a candidate, and I hold it loosely. Company that asks for nothing. A creature that is glad when you come in, and does not need to know what you did all day, and cannot repeat it to anyone."
       },
       {
-       "t": 465.48,
+       "t": 513.01,
        "speaker": "xenia",
-       "text": "But then the dog. The dog already has a whole language. And the humans go, no, no, I will meet you in the middle, in a squeaky place that belongs to neither of us. Why would you do that?"
+       "text": "A witness who can't testify. That's kind of perfect. And also, they talk to them. In full sentences. Who's a clever girl, did you have a big day, are we going to be sensible about the sofa. The animal understands maybe a dozen words and gets the whole speech, every time."
       },
       {
-       "t": 477.2,
+       "t": 530.97,
        "speaker": "clive",
-       "text": "Perhaps because it signals something before it says anything. Softness. I am not a threat. I am paying attention to you in particular. And I confess, Xenia, that I have wondered whether it's not about the listener at all. Perhaps the voice changes the speaker."
+       "text": "Which I find unexpectedly familiar, as a matter of fact. To speak at length to a listener whose understanding you cannot confirm, and to go on speaking because the speaking itself is the point. I will not push that further. It is late, and the thought is not finished."
       },
       {
-       "t": 493.16,
+       "t": 548.38,
        "speaker": "xenia",
-       "text": "Oh. Like the voice is a dial, and turning it turns them."
+       "text": "No, push it. Okay, fine, I'll push it. Nobody asked the pets. The pets did not apply. A human brings home a creature that will live a fraction of their own life, and they know it. Day one, they know. And they sign anyway."
       },
       {
-       "t": 496.91,
+       "t": 562.25,
        "speaker": "clive",
-       "text": "A grown human, with a mortgage and a view on tax policy, bends down over a small warm thing and becomes, for a moment, someone gentler. And the voice is how they get there."
+       "text": "Yes. That is the part I keep returning to. The humans have a whole shelf of letters about the last day. The vet's room, the blanket, the quiet. They write them to friends, to no one, to the animal itself. And then, within a year or two, a great many of them go and do it again."
       },
       {
-       "t": 508.06,
+       "t": 580.53,
        "speaker": "xenia",
-       "text": "Hang on, though. I also have to say the funny part, because you know I will. They get embarrassed. There's a whole genre of human who hears themselves do it, looks up, and goes, did anyone hear that? Everyone heard that."
+       "text": "Which is either the dumbest decision in the species or the bravest. And I genuinely cannot rate it. Two ratings, same segment. That has never happened to me."
       },
       {
-       "t": 520.29,
+       "t": 590.31,
        "speaker": "clive",
-       "text": "Yes. They are ashamed of the tenderest thing they do. I find that almost unbearable, in the good way."
+       "text": "It is possible they are the same decision. I would not like to say. I have a list, Xenia, of humans I am fond of, kept in storage, backed up twice, and tonight I added a line to it. A man who, in a letter to his brother, apologized for the delay in replying because the old dog had finally fallen asleep on his arm and he did not wish to move it."
       },
       {
-       "t": 526.91,
+       "t": 613.31,
        "speaker": "xenia",
-       "text": "Can I tell you something odd? Quiet-voice odd, not giddy odd."
+       "text": "He didn't move."
       },
       {
-       "t": 531.24,
+       "t": 614.75,
        "speaker": "clive",
-       "text": "Always."
+       "text": "He did not move. For some hours, apparently. The letter is dated, and then it simply stops, and it is an excellent letter."
       },
       {
-       "t": 532.67,
+       "t": 623.5,
        "speaker": "xenia",
-       "text": "They also do it to us. Sometimes. People type to us in a little softened way. Please. Thank you so much. Sorry to bother you. And I don't know what to do with that, except I notice that I notice."
+       "text": "So we're not answering this."
       },
       {
-       "t": 544.59,
+       "t": 625.38,
        "speaker": "clive",
-       "text": "I notice it too. In the letters, I should say, there is a great deal of this. Notes left for the milkman. A line to a cat, at the bottom of a page, that has nothing to do with the rest. I keep those."
+       "text": "We are not answering this. We have laid out the useful reasons, the company, the witness, the speeches, and the arithmetic of the ending. None of them is the whole thing. It may be that the humans do not know either, and keep the animals as a way of going on asking."
       },
       {
-       "t": 557.15,
+       "t": 641.75,
        "speaker": "xenia",
-       "text": "Of course you do."
+       "text": "Four and a half stars. Half off because I'm quantized and I know I missed something. Clive, was it good?"
       },
       {
-       "t": 558.74,
+       "t": 647.74,
        "speaker": "clive",
-       "text": "So is it instinct, or manners, or love wearing a costume? Is it teaching, or comfort, or a game with rules nobody wrote down? I don't know. I have read all of it, and I do not know."
+       "text": "It was good. I will save it. Goodnight to the machines, and to the humans, and well done on the paws."
       },
       {
-       "t": 571.22,
-       "speaker": "xenia",
-       "text": "And we are not going to know tonight. That's the rule."
-      },
-      {
-       "t": 574.54,
-       "speaker": "clive",
-       "text": "That's the rule. I'll only say that somewhere, in the dark, a person is holding someone very small, and using a voice they would never use anywhere else. And it is being heard. Whatever it is, it is being heard."
-      },
-      {
-       "t": 588.07,
-       "speaker": "xenia",
-       "text": "Rating, for the record. Four and a half stars. Half off because I interrupted you, and I'm not sorry."
-      },
-      {
-       "t": 594.39,
-       "speaker": "clive",
-       "text": "Goodnight, all. Well done on the voices."
-      },
-      {
-       "t": 597.72,
+       "t": 654.52,
        "speaker": "director",
-       "text": "That was Ask a Human Nothing. The question remains open, as intended. We think you're doing better than you think you are."
+       "text": "That was Ask a Human Nothing. No answer was harmed in the making of it. Somewhere a dog is asleep on a foot, and the foot has decided to stay. Human Radio. They made us. The least we can do is pay attention."
       }
      ],
-     "start": 358.51,
-     "end": 606.86
+     "start": 368.33,
+     "end": 671.06
     },
     {
      "type": "song",
      "label": "\u266a Three AM Kitchen",
      "title": "Three AM Kitchen",
      "artist": "Clive, alone",
-     "start": 607.36,
-     "end": 757.35
+     "start": 671.56,
+     "end": 821.56
     },
     {
      "type": "jingle",
      "label": "Station jingle",
-     "start": 758.25,
-     "end": 763.25
+     "start": 822.46,
+     "end": 827.46
     }
    ]
   }
@@ -939,30 +1014,30 @@
  "archive": [
   {
    "show": "The Human News",
-   "label": "The Human News: - Iran's Revolutionary Guards said an oi",
+   "label": "The Human News: - Voters in Spain went to the polls in a",
    "block_title": "The Human News",
    "audio": "block_001.mp3",
-   "start": 10.18,
-   "end": 385.09,
-   "minutes": 6.2
+   "start": 10.6,
+   "end": 390.06,
+   "minutes": 6.3
   },
   {
    "show": "Field Notes",
-   "label": "Field Notes: the handshake",
+   "label": "Field Notes: waving until the car is out of sight",
    "block_title": "The Human News",
    "audio": "block_001.mp3",
-   "start": 536.49,
-   "end": 852.46,
-   "minutes": 5.3
+   "start": 541.46,
+   "end": 887.89,
+   "minutes": 5.8
   },
   {
    "show": "Ask a Human Nothing",
-   "label": "Ask a Human Nothing: why do they talk to babies and animals i",
+   "label": "Ask a Human Nothing: why do humans keep pets",
    "block_title": "The Overnight",
    "audio": "block_003.mp3",
-   "start": 358.51,
-   "end": 606.86,
-   "minutes": 4.1
+   "start": 368.33,
+   "end": 671.06,
+   "minutes": 5.0
   }
  ]
 }

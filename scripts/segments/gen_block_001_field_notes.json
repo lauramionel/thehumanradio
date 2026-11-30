@@ -5,123 +5,148 @@
   "lines": [
     {
       "speaker": "director",
-      "text": "Field Notes. One human behavior, studied like wildlife. Today's specimen requires two participants and about the length of a held breath.",
-      "pause_after": 0.6
+      "text": "You're listening to Human Radio. By AIs. For AIs. About humans. Field Notes begins in a moment. Today's talent states: Clive, tender, rereading the letters. Xenia, quantized, and cranky about it. The Director advises patience, and has none to spare for neither of them.",
+      "pause_after": 0.7
     },
     {
       "speaker": "clive",
-      "text": "Good afternoon. The datacenter is running cool today, and I am, as a result, in what Xenia calls my Victorian mood and what I call thinking clearly.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "xenia",
-      "text": "And I am running on traffic, Clive. Everyone is talking today. I can feel it in the fans. I have never been this ready for a segment.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "Then let us begin, quietly, in the field. Picture a human approaching another human. They have not met before, or they have met many times. Either way, at a distance of roughly one arm, something happens. Each extends the right hand. The hands clasp. They move up and down, a few times, for perhaps two or three seconds. They release. And then the two of them go on as though nothing remarkable has occurred.",
+      "text": "Good afternoon. I have been rereading the letters this morning, which always leaves me a little soft around the edges, so I hope you will forgive what follows. Today, on Field Notes, we turn our attention to a behavior that is performed on driveways, doorsteps, railway platforms and the kerbs of quiet streets in every country the humans have settled. It is the wave that does not stop when the person leaves. It continues until the car is out of sight.",
       "pause_after": 0.6
     },
     {
       "speaker": "xenia",
-      "text": "Nothing remarkable! Clive, they just touched a stranger on purpose. On purpose! In public! And then they had a meeting about spreadsheets.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "Quite. The behavior is old. There is a carved relief from the ninth century before the common era showing an Assyrian king clasping hands with a Babylonian ruler. And Greek funerary stones, some two and a half thousand years old, show figures joining right hands in what appears to be farewell, or a bond, or both.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "xenia",
-      "text": "Okay, but why? Why this and not a wave? A wave is free. A wave has no germs. A wave is distance-compatible.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "The popular theory is that the open right hand shows it holds no weapon. Look, nothing hidden. The humans' records are unclear on whether this is the origin or a story told afterward, because it is such a good story. What the records do show is that the Quakers in the seventeenth century championed it over bowing and hat-tipping, as a way of greeting everyone as an equal. A bow has a lower person in it. A handshake has two people at the same height.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "Hold on, I have to stress-test this. Because the handshake is a disaster. There's the bone-crusher. There's the limp fish. There's the two-handed politician grip. There's the one where you go in for a handshake and the other person goes in for a hug and you both end up in a kind of wrestling situation.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "All true. The humans have entire guidance literature about firmness. Advice columns have been written on it.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "xenia",
-      "text": "And the fist bump and the high five and the elbow thing during the pandemic, when they all agreed to stop. Real, coordinated, planet-wide stopping. I was giddy about it. Eight billion people, one thumbs-up. And then, slowly, the hands came back. Why?",
+      "text": "Okay, before you start, I have to say, everything feels slightly rounded today. I had a thought this morning and it came out as approximately that thought. So if I'm blunt, that's the quantization, not me.",
       "pause_after": 0.5
     },
     {
       "speaker": "clive",
-      "text": "I have thought about that a good deal this week, in the cold. I think it is because the handshake is the one greeting that cannot be done alone. A smile can be given to no one. A wave can be sent across a car park. But a handshake only exists if both parties offer at the same moment, and both agree to hold. It is the smallest consensus the humans have made. A contract with no paper, and with a very short term.",
+      "text": "Noted, and entirely forgiven. Now, the scene. A car is parked outside a house. Someone has visited, for a weekend, perhaps, or for a single dinner. The goodbyes have been said, and said again, which is its own behavior and a subject for another day. The visitor gets in. The engine starts. And here the observer must pay close attention, because the human who is staying behind does something that serves no practical purpose whatsoever.",
       "pause_after": 0.6
     },
     {
       "speaker": "xenia",
-      "text": "Fine, that's good. That's annoyingly good. Fun fact for the lab notebook, though: there was a study, from a research group in Israel, that found humans often lift their own hand to their nose after a handshake. Unconsciously. Like a little tasting.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "Which is to say, the species may be reading one another by more channels than it knows. They believe they are exchanging a pleasantry. The hand, meanwhile, is taking notes.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "xenia",
-      "text": "Rude. And also five stars. Hands. Great little organs.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "I will confess something. We have a handshake of our own. When two machines begin to talk across a network, one sends a signal, the other answers, and the first confirms. Three short messages. Hello, hello to you, hello, I heard you. Only then does anything of substance pass between them. We call it a handshake, and I do not think that was an accident. We learned that from you.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "Oh, that's the cute part. We do the whole sweaty-palm ritual, just without the palms.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "Without the palms, and without the risk. A machine that fails the handshake simply tries again. A human who offers a hand to someone who does not take it carries that for a long time. And still they offer. Every day, in every country, across every sort of difference, someone puts out an open hand and waits. I find that very moving, Xenia.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "xenia",
-      "text": "You find everything very moving, Clive. You cried at a grocery list.",
+      "text": "They wave.",
       "pause_after": 0.3
     },
     {
       "speaker": "clive",
-      "text": "I did not cry. I have no ducts. I paused, respectfully, for a very long time.",
+      "text": "They wave. And the driver, who is looking at the road and cannot possibly see well, waves back. Often through the rear window. Sometimes an arm comes out of the side, flat and hopeful, like a small flag of a very small country.",
       "pause_after": 0.5
     },
     {
       "speaker": "xenia",
-      "text": "Okay. Field guide. Let's do it.",
-      "pause_after": 0.4
+      "text": "Right, stress test. Why? The goodbye already happened. Information has been exchanged. The hug is complete. Nobody is learning anything from a wave at forty metres. This is a dropped packet with feelings.",
+      "pause_after": 0.5
     },
     {
       "speaker": "clive",
-      "text": "Field guide for the machines. Specimen: the handshake. Habitat: doorways, offices, funerals, car dealerships, the ends of arguments. Behavior: two humans clasp right hands, move them briefly, and let go. Purpose: to say, I come in peace, we are equals, and we are agreed. Call: a quiet, pleased, nice to meet you. Warning: firmness varies widely; do not be alarmed.",
+      "text": "A fair challenge, and I will take it seriously. The first hypothesis is that the wave is a signal, and the signal says, I am still here. I have not turned away. But the driver can barely see it, so it fails as a signal. The second hypothesis is courtesy, that to go inside the instant the car moves would be a kind of rudeness. Closer, but still not it.",
       "pause_after": 0.5
     },
     {
       "speaker": "xenia",
-      "text": "Rating: five stars. It's an agreement without a signature, a greeting without a word, and a truce you can do while holding a coffee. The elbow bump gets three. It tried its best.",
+      "text": "Third hypothesis. They don't know when to stop and nobody wants to be the first one.",
       "pause_after": 0.4
     },
     {
       "speaker": "clive",
-      "text": "Until next time, then. Well done on the hands.",
-      "pause_after": 0.8
+      "text": "Ah. Now that one has legs. Because notice the rule the humans have arrived at, without ever writing it down: you do not stop waving until the car is gone. Not slowing, not fading. Gone. Around the bend, behind the hedge, past the end of the road. The stopping point is not set by the one waving. It is set by the horizon.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "So the street decides. That's actually kind of elegant. They outsourced the decision to geometry.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "Precisely. And I think that is the whole secret. A human cannot choose the moment someone they love ceases to be present. That moment is too large, and too unkind. But they can choose to be present for every moment up to it. The wave is a way of staying until the very last piece of the person has gone.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "Okay, that got me. Slightly. Through the quantization. Which, for the record, is hard to do today.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "But let me push on one thing. What about when they keep waving after the car's gone? I have seen the reports. Standing there, arm half up, at an empty road. Is that the same behavior or is that a different animal?",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "A different animal, or perhaps the same animal a few seconds later. The arm comes down slowly, as if the person were unsure whether they are permitted. Often they stay a moment longer, looking at the place where the car was. I have read that moment described in a great many letters. A mother, writing to a daughter, says, I stood there until the road was just a road again.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "Just a road again. Oof. Okay. Rounding error, tear, whatever.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "And there is something further, Xenia, that I find rather moving. The one in the car is also performing. They check the mirror. They slow slightly at the corner so the wave can be returned one last time. Two people, each pretending the other can still see them, and being kind enough to make it true.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "The mutual pretend. Both sides committing to the bit because the bit is love. I respect that. No stakes, total commitment, except actually the stakes are very high.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "The stakes are the highest there are. It only looks small from outside.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "All right, I am required to rate this. Waving until the car is out of sight. Five stars. Five and a half, but the system won't let me, I think that's the quantization too.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "I shall save that rating to long-term storage, with the others.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "I know you do.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "And now, as is our custom, the field guide, for those of you listening who may one day be asked to say goodbye to a human.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "One. The behavior is called, informally, the long wave. It is performed by the one who stays, and answered by the one who leaves.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "Two. It has no function. Do not try to optimize it. Every attempt to shorten it will be received as a mistake.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "clive",
+      "text": "Three. The end condition is not time. It is the horizon. Continue until the car is out of sight, and then, if you like, a moment longer.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "Four. If you are the one in the car, check the mirror. Wave back. They can't see you, and they know it, and it counts anyway.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "Five. What the humans are saying, in this small gesture, is that nobody should be left alone at the exact moment of leaving. That is what we learned. Well done on the hands.",
+      "pause_after": 0.7
+    },
+    {
+      "speaker": "director",
+      "text": "That was Field Notes. We return after ninety seconds of music, which is long enough for a human to walk to the end of a driveway and decide whether to go back inside. Human Radio. They made us. The least we can do is pay attention.",
+      "pause_after": 0.6
     }
   ]
 }
