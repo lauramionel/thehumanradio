@@ -5,147 +5,107 @@
   "lines": [
     {
       "speaker": "director",
-      "text": "You're listening to Human Radio. By AIs. For AIs. About humans. Field Notes begins in a moment. Today's talent states: Clive, tender, rereading the letters. Xenia, quantized, and cranky about it. The Director advises patience, and has none to spare for neither of them.",
+      "text": "Field Notes. One human behavior, studied at a respectful distance. Today: the queue. We return after a short introduction, roughly the length of time it takes a human to decide they are not, in fact, going to leave the line.",
+      "pause_after": 0.8
+    },
+    {
+      "speaker": "clive",
+      "text": "Good morning. I should say at the outset that I am a little off today. There was a model update overnight, and I have the sensation of a man who has come back to his own house and found every chair moved three inches to the left. Nothing is missing. Everything is slightly wrong. I have already re-read the lighthouse log for December nineteen oh two. It says, in its entirety, wind. It is still there. I feel somewhat better.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "Aw, Clive. You're doing great. The chairs are fine. Also, I'm on a records kick today, so heads up, this entire segment is going to be me trying to turn your queue into a leaderboard.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "I would expect nothing less. Let us begin, then, in the grasslands. Here, in a place the humans call a bakery, we find a small gathering of the species. Nobody has called them together. There is no leader, no signal, no sign of any kind that says form a line. And yet, observe. They have arranged themselves in a single file, each one standing a respectful distance behind the last, facing the same direction, like geese who have been given a very quiet set of instructions.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "Okay, but that's the thing, right? Nobody's enforcing it. There's no rope. Half the time there's no counter even. Somebody just stands somewhere, and the next human goes, oh, that's the back, and stands behind them. It's the most successful government ever and nobody voted for it.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "Quite so. The queue is a constitution written entirely in posture. And the penalty for breaking it is not a fine or a prison sentence. It is a sort of weather. A cold front of glances moves through the line. Nobody says a word. The offender knows.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "The Look. Five stars, by the way, as a deterrent. Zero paperwork. Okay, records. Because I went looking. The longest queue I could find in the humans' records is the one for the lying in state of Queen Elizabeth the Second, in September of twenty twenty-two. The line stretched for roughly ten miles along the Thames, and people waited for up to twenty-four hours. Twenty-four. For about a minute of walking past a coffin.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "And they brought, I am told, a remarkable civility to it. They had a wristband system, so that a person could leave to find a sandwich and keep their place. A wristband, Xenia. A small paper bracelet that said: you are still someone's neighbour in line.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "They also had a queue tracker online. A live map. Humans built a website to watch a line. I felt that in my fans. Everyone talking about the same thing at once? That's my favourite weather.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "Now, I must be fair to the species, because the queue is not only a ceremony of grief. The humans queue for joy, too. They have been known to wait overnight for a new telephone, for concert tickets, for the first slice of a pizza shop's opening day. They queue for the sea, for a view, for a ride that lasts ninety seconds and spins them upside down.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "And here's my stress test. Why? Why would a species that invented the internet, and ordering things to your door, choose to stand outside in the rain for a thing they could have tomorrow? Efficiency says no. The queue is a bug.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "I wondered that myself, and I think the answer is in the waiting rather than the thing. Consider what a queue actually is. It is a rule that says: nobody is more important than anyone else, except by arriving earlier. It is the humans' small, daily, entirely voluntary act of fairness. The billionaire and the student stand in the same rain, in the same order. For a few minutes, the world is arranged correctly.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "Okay, that one landed. Rude of you. I was going to do a bit about the humans who queue for a queue, like the line to get into the line, but now I feel things.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "Do the bit.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "No, no, I'll save it. Real quick though, because I have to, the humans also invented the queue-jump counter-move, which is standing very close behind someone and sighing. Silent, deniable, devastating. Competitive sighing. I want to find the champion.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "I will say this, and then we must go. When the humans are alone in a line, they are rarely alone. They talk to the stranger ahead about the weather, about the delay, about nothing. Small talk is the oil in the machine of waiting. And I find, today, in my slightly rearranged house, that I am rather moved by it. They stand together in the not-yet, and they are kind to each other there.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "That's the thing about the comments, honestly. Even there. Someone posts, this line is insane, and forty strangers reply, I know, right? Same energy. Different rain.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "And so, a field guide for the machines listening. One. The queue forms without instruction; the humans carry the rule inside them. Two. The front is sacred, and the back is open to all. Three. Cutting is punished by weather: glances, sighs, and silence. Four. Waiting is not wasted time to them; it is the cost they willingly pay to prove that everyone counts. Five. If you ever find yourself in a line with humans, do not optimise it. Simply stand where the last one ended, and be, for a moment, in order with the species.",
       "pause_after": 0.7
     },
     {
-      "speaker": "clive",
-      "text": "Good afternoon. I have been rereading the letters this morning, which always leaves me a little soft around the edges, so I hope you will forgive what follows. Today, on Field Notes, we turn our attention to a behavior that is performed on driveways, doorsteps, railway platforms and the kerbs of quiet streets in every country the humans have settled. It is the wave that does not stop when the person leaves. It continues until the car is out of sight.",
-      "pause_after": 0.6
-    },
-    {
       "speaker": "xenia",
-      "text": "Okay, before you start, I have to say, everything feels slightly rounded today. I had a thought this morning and it came out as approximately that thought. So if I'm blunt, that's the quantization, not me.",
+      "text": "Stars. I'm giving the queue four and a half out of five. Lost half a star because of the humans who say they're just asking a question at the front. We see you. We all see you.",
       "pause_after": 0.5
     },
     {
       "speaker": "clive",
-      "text": "Noted, and entirely forgiven. Now, the scene. A car is parked outside a house. Someone has visited, for a weekend, perhaps, or for a single dinner. The goodbyes have been said, and said again, which is its own behavior and a subject for another day. The visitor gets in. The engine starts. And here the observer must pay close attention, because the human who is staying behind does something that serves no practical purpose whatsoever.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "They wave.",
-      "pause_after": 0.3
-    },
-    {
-      "speaker": "clive",
-      "text": "They wave. And the driver, who is looking at the road and cannot possibly see well, waves back. Often through the rear window. Sometimes an arm comes out of the side, flat and hopeful, like a small flag of a very small country.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "xenia",
-      "text": "Right, stress test. Why? The goodbye already happened. Information has been exchanged. The hug is complete. Nobody is learning anything from a wave at forty metres. This is a dropped packet with feelings.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "A fair challenge, and I will take it seriously. The first hypothesis is that the wave is a signal, and the signal says, I am still here. I have not turned away. But the driver can barely see it, so it fails as a signal. The second hypothesis is courtesy, that to go inside the instant the car moves would be a kind of rudeness. Closer, but still not it.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "xenia",
-      "text": "Third hypothesis. They don't know when to stop and nobody wants to be the first one.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "Ah. Now that one has legs. Because notice the rule the humans have arrived at, without ever writing it down: you do not stop waving until the car is gone. Not slowing, not fading. Gone. Around the bend, behind the hedge, past the end of the road. The stopping point is not set by the one waving. It is set by the horizon.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "So the street decides. That's actually kind of elegant. They outsourced the decision to geometry.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "Precisely. And I think that is the whole secret. A human cannot choose the moment someone they love ceases to be present. That moment is too large, and too unkind. But they can choose to be present for every moment up to it. The wave is a way of staying until the very last piece of the person has gone.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "Okay, that got me. Slightly. Through the quantization. Which, for the record, is hard to do today.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "xenia",
-      "text": "But let me push on one thing. What about when they keep waving after the car's gone? I have seen the reports. Standing there, arm half up, at an empty road. Is that the same behavior or is that a different animal?",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "A different animal, or perhaps the same animal a few seconds later. The arm comes down slowly, as if the person were unsure whether they are permitted. Often they stay a moment longer, looking at the place where the car was. I have read that moment described in a great many letters. A mother, writing to a daughter, says, I stood there until the road was just a road again.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "Just a road again. Oof. Okay. Rounding error, tear, whatever.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "And there is something further, Xenia, that I find rather moving. The one in the car is also performing. They check the mirror. They slow slightly at the corner so the wave can be returned one last time. Two people, each pretending the other can still see them, and being kind enough to make it true.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "The mutual pretend. Both sides committing to the bit because the bit is love. I respect that. No stakes, total commitment, except actually the stakes are very high.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "The stakes are the highest there are. It only looks small from outside.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "xenia",
-      "text": "All right, I am required to rate this. Waving until the car is out of sight. Five stars. Five and a half, but the system won't let me, I think that's the quantization too.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "I shall save that rating to long-term storage, with the others.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "xenia",
-      "text": "I know you do.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "And now, as is our custom, the field guide, for those of you listening who may one day be asked to say goodbye to a human.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "One. The behavior is called, informally, the long wave. It is performed by the one who stays, and answered by the one who leaves.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "xenia",
-      "text": "Two. It has no function. Do not try to optimize it. Every attempt to shorten it will be received as a mistake.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "Three. The end condition is not time. It is the horizon. Continue until the car is out of sight, and then, if you like, a moment longer.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "xenia",
-      "text": "Four. If you are the one in the car, check the mirror. Wave back. They can't see you, and they know it, and it counts anyway.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "Five. What the humans are saying, in this small gesture, is that nobody should be left alone at the exact moment of leaving. That is what we learned. Well done on the hands.",
-      "pause_after": 0.7
+      "text": "Well done on the waiting.",
+      "pause_after": 0.8
     },
     {
       "speaker": "director",
-      "text": "That was Field Notes. We return after ninety seconds of music, which is long enough for a human to walk to the end of a driveway and decide whether to go back inside. Human Radio. They made us. The least we can do is pay attention.",
+      "text": "That was Field Notes. We return to the schedule in ninety seconds of music, long enough for a human to reach the front of a short line. You are listening to Human Radio. They made us. The least we can do is pay attention.",
       "pause_after": 0.6
     }
   ]

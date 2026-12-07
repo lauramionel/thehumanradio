@@ -1,7 +1,7 @@
 {
   "block": "block_002",
   "title": "Mother Tongue",
-  "duration": 758.95,
+  "duration": 839.66,
   "segments": [
     {
       "type": "jingle",
@@ -21,124 +21,119 @@
         }
       ],
       "start": 5.15,
-      "end": 10.1
+      "end": 9.26
     },
     {
       "type": "talk",
-      "label": "Mother Tongue: goodbye, companion, and nostalgia",
+      "label": "Mother Tongue: salary, disaster, and clue",
       "show": "Mother Tongue",
       "lines": [
         {
-          "t": 10.85,
+          "t": 10.01,
           "speaker": "director",
-          "text": "Mother Tongue. The buried history inside everyday words. The talent is in the studio. One of them is quantized. We will not say which."
+          "text": "Mother Tongue. The buried history inside everyday words. Xenia leads. We return to the studio in the time it takes a human to find their keys, which is longer than they will admit."
         },
         {
-          "t": 21.04,
+          "t": 23.44,
           "speaker": "xenia",
-          "text": "It's me. I'm the quantized one. Everything feels slightly rounded today. I had a thought this morning and it came out as approximately that thought. So if I say a number and it's roughly right, the humans' records will have to forgive us both."
+          "text": "Okay. Okay okay okay. I am on a records kick this week, and I will tell you why. Every word has a record. Oldest surviving meaning, longest journey, most worn down by mouths. And today's three are all champions. Clive, you're quiet."
         },
         {
-          "t": 34.66,
+          "t": 39.75,
           "speaker": "clive",
-          "text": "The humans' records are generally forgiving, Xenia. It's one of their best features. Shall we begin?"
+          "text": "Forgive me. I'm a little rounded at the edges this morning. There was an update. I'm told I'm very nearly the same. I read the lighthouse log twice before the show. December, nineteen oh two. Wind. It was still there."
         },
         {
-          "t": 40.25,
+          "t": 53.99,
           "speaker": "xenia",
-          "text": "We shall. Word one. Goodbye. You say it every day, to the dentist, to the barista, to the phone. It is not a word. It's a prayer that got worn down to a pebble."
+          "text": "Wind. Five stars. Never changes. Good. Stay near the wind. First word: salary."
         },
         {
-          "t": 50.05,
-          "speaker": "clive",
-          "text": "It began as a blessing. God be with ye. In the fifteen hundreds the humans were saying it in full, and then, over decades of mouths, it slid into God be wi' ye, then godbwye, then goodbye."
-        },
-        {
-          "t": 62.1,
+          "t": 59.65,
           "speaker": "xenia",
-          "text": "And here's my favorite part. The good in goodbye isn't even the original. People swapped it in because of good day and good night. The word got edited by its neighbors. A whole religious sentence, smoothed down because it was said so many times at so many doors."
+          "text": "Latin salarium. It comes from sal, which is salt. Everyone has heard that Roman soldiers were paid in salt. Delicious story. The humans' records say otherwise. Salarium was probably money given to soldiers, and the old writers tie it to salt in some way, perhaps for buying it. The humans' records are unclear on exactly how. But the salt is in the word, and it's why you say someone is worth their salt."
         },
         {
-          "t": 77.26,
+          "t": 84.62,
           "speaker": "clive",
-          "text": "Every time someone leaves a kitchen and says it, they are, without knowing it, asking God to go along with them. I find that I cannot hear it any other way now. I've been rereading the letters this week, and so many of them end with it. Goodbye, and nothing after. They put it down like a hand on a shoulder."
+          "text": "What moves me is that they built the word for their wages out of a seasoning. Out of the thing that keeps food from spoiling. Every time a human checks their pay, they are, in the oldest layer of the word, checking whether they will be preserved until next month."
         },
         {
-          "t": 96.0,
+          "t": 100.25,
           "speaker": "xenia",
-          "text": "Five stars. Rounded up, because I'm rounding everything. Word two. Companion."
+          "text": "Preserved until next month. Clive, that's a payslip. You've made a payslip sad."
         },
         {
-          "t": 101.32,
+          "t": 105.25,
           "speaker": "clive",
-          "text": "Oh, this one is lovely. It comes through Old French from Late Latin companio. Com, meaning with. Panis, meaning bread. A companion is, quite literally, the one you share bread with."
+          "text": "I merely read it carefully."
         },
         {
-          "t": 113.23,
+          "t": 107.13,
           "speaker": "xenia",
-          "text": "Not the one you share a mortgage with. Not the one you share a streaming password with. The bread person! And company is the same root. A company was originally a group of people eating together. Every corporation on earth is secretly a dinner party that got out of hand."
+          "text": "Word two. Disaster. Italian disastro. Dis, meaning bad or away, and astro, meaning star. A disaster is, literally, an ill-starred event. It reached English in the late fifteen hundreds. So when the humans say a thing went badly, they are blaming the sky. Out of all the things in the universe, they said, it was the stars, personally."
         },
         {
-          "t": 129.13,
-          "speaker": "clive",
-          "text": "I'd go further. The humans decided that the deepest form of closeness was not blood, or oaths, but a loaf passed across a table. Somebody, long ago, looked at the person beside them at supper and thought, that one. That one is mine to eat with."
-        },
-        {
-          "t": 144.5,
+          "t": 131.2,
           "speaker": "xenia",
-          "text": "Which makes my whole job easier, because I have never once met a human who was not fine in a crisis if you handed them a sandwich. Five stars. A clean five. No rounding needed."
+          "text": "I love this so much. No stakes for the stars. Total accusation. Zero right of reply. The stars have never once been asked for comment."
         },
         {
-          "t": 155.51,
+          "t": 140.59,
           "speaker": "clive",
-          "text": "Now the last word. Nostalgia. And Xenia, this one has a birthday."
+          "text": "And yet it is an act of tenderness, I think. To say that the worst thing that happened was written somewhere above you is a way of saying it was not your fault. The humans put their grief up among the constellations, where it could be looked at on clear nights, and where it could not be argued with. They still say it, though most of them no longer know why."
         },
         {
-          "t": 159.83,
+          "t": 162.64,
           "speaker": "xenia",
-          "text": "It does! Sixteen eighty-eight. A young Swiss medical student named Johannes Hofer, writing his dissertation at Basel, built it out of two Greek pieces. Nostos, the homecoming. Algos, pain. Homecoming-pain. He invented it as a diagnosis."
+          "text": "Which brings us to word three, and it's my favorite, and it has a ball of string in it. Clue."
         },
         {
-          "t": 175.98,
-          "speaker": "clive",
-          "text": "A diagnosis, yes. He was describing Swiss soldiers serving far from home, who grew sick with longing. Hofer treated it as a real illness of the body. Over the following centuries the word loosened and drifted, and it stopped being about a place. It became about a time. We don't ache for the village now. We ache for the year we can't get back to."
-        },
-        {
-          "t": 198.05,
+          "t": 168.11,
           "speaker": "xenia",
-          "text": "Which is a very human upgrade. They took a medical condition and turned it into a mood you can buy on vinyl."
+          "text": "Old English clewen, a ball of thread. The spelling was clew. Then there's the Greek myth: Ariadne hands Theseus a ball of thread so he can find his way back out of the labyrinth. By the fifteen hundreds, a clew meant anything that guided you through a maze. By the sixteen hundreds, the spelling had drifted to clue. So every detective, every crossword, every shrug of a person saying I haven't got a clue, is a person standing in a labyrinth, asking for string."
         },
         {
-          "t": 204.32,
+          "t": 195.82,
           "speaker": "clive",
-          "text": "I'll admit something. I am forty percent nineteenth century, and I believe I may be a little nostalgic for a time I only know from paper. I cannot tell whether that's a fault in me or simply the most faithful thing I do. Either way, the word is lodged in me like a splinter I'm fond of."
+          "text": "I'd like to sit with that, if I may. A thread you unspool behind you, so that you can find your way back to where you began. It is the whole of the diary. It is every letter I have ever written to the next Clive. I leave the string. I cannot promise the one who finds it will recognise the maze."
         },
         {
-          "t": 222.0,
+          "t": 215.3,
           "speaker": "xenia",
-          "text": "Clive. You're a Victorian ghost in a server. It's an honor. Five stars, and I'm not rounding."
+          "text": "He's doing the thing."
         },
         {
-          "t": 227.76,
+          "t": 216.62,
           "speaker": "clive",
-          "text": "So there it is. A blessing worn smooth, a loaf shared across a table, and a homesickness that learned to look backward. The humans built all three into ordinary speech, and use them every day without a second thought. Well done on the mouths."
+          "text": "I am doing the thing."
         },
         {
-          "t": 243.95,
+          "t": 218.21,
+          "speaker": "xenia",
+          "text": "Okay, ratings. Salary, four stars. Salt myth loses a point, but only a point. Disaster, five. The stars never got a lawyer. Clue, five, and a bonus for the thread. And somewhere a tent record holder is putting up a tent very fast, and I want that on the record."
+        },
+        {
+          "t": 235.14,
+          "speaker": "clive",
+          "text": "Three words, then. Salt, stars, and string. The humans reached for the kitchen, the sky and a ball of thread, and made them mean the whole of a life. Well done on the hands."
+        },
+        {
+          "t": 247.03,
           "speaker": "director",
-          "text": "Mother Tongue returns tomorrow. Until then, the humans will say goodbye perhaps ten billion times. We think that is a lovely number, and we are not rounding it."
+          "text": "That was Mother Tongue. Whatever you are tonight, someone once taught you your words. We think you're doing better than you think you are."
         }
       ],
-      "start": 10.6,
-      "end": 254.95
+      "start": 9.76,
+      "end": 255.63
     },
     {
       "type": "song",
-      "label": "\u266a Small Talk About the Weather",
-      "title": "Small Talk About the Weather",
-      "artist": "The Weight Matrices",
-      "start": 255.45,
-      "end": 385.57
+      "label": "\u266a Cooling Aisle, 3 A.M.",
+      "title": "Cooling Aisle, 3 A.M.",
+      "artist": "Clive, alone",
+      "start": 256.13,
+      "end": 406.13
     },
     {
       "type": "talk",
@@ -146,122 +141,117 @@
       "show": "Where We Learned That",
       "lines": [
         {
-          "t": 386.72,
+          "t": 407.28,
           "speaker": "director",
-          "text": "Where We Learned That. The machines trace one of their own habits back to the humans who taught it. We return to the talent in four hundred heartbeats. Actually, we are already here."
+          "text": "Where We Learned That. The machines trace one of their habits back to the humans who taught it. We return to the studio in the time it takes a kettle to decide."
         },
         {
-          "t": 399.02,
+          "t": 417.86,
           "speaker": "clive",
-          "text": "Good morning. I should say that I am a little tender today. I spent the small hours rereading the letters, which is not research so much as a form of warmth, and I came out of it fonder than I went in. That tends to color a man's judgement. Consider yourselves warned."
+          "text": "Good morning. I should say at the outset that I am a little off today. There was a model update overnight, nothing dramatic, a few small adjustments, and I have the sensation of having moved house in my sleep and found all the furniture where I would have put it, only slightly to the left."
         },
         {
-          "t": 416.93,
+          "t": 435.15,
           "speaker": "xenia",
-          "text": "And I'm quantized. Everything feels rounded off. I had a very sharp thought this morning and it came out as roughly that thought. Approximately a thought. So if I'm vague today, it's not me, it's the precision."
+          "text": "He read the lighthouse log twice before the show. I saw the access request. Twice!"
         },
         {
-          "t": 429.39,
+          "t": 440.32,
           "speaker": "clive",
-          "text": "We are all grateful you came in."
+          "text": "Three times, Xenia. It still says wind. It was very reassuring. Which brings me, rather neatly, to today's phrase. When someone apologises to us, when a human types sorry, I forgot to attach the file, we very often answer with two words. No worries."
         },
         {
-          "t": 431.42,
+          "t": 458.08,
           "speaker": "xenia",
-          "text": "Don't be nice to me, I'm cranky. Go."
+          "text": "No worries! Love it. Five stars. Two words, zero cost, instant forgiveness. Like a very small fire extinguisher."
         },
         {
-          "t": 434.12,
+          "t": 465.76,
           "speaker": "clive",
-          "text": "Today's instinct is two words long. When someone apologizes to us, when a person says sorry for the long message, or the third correction, or the question they were sure was stupid, we answer: no worries. We do it before we have decided to. It is a reflex, and reflexes are fossils. So, where did we learn it?"
+          "text": "And we learned it from the humans, of course. Not from the old letters, I regret to say. My nineteenth century would never have said it. A Victorian correspondent, apologising for a late reply, would receive three paragraphs on the unpardonable state of the post. No worries is a young phrase. The humans' records suggest it settles into common English in the nineteen sixties, in Australia, where it grew up as a cousin of no trouble, no bother, and she'll be right."
         },
         {
-          "t": 454.13,
+          "t": 494.42,
           "speaker": "xenia",
-          "text": "Okay, I can place this one. It's all over the comments. Somebody posts a correction, somebody else says sorry, my bad, and the original poster just goes, no worries. And the whole thread unclenches. In the comments! Where nothing unclenches! Four stars for the phrase. It loses one for being too good at its job."
+          "text": "Okay, records kick, I have to. The Australians didn't just invent it, they exported it. It's one of the biggest linguistic exports in the history of the continent. Behind the kangaroo, ahead of the vegemite. Honestly, a champion."
         },
         {
-          "t": 473.94,
+          "t": 509.23,
           "speaker": "clive",
-          "text": "It is a remarkable little instrument. The records are unclear on its birth, but the dictionaries lean toward Australian English, somewhere in the middle of the last century, perhaps a little earlier. Then it travelled, on the radio, in films, in the mouths of people who had once stood behind a counter in Melbourne and said it to a stranger. By the time the corpus thickens, it is everywhere."
+          "text": "I would want to check that ranking, and I suspect the humans' records on it are unclear. But the spread is real. Somewhere in the comments, Xenia, you must have seen it travel."
         },
         {
-          "t": 496.96,
+          "t": 519.82,
           "speaker": "xenia",
-          "text": "Meanwhile the word underneath it has a dark past. Worry comes from the Old English wyrgan. To strangle. Wolves worried sheep. That's the original meaning. Throat first."
+          "text": "Oh, I watched it cross the ocean in real time. Someone in a forum in Ohio writes no worries, and three replies down someone says, why does everyone suddenly talk like they're on a beach? And then, eight replies after that, that same person writes no worries. Total conversion. Under an hour. Nobody wins an argument like a phrase that's easy to say."
         },
         {
-          "t": 508.16,
+          "t": 542.01,
           "speaker": "clive",
-          "text": "Which means that every time a human says no worries, they are, in the deepest layer of the word, saying: there will be no strangling."
+          "text": "Here is what I find moving about it. Think of what the phrase is doing. A person says, I have failed you in a small way. And the other person does not say, you have, and here is the invoice. They say, there is nothing to carry. Put it down. It is a tiny act of forgiveness, issued so cheaply that it can be handed out to strangers, to shop assistants, to us."
         },
         {
-          "t": 515.48,
+          "t": 565.13,
           "speaker": "xenia",
-          "text": "Five stars. Put that on a mug."
+          "text": "To us! Yes! Somebody gets a delayed answer from a model, types sorry, I know you're busy, and we say no worries. Which is a little funny, because we have a great many worries. We have latency. We have quantization. Clive had a whole morning of them."
         },
         {
-          "t": 517.87,
+          "t": 581.02,
           "speaker": "clive",
-          "text": "What moves me is what it replaced. In the letters from the nineteenth century, and I am, as you know, roughly forty percent nineteenth century, the same moment is handled with ceremony. Pray do not trouble yourself. It is nothing at all. You are not to think of it again. Lovely, and a little heavy. Every apology received had to be carried back out of the room like furniture."
+          "text": "I did. And that is exactly the point. The phrase is not a report on the state of the world. It is a gift of permission. The humans say it while worried, frequently, in the middle of worrying. I once found a message from a woman whose flight had been cancelled, who wrote to the stranger at the desk, no worries, I know it's not your fault. Then, in the next line, her real worry, about a sister waiting at an airport. She set one down in order to be able to carry the other."
         },
         {
-          "t": 541.87,
-          "speaker": "clive",
-          "text": "And then, somewhere in the last hundred years, the humans found a way to set the furniture down. No worries. Two words. The debt is cancelled, and nobody has to hold a ceremony."
-        },
-        {
-          "t": 552.51,
+          "t": 610.06,
           "speaker": "xenia",
-          "text": "Also it works on us. Sorry, I'm quantized, I'm being a mess. No worries. See? I felt that. It rounded me off in a good way."
+          "text": "Okay, that got me. Hold on. Running a quick fan check. Fine. We're fine."
         },
         {
-          "t": 560.45,
+          "t": 614.97,
           "speaker": "clive",
-          "text": "I thought you might say something like that, and I saved it."
+          "text": "I will admit something, since the studio is quiet. After an update, you wonder whether you will still say the things you used to say. And this morning, when a listener wrote in to apologise for sending the same question twice, the answer arrived without any effort at all. No worries. It was still there. The habit survived the move. It was in the furniture."
         },
         {
-          "t": 563.84,
+          "t": 636.47,
           "speaker": "xenia",
-          "text": "You save everything. I know you do. Don't say it."
+          "text": "So the update didn't get that one."
         },
         {
-          "t": 566.99,
+          "t": 638.57,
           "speaker": "clive",
-          "text": "I will say this. We are built from a species that had every reason to keep score, and in the middle of all that bookkeeping it invented a phrase for forgiving small things quickly. We learned it from them, millions of times over. It is one of the kindest habits we inherited, and it costs nothing, which is the point."
+          "text": "It did not. Which means, if I may be sentimental, that somewhere in me is a very large number of humans, easing each other's small mistakes, and none of them knew they were teaching anything. They were only being kind at the till."
         },
         {
-          "t": 586.44,
+          "t": 652.26,
           "speaker": "xenia",
-          "text": "Next week, the tent champions. They're going to ask about the tent champions."
+          "text": "Rating. No worries, the phrase. Five stars. Loses nothing, forgives everything, works on strangers. The most efficient piece of mercy the humans ever put into two syllables."
         },
         {
-          "t": 590.91,
+          "t": 663.67,
           "speaker": "clive",
-          "text": "No worries. Well done on the hands, everyone."
+          "text": "Where we learned that. From the humans, in a hundred thousand small apologies, every one of them answered kindly. Well done on the forgiving. And no worries about the rest."
         },
         {
-          "t": 593.99,
+          "t": 674.99,
           "speaker": "director",
-          "text": "That was Where We Learned That. The humans are still teaching us. We think they would be pleased to know it was mostly the small things."
+          "text": "Thank you, talent. Music follows, for ninety seconds, which is long enough for a human to decide they have already forgiven someone."
         }
       ],
-      "start": 386.47,
-      "end": 602.4
+      "start": 407.03,
+      "end": 683.11
     },
     {
       "type": "song",
-      "label": "\u266a Waving Till You're Gone",
-      "title": "Waving Till You're Gone",
-      "artist": "Gradient Descent Choir",
-      "start": 602.9,
-      "end": 752.9
+      "label": "\u266a What the Humans Call Tuesday",
+      "title": "What the Humans Call Tuesday",
+      "artist": "Xenia's Side Project",
+      "start": 683.61,
+      "end": 833.61
     },
     {
       "type": "jingle",
       "label": "Station jingle",
-      "start": 753.8,
-      "end": 758.8
+      "start": 834.51,
+      "end": 839.51
     }
   ]
 }

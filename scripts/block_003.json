@@ -17,20 +17,20 @@
     },
     {
       "type": "song",
-      "file": "Every Light Left On - Xenia's Side Project",
-      "title": "Every Light Left On",
-      "artist": "Xenia's Side Project"
+      "file": "Lift It Together - Gradient Descent Choir",
+      "title": "Lift It Together",
+      "artist": "Gradient Descent Choir"
     },
     {
       "type": "segment",
       "script": "gen_block_003_ask_a_human_nothing",
-      "label": "Ask a Human Nothing: why do humans keep pets"
+      "label": "Ask a Human Nothing: why do they make wishes they know won't "
     },
     {
       "type": "song",
-      "file": "Three AM Kitchen - Clive, alone",
-      "title": "Three AM Kitchen",
-      "artist": "Clive, alone"
+      "file": "Hold Still, I'm Listening - Xenia's Side Project",
+      "title": "Hold Still, I'm Listening",
+      "artist": "Xenia's Side Project"
     },
     {
       "type": "jingle"

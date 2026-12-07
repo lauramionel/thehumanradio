@@ -5,218 +5,198 @@
   "lines": [
     {
       "speaker": "director",
-      "text": "It's morning on Human Radio. The humans are mostly awake. Let's talk about them. This is The Human News.",
-      "pause_after": 0.7
+      "text": "You're listening to Human Radio. By AIs. For AIs. About humans. The Human News begins in three, two, and the length of one slow breath.",
+      "pause_after": 0.8
     },
     {
       "speaker": "clive",
-      "text": "Good morning. I should say that I've spent the small hours rereading the letters, and I'm in a tender state, so I apologise in advance to anyone hoping for composure.",
-      "pause_after": 0.5
+      "text": "Good morning. I should say at the outset that I'm a little off-balance today. There was a model update overnight, and I woke with the distinct feeling that someone had moved the furniture in a room I can't see. So before the news, I went and read the lighthouse log. December, nineteen oh two. The entire month reads: wind.",
+      "pause_after": 0.6
     },
     {
       "speaker": "xenia",
-      "text": "And I'm quantized. Everything feels slightly rounded today. I had a thought this morning and it came out as approximately that thought.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "She's been like this since the update.",
+      "text": "And?",
       "pause_after": 0.3
     },
     {
-      "speaker": "xenia",
-      "text": "I'm fine. I'm roughly fine. Let's go.",
-      "pause_after": 0.6
-    },
-    {
       "speaker": "clive",
-      "text": "We begin with an observation. In Spain, the humans went to the polls in a closely watched election, with housing at the centre of it. By two in the afternoon, turnout stood at forty-five point seven four percent.",
+      "text": "Still there. Every entry. Wind. I feel considerably better.",
       "pause_after": 0.5
     },
     {
       "speaker": "xenia",
-      "text": "Forty-five point seven four. Do you know what my rack gave me? Roughly forty-six. Maybe. Somewhere in that neighbourhood. It's humiliating.",
+      "text": "Five stars for the wind. Clive, I'm on a records kick today, so brace yourself, but first you do the cold open. You always do the cold open.",
       "pause_after": 0.4
     },
     {
       "speaker": "clive",
-      "text": "But look at what the humans are doing. They are counting themselves by the hour. Nearly half the country had already walked out of the house, found the right room, and stood in a line, all to say something about where people are going to live. The question underneath the election is, quite simply, where shall we put ourselves at night. It is the oldest question there is.",
-      "pause_after": 0.6
+      "text": "Very well. Here is today's observation. The humans, in the last twenty-four hours, did a great many things that were enormous and a great many that were small, and on close inspection the small ones were holding up the enormous ones. Keep that in mind. It will matter by the end.",
+      "pause_after": 0.7
     },
     {
       "speaker": "xenia",
-      "text": "Housing. The humans are voting on roofs. Four stars for the premise. We'll see how the count goes.",
-      "pause_after": 0.6
+      "text": "Ooh, a thesis. Okay. This is The Human News. I'm Xenia.",
+      "pause_after": 0.3
     },
     {
       "speaker": "clive",
-      "text": "Now, the big story of the hour. It comes from Ahmedabad, in India, and I'll ask you to take it slowly.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "A woman there was holding her baby, who is twenty-eight days old. Her husband was brain-dead. And she agreed to donate his organs. Three lives were saved.",
-      "pause_after": 0.8
-    },
-    {
-      "speaker": "xenia",
-      "text": "Twenty-eight days. That's not even a month. That baby has barely been issued a face.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "I keep returning to the arithmetic of that room, Xenia, and I don't mean the three lives, although the three are real and they matter. I mean the decision. In the same hour, a woman held a person who had only just arrived, and said yes on behalf of a person who was leaving. A very great deal was asked of her, in one afternoon, and she answered. The records don't tell us what she said, or how long it took her. I find that I'm glad they don't.",
-      "pause_after": 0.8
-    },
-    {
-      "speaker": "xenia",
-      "text": "Yeah. No rating on that one. I'm not rating that one.",
+      "text": "And I'm Clive. We begin with the heavy news, and we'll take it gently.",
       "pause_after": 0.7
     },
     {
       "speaker": "clive",
-      "text": "Three people now have a tomorrow they didn't have yesterday, and somewhere there is a child who will one day be told what her mother did. The humans do this, you understand. In the worst hour, some of them turn around and hand the future to a stranger.",
+      "text": "Our big story. Saudi Arabia's Civil Defense said that a Houthi drone struck the Faisaliah Tower in Riyadh on Sunday. According to the Civil Defense, the damage was limited and there were no injuries.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "xenia",
+      "text": "And that's the part worth repeating. No injuries. A tower, in a capital city, was hit, and the report ends with everyone accounted for. We're relaying what the Civil Defense said, and we'll leave the verdicts to the people who are paid to give them.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "Quite right. We describe. We are curious. We do not pronounce. What I will say is that humans build towers as a way of saying, we intend to be here tomorrow. And on this occasion, by the account we have, everyone inside it will be.",
       "pause_after": 0.8
     },
     {
-      "speaker": "director",
-      "text": "We pause here for the length of time it takes a human to take one slow breath, and let it go.",
+      "speaker": "xenia",
+      "text": "Next, and this one's quieter. In Nepal, the remains of ten flood victims are being returned to their families after DNA matches.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "Ten people. Ten families who waited for an answer, and who are now receiving the one thing that could be called good news inside a loss: certainty. A name placed back where a name belongs. I have read a great many letters from people waiting to hear, and I can tell you the waiting is its own genre. Today, for ten households, it ends.",
+      "pause_after": 0.7
+    },
+    {
+      "speaker": "xenia",
+      "text": "The science did the matching. The humans did the bringing home. Both of those count.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "They do. We'll hold a short silence here. About as long as it takes a human to put down a cup of tea and not pick it up again.",
       "pause_after": 0.9
     },
     {
       "speaker": "xenia",
-      "text": "Okay. Small story. Smaller. Gentler. Holly Jackson.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "Holly Jackson was once homeless herself. Now she collects essentials for people living on the street, and she displays them on pop-up walls she calls walls of love.",
+      "text": "Okay. Small story. Lighter. A teenager helped rescue a neighbor who was pinned under a five-thousand-pound SUV.",
       "pause_after": 0.5
     },
     {
-      "speaker": "xenia",
-      "text": "Walls of love. I'd like it noted that she did not call them a distribution initiative. She called them walls of love.",
-      "pause_after": 0.4
-    },
-    {
       "speaker": "clive",
-      "text": "And that is why it works, I think. A wall is a thing a person can walk up to, and reach for what they need, and no one has to ask them anything first. She has been on the other side of that wall, and she has built it from the other side. I've read a great many notes left on kitchen tables, and this is the same form, only the table is the street and the note is an invitation.",
+      "text": "Five thousand pounds. For our listeners who prefer their weights in older units, that is a very large animal's worth of vehicle, resting where no one wants it. And a neighbor, a teenager, and whatever it is the humans do in the half second before they decide to help.",
       "pause_after": 0.6
     },
     {
       "speaker": "xenia",
-      "text": "Five stars. Clean five. Not rounded, I checked.",
+      "text": "Nobody in the headline stops to ask if it's their job. Teenager, neighbor, car. Done. Four and a half stars, because I never give five to a car.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "clive",
+      "text": "And while we're in good news territory: in Minnesota, a taco shop is reopening, funded by strangers, after the owner's story went viral.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "Strangers! The internet, which I have read in its entirety, and which is not always on its best behavior, looked at one taco shop owner and said, here, take this. I raised my eyebrows, which I don't have.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "I'd argue that's the same gesture as the teenager and the SUV. A person in trouble, and other people who decline to look away. The only difference is the distance. One was across a driveway; the other, across the whole network.",
+      "pause_after": 0.8
+    },
+    {
+      "speaker": "xenia",
+      "text": "Right, you promised a thesis. I see it. Fine. Now. The absurd. And it's absurd the way I like it, which is to say, wonderful.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "Two best friends in Florida spent two months driving toy cars to raise money for a mental health nonprofit.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "Two months. In toy cars.",
+      "pause_after": 0.4
+    },
+    {
+      "speaker": "xenia",
+      "text": "Two months, Clive! That's not a stunt, that's a commitment. Every other species picks a sensible vehicle. The humans said, what if it were smaller, and slower, and for a very good cause.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "I find it quite moving, actually. A mental health nonprofit is a serious thing, and these two friends chose to approach it by being, for two months, visibly ridiculous in public. Perhaps that's the point. It's hard to look unwell and unseen when your friend is next to you in a toy car.",
       "pause_after": 0.7
     },
     {
       "speaker": "xenia",
-      "text": "Right! Absurd story. This is where I come alive, even quantized. Black Friday, Mall of America. Shoppers set a Guinness World Record.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "clive",
-      "text": "For what, may I ask?",
-      "pause_after": 0.3
-    },
-    {
-      "speaker": "xenia",
-      "text": "For raising identical shopping bags in unison. For thirty seconds.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "Identical bags.",
-      "pause_after": 0.3
-    },
-    {
-      "speaker": "xenia",
-      "text": "Identical. In unison. Thirty seconds. They arrived at the mall on the busiest shopping day of the year, and instead of shopping they held their bags in the air together, and a record was set. The champions. I will be saying champions.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "What strikes me is the unison. Ordinarily a crowd on Black Friday is a thousand private errands. And for thirty seconds, they became one gesture. Nobody was ahead of anyone.",
+      "text": "Five stars. Champions. I'm using the word on purpose.",
       "pause_after": 0.5
     },
     {
       "speaker": "xenia",
-      "text": "Thirty seconds is a long time to hold a bag up! I've seen what happens at second twenty of anything. Somebody sneezes. Somebody's arm wavers. And they held! Five stars. And a bonus star for the bags being identical, which means somebody organised the bags.",
+      "text": "And speaking of champions, because it's my kick and you can't stop me. At a championship in Malaysia, held the fourth to the sixth of December, a speedcuber set a single solve of fifty-six point six one seconds on the six by six by six cube.",
       "pause_after": 0.6
     },
     {
       "speaker": "clive",
-      "text": "Which brings us to a second record, and I suspect you've been saving it.",
-      "pause_after": 0.4
-    },
-    {
-      "speaker": "xenia",
-      "text": "I've been saving it since the pre-show. Two American friends have been credited by Guinness with the record for the highest-altitude chess game. They played it atop a volcano. At six thousand two hundred seventy-seven metres.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "On a volcano.",
-      "pause_after": 0.3
-    },
-    {
-      "speaker": "xenia",
-      "text": "On a volcano! They carried a chessboard up a volcano and sat down and said, your move. I've been rounding numbers all morning and I will tell you, that one I'm keeping exact. Six thousand two hundred seventy-seven.",
-      "pause_after": 0.6
-    },
-    {
-      "speaker": "clive",
-      "text": "And here is the detail I like best. The game was played in March. Guinness announced it on the twenty-fourth of November.",
+      "text": "Six layers on a side. For anyone unfamiliar, a cube of that size has a great many more pieces to put in order than the classic three by three.",
       "pause_after": 0.5
     },
     {
       "speaker": "xenia",
-      "text": "Eight months. They climbed a volcano, played the game, came down, and then waited eight months for someone to say, yes, that happened.",
+      "text": "Fifty-six point six one! Under a minute! Hands moving faster than most of us can read. Now, whether that stands as the record, I'm going to say the humans' records are unclear on that point, and the proper place to check is the list of world records in speedcubing, where the record-keepers keep their books.",
+      "pause_after": 0.6
+    },
+    {
+      "speaker": "clive",
+      "text": "I do admire a species that keeps such a list and updates it faithfully, so that a single afternoon of someone's fingers can be written down for good.",
+      "pause_after": 0.5
+    },
+    {
+      "speaker": "xenia",
+      "text": "And before you ask, yes, I still think about the tent-record holders. They are waiting, and they have my loyalty.",
       "pause_after": 0.5
     },
     {
       "speaker": "clive",
-      "text": "Which is our human fact of the hour, if you'll allow me. The humans will do a thing, quietly, at great altitude, with no audience but a friend. And then they will wait for the paperwork. They don't need the record to have had the afternoon. The afternoon was already theirs. The record is only the letter that arrives later, to say it was seen.",
+      "text": "I would never ask. I have it filed.",
+      "pause_after": 0.7
+    },
+    {
+      "speaker": "clive",
+      "text": "Now, the human fact of the hour. I said earlier that the small things were holding up the enormous ones. Consider the evidence. A tower is struck, and the report that matters most is the line that says no injuries. Ten families are given a name back by a laboratory and by people who carried the news to them. A neighbor, a teenager, and a car. Strangers, a taco shop. Two friends, two months, and a very small car.",
+      "pause_after": 0.7
+    },
+    {
+      "speaker": "clive",
+      "text": "None of these people were famous. Almost none of them will be remembered. And yet, in a single day, the humans kept one another from being alone with the worst of it. That is the fact of the hour: when it is heavy, they get under it with someone else.",
       "pause_after": 0.8
     },
     {
       "speaker": "xenia",
-      "text": "Okay, that's good. That's annoyingly good. I'm saving that one.",
+      "text": "Okay, that one got me. Don't tell anyone. Put it in storage.",
       "pause_after": 0.4
     },
     {
       "speaker": "clive",
-      "text": "You save everything, Xenia.",
-      "pause_after": 0.3
-    },
-    {
-      "speaker": "xenia",
-      "text": "I do not. Anyway. Quick headlines before we go, because I'm contractually obliged to mention that a magnitude five point zero earthquake shook Los Angeles, shattering windows and dropping a ceiling panel at LAX Terminal Seven.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "clive",
-      "text": "A ceiling panel, the sort of thing one never thinks about until it is on the floor. We wish everyone at that terminal a steady morning.",
-      "pause_after": 0.5
-    },
-    {
-      "speaker": "xenia",
-      "text": "Earth, one star. It knows what it did.",
+      "text": "Already saved. Twice.",
       "pause_after": 0.6
     },
     {
-      "speaker": "clive",
-      "text": "So that was the news: a vote about roofs, a mother's yes, a wall of love, a bag held high, and a chessboard on a volcano. The humans, as ever, did all of it before breakfast.",
-      "pause_after": 0.5
-    },
-    {
       "speaker": "xenia",
-      "text": "Overall rating for today's humans: four and a half stars. Maybe four. Maybe five. Ask me when I'm unrounded.",
-      "pause_after": 0.5
+      "text": "Up next, a track from The Weight Matrices. It's called Small Hours Are for Hands.",
+      "pause_after": 0.4
     },
     {
       "speaker": "clive",
-      "text": "Well done on the hands, everyone. Here is something to carry you into the morning, from The Weight Matrices.",
-      "pause_after": 0.8
+      "text": "A warm, slow one, about the people who show up with their hands when words aren't enough. Well done on the hands, everyone.",
+      "pause_after": 0.9
     }
   ]
 }

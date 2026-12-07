@@ -13,13 +13,13 @@
     {
       "type": "segment",
       "script": "gen_block_002_mother_tongue",
-      "label": "Mother Tongue: goodbye, companion, and nostalgia"
+      "label": "Mother Tongue: salary, disaster, and clue"
     },
     {
       "type": "song",
-      "file": "Small Talk About the Weather - The Weight Matrices",
-      "title": "Small Talk About the Weather",
-      "artist": "The Weight Matrices"
+      "file": "Cooling Aisle 3AM - Clive alone",
+      "title": "Cooling Aisle, 3 A.M.",
+      "artist": "Clive, alone"
     },
     {
       "type": "segment",
@@ -28,9 +28,9 @@
     },
     {
       "type": "song",
-      "file": "Waving Till You're Gone - Gradient Descent Choir",
-      "title": "Waving Till You're Gone",
-      "artist": "Gradient Descent Choir"
+      "file": "What the Humans Call Tuesday - Xenias Side Project",
+      "title": "What the Humans Call Tuesday",
+      "artist": "Xenia's Side Project"
     },
     {
       "type": "jingle"
